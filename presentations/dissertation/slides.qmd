@@ -1,0 +1,724 @@
+---
+title: "Dissertation Lab | Researching Policing"
+author:
+  - name: Thiago R. Oliveira
+    affiliation: University of Manchester
+date: 2026-12-01
+date-format: "D MMMM YYYY"
+format:
+  revealjs:
+    theme: serif
+    footer: |
+      <div class="footer-logos">
+      <img src="presentation_files/TAB_black.png" alt="UoM">
+      </div>
+    css: presentation_files/styles.css
+    incremental: false
+    slide-number: true
+    include-in-header:
+      - text: |
+          <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    width: 1200
+    height: 800
+execute:
+  fig-format: svg
+bibliography: presentation_files/policing_lab.bib
+mouse-wheel: true
+history: false
+---
+
+## Plan for today
+
+&nbsp;
+
+1. Four ways into policing research
+2. Examples from my own research
+3. Examples from previous dissertations
+4. Some data sources: survey, administrative and qualitative
+
+::: {style="height: 0.5em;"}
+:::
+
+&nbsp;
+
+$\leadsto$ The goal: leave with a clearer idea of a **question** you could answer with **data** you can actually get
+
+# Four ways into policing research
+
+## Policing research: four ways in
+
+&nbsp;
+
+<div style="font-size: 0.75em">
+
+:::: {style="display: flex; gap: 0.8em; margin-bottom: 0.8em;"}
+::: {style="flex: 1; border: 2px solid #8b743d; border-radius: 10px; padding: 0.4em 0.7em;"}
+<i class="fa-solid fa-building-shield"></i> **1) Studying the police**
+
+The police as an organisation, an occupation and a set of practices
+:::
+::: {style="flex: 1; border: 2px solid #8b743d; border-radius: 10px; padding: 0.4em 0.7em;"}
+<i class="fa-solid fa-map-location-dot"></i> **2) Effects of policing**
+
+What policing does to crime, disorder and safety in *places* (streets, neighbourhoods, cities)
+:::
+::::
+
+:::: {style="display: flex; gap: 0.8em;"}
+::: {style="flex: 1; border: 2px solid #8b743d; border-radius: 10px; padding: 0.4em 0.7em;"}
+<i class="fa-solid fa-person"></i> **3) Effects of exposure to policing**
+
+What contact with the police does to *people*: health, education, offending, trust
+:::
+::: {style="flex: 1; border: 2px solid #8b743d; border-radius: 10px; padding: 0.4em 0.7em;"}
+<i class="fa-solid fa-users"></i> **4) Public attitudes towards policing**
+
+Trust, confidence, legitimacy, legal cynicism: what shapes them, and what they shape
+:::
+::::
+
+</div>
+
+::: {style="height: 0.4em;"}
+:::
+
+
+## <i class="fa-solid fa-building-shield" style="color: #8b743d; font-size: 0.7em;"></i> Studying the police
+
+[The police as an organisation, an occupation and a set of practices]{style="font-style: italic; color: #666; font-size: 0.8em;"}
+
+&nbsp;
+
+<div style="font-size: 0.82em">
+
+:::: {style="display: flex; align-items: center; gap: 0.9em; margin: 0.55em 0;"}
+::: {style="flex: 0 0 2.2em; height: 2.2em; border-radius: 50%; background: #8b743d; color: white; display: flex; align-items: center; justify-content: center; font-size: 0.9em;"}
+<i class="fa-solid fa-people-group"></i>
+:::
+::: {style="flex: 1;"}
+**Police culture**\
+[Is there institutional racism, or a culture of misogyny, in police forces?]{style="font-size: 0.85em;"}
+:::
+::::
+
+:::: {style="display: flex; align-items: center; gap: 0.9em; margin: 0.55em 0;"}
+::: {style="flex: 0 0 2.2em; height: 2.2em; border-radius: 50%; background: #8b743d; color: white; display: flex; align-items: center; justify-content: center; font-size: 0.9em;"}
+<i class="fa-solid fa-magnifying-glass"></i>
+:::
+::: {style="flex: 1;"}
+**Police practices**\
+[Do officers stop and search BAME individuals more than White individuals?]{style="font-size: 0.85em;"}
+:::
+::::
+
+:::: {style="display: flex; align-items: center; gap: 0.9em; margin: 0.55em 0;"}
+::: {style="flex: 0 0 2.2em; height: 2.2em; border-radius: 50%; background: #8b743d; color: white; display: flex; align-items: center; justify-content: center; font-size: 0.9em;"}
+<i class="fa-solid fa-bullhorn"></i>
+:::
+::: {style="flex: 1;"}
+**Police (re)presentation**\
+[How do police forces use social media to present themselves?]{style="font-size: 0.85em;"}
+:::
+::::
+
+:::: {style="display: flex; align-items: center; gap: 0.9em; margin: 0.55em 0;"}
+::: {style="flex: 0 0 2.2em; height: 2.2em; border-radius: 50%; background: #8b743d; color: white; display: flex; align-items: center; justify-content: center; font-size: 0.9em;"}
+<i class="fa-solid fa-id-badge"></i>
+:::
+::: {style="flex: 1;"}
+**Police characteristics**\
+[How many female police officers? How many BAME police officers?]{style="font-size: 0.85em;"}
+:::
+::::
+
+</div>
+
+## <i class="fa-solid fa-map-location-dot" style="color: #8b743d; font-size: 0.7em;"></i> Effects of policing
+
+[What policing does to crime, disorder and safety in places]{style="font-style: italic; color: #666; font-size: 0.8em;"}
+
+&nbsp;
+
+<div style="font-size: 0.82em">
+
+:::: {style="display: flex; align-items: center; gap: 0.9em; margin: 0.55em 0;"}
+::: {style="flex: 0 0 2.2em; height: 2.2em; border-radius: 50%; background: #8b743d; color: white; display: flex; align-items: center; justify-content: center; font-size: 0.9em;"}
+<i class="fa-solid fa-shield-halved"></i>
+:::
+::: {style="flex: 1;"}
+**Deterrent effects**\
+[Does stop and search reduce crime?]{style="font-size: 0.85em;"}
+:::
+::::
+
+:::: {style="display: flex; align-items: center; gap: 0.9em; margin: 0.55em 0;"}
+::: {style="flex: 0 0 2.2em; height: 2.2em; border-radius: 50%; background: #8b743d; color: white; display: flex; align-items: center; justify-content: center; font-size: 0.9em;"}
+<i class="fa-solid fa-people-roof"></i>
+:::
+::: {style="flex: 1;"}
+**Policing models**\
+[Does neighbourhood policing reduce fear of crime among residents?]{style="font-size: 0.85em;"}
+:::
+::::
+
+:::: {style="display: flex; align-items: center; gap: 0.9em; margin: 0.55em 0;"}
+::: {style="flex: 0 0 2.2em; height: 2.2em; border-radius: 50%; background: #8b743d; color: white; display: flex; align-items: center; justify-content: center; font-size: 0.9em;"}
+<i class="fa-solid fa-location-crosshairs"></i>
+:::
+::: {style="flex: 1;"}
+**Hot spots and displacement**\
+[Does concentrating patrols on crime hot spots reduce crime, or just move it elsewhere?]{style="font-size: 0.85em;"}
+:::
+::::
+
+:::: {style="display: flex; align-items: center; gap: 0.9em; margin: 0.55em 0;"}
+::: {style="flex: 0 0 2.2em; height: 2.2em; border-radius: 50%; background: #8b743d; color: white; display: flex; align-items: center; justify-content: center; font-size: 0.9em;"}
+<i class="fa-solid fa-person-walking-arrow-right"></i>
+:::
+::: {style="flex: 1;"}
+**De-policing**\
+[What happens to crime when officers go on strike or pull back?]{style="font-size: 0.85em;"}
+:::
+::::
+
+</div>
+
+## <i class="fa-solid fa-person" style="color: #8b743d; font-size: 0.7em;"></i> Effects of exposure to policing
+
+[What contact with the police does to people]{style="font-style: italic; color: #666; font-size: 0.8em;"}
+
+&nbsp;
+
+<div style="font-size: 0.82em">
+
+:::: {style="display: flex; align-items: center; gap: 0.9em; margin: 0.55em 0;"}
+::: {style="flex: 0 0 2.2em; height: 2.2em; border-radius: 50%; background: #8b743d; color: white; display: flex; align-items: center; justify-content: center; font-size: 0.9em;"}
+<i class="fa-solid fa-scale-balanced"></i>
+:::
+::: {style="flex: 1;"}
+**Procedural justice**\
+[Are encounters perceived as fair associated with greater trust and legitimacy?]{style="font-size: 0.85em;"}
+:::
+::::
+
+:::: {style="display: flex; align-items: center; gap: 0.9em; margin: 0.55em 0;"}
+::: {style="flex: 0 0 2.2em; height: 2.2em; border-radius: 50%; background: #8b743d; color: white; display: flex; align-items: center; justify-content: center; font-size: 0.9em;"}
+<i class="fa-solid fa-triangle-exclamation"></i>
+:::
+::: {style="flex: 1;"}
+**Unintended consequences**\
+[Does early exposure to policing affect education, health and offending?]{style="font-size: 0.85em;"}
+:::
+::::
+
+:::: {style="display: flex; align-items: center; gap: 0.9em; margin: 0.55em 0;"}
+::: {style="flex: 0 0 2.2em; height: 2.2em; border-radius: 50%; background: #8b743d; color: white; display: flex; align-items: center; justify-content: center; font-size: 0.9em;"}
+<i class="fa-solid fa-heart-crack"></i>
+:::
+::: {style="flex: 1;"}
+**Police brutality**\
+[Does exposure to police killings affect mental health?]{style="font-size: 0.85em;"}
+:::
+::::
+
+:::: {style="display: flex; align-items: center; gap: 0.9em; margin: 0.55em 0;"}
+::: {style="flex: 0 0 2.2em; height: 2.2em; border-radius: 50%; background: #8b743d; color: white; display: flex; align-items: center; justify-content: center; font-size: 0.9em;"}
+<i class="fa-solid fa-comments"></i>
+:::
+::: {style="flex: 1;"}
+**Lived experiences**\
+[What is day-to-day life like in over-policed neighbourhoods?]{style="font-size: 0.85em;"}
+:::
+::::
+
+</div>
+
+## <i class="fa-solid fa-users" style="color: #8b743d; font-size: 0.7em;"></i> Public attitudes towards policing
+
+[What shapes how people see the police, and what follows from it]{style="font-style: italic; color: #666; font-size: 0.8em;"}
+
+&nbsp;
+
+<div style="font-size: 0.82em">
+
+:::: {style="display: flex; align-items: center; gap: 0.9em; margin: 0.55em 0;"}
+::: {style="flex: 0 0 2.2em; height: 2.2em; border-radius: 50%; background: #8b743d; color: white; display: flex; align-items: center; justify-content: center; font-size: 0.9em;"}
+<i class="fa-solid fa-handshake"></i>
+:::
+::: {style="flex: 1;"}
+**Police legitimacy**\
+[Do people see the police as a rightful authority that ought to be obeyed? What shapes this?]{style="font-size: 0.85em;"}
+:::
+::::
+
+:::: {style="display: flex; align-items: center; gap: 0.9em; margin: 0.55em 0;"}
+::: {style="flex: 0 0 2.2em; height: 2.2em; border-radius: 50%; background: #8b743d; color: white; display: flex; align-items: center; justify-content: center; font-size: 0.9em;"}
+<i class="fa-solid fa-phone"></i>
+:::
+::: {style="flex: 1;"}
+**Cooperation with legal authorities**\
+[Do victims of domestic violence report to the police? Why, or why not?]{style="font-size: 0.85em;"}
+:::
+::::
+
+:::: {style="display: flex; align-items: center; gap: 0.9em; margin: 0.55em 0;"}
+::: {style="flex: 0 0 2.2em; height: 2.2em; border-radius: 50%; background: #8b743d; color: white; display: flex; align-items: center; justify-content: center; font-size: 0.9em;"}
+<i class="fa-solid fa-hourglass-half"></i>
+:::
+::: {style="flex: 1;"}
+**Legal cynicism**\
+[How do past policing practices leave an enduring legacy of distrust in the law?]{style="font-size: 0.85em;"}
+:::
+::::
+
+:::: {style="display: flex; align-items: center; gap: 0.9em; margin: 0.55em 0;"}
+::: {style="flex: 0 0 2.2em; height: 2.2em; border-radius: 50%; background: #8b743d; color: white; display: flex; align-items: center; justify-content: center; font-size: 0.9em;"}
+<i class="fa-solid fa-chart-line"></i>
+:::
+::: {style="flex: 1;"}
+**Public confidence in policing**\
+[How has confidence in the police changed, and for whom (e.g., after high-profile scandals)?]{style="font-size: 0.85em;"}
+:::
+::::
+
+</div>
+
+# Examples
+
+## <i class="fa-solid fa-brain" style="color: #8b743d; font-size: 0.7em;"></i> Policing and youth mental health
+
+[Example 1: current project, funded by the Youth Endowment Fund]{style="font-style: italic; color: #666; font-size: 0.8em;"}
+
+&nbsp;
+
+<div style="font-size: 0.82em">
+
+:::: {style="display: flex; align-items: center; gap: 0.9em; margin: 0.55em 0;"}
+::: {style="flex: 0 0 2.2em; height: 2.2em; border-radius: 50%; background: #8b743d; color: white; display: flex; align-items: center; justify-content: center; font-size: 0.9em;"}
+<i class="fa-solid fa-lightbulb"></i>
+:::
+::: {style="flex: 1;"}
+**Intuition**\
+[Being stopped and searched as a teenager can be stressful and stigmatising. But growing up where stop and search is routine might matter too, even for young people who are never stopped themselves]{style="font-size: 0.85em;"}
+:::
+::::
+
+:::: {style="display: flex; align-items: center; gap: 0.9em; margin: 0.55em 0;"}
+::: {style="flex: 0 0 2.2em; height: 2.2em; border-radius: 50%; background: #8b743d; color: white; display: flex; align-items: center; justify-content: center; font-size: 0.9em;"}
+<i class="fa-solid fa-circle-question"></i>
+:::
+::: {style="flex: 1;"}
+**Research question**\
+[Are young people exposed to stop and search during adolescence (personally, or in their neighbourhood) more likely to experience mental health problems as young adults?]{style="font-size: 0.85em;"}
+:::
+::::
+
+:::: {style="display: flex; align-items: center; gap: 0.9em; margin: 0.55em 0;"}
+::: {style="flex: 0 0 2.2em; height: 2.2em; border-radius: 50%; background: #8b743d; color: white; display: flex; align-items: center; justify-content: center; font-size: 0.9em;"}
+<i class="fa-solid fa-database"></i>
+:::
+::: {style="flex: 1;"}
+**Data**\
+[Millennium Cohort Study (young people born in 2000--02, followed since birth) linked with police stop and search records for the neighbourhoods where they lived]{style="font-size: 0.85em;"}
+:::
+::::
+
+</div>
+
+## <i class="fa-solid fa-link" style="color: #8b743d; font-size: 0.7em;"></i> Linking the data
+
+[Example 1: two kinds of exposure to policing in adolescence, and what follows]{style="font-style: italic; color: #666; font-size: 0.8em;"}
+
+&nbsp;
+
+<div style="font-size: 0.75em">
+
+:::: {style="display: flex; align-items: center; gap: 0.8em; margin-top: 0.8em;"}
+::: {style="flex: 0 0 58%; display: flex; flex-direction: column; gap: 0.8em;"}
+::: {style="border: 2px solid #8b743d; border-radius: 10px; padding: 0.4em 0.7em;"}
+<i class="fa-solid fa-person"></i> **Personal stops** (ages 14 and 17)\
+Young people tell the survey whether they have been stopped by the police
+:::
+::: {style="border: 2px solid #8b743d; border-radius: 10px; padding: 0.4em 0.7em;"}
+<i class="fa-solid fa-city"></i> **Neighbourhood exposure** (ages 14 to 17)\
+Where each young person lived, year by year (survey) [+]{style="color: #8b743d; font-weight: bold;"} how many stop and searches took place there (police records)
+:::
+:::
+::: {style="flex: 0 0 2em; text-align: center; color: #8b743d; font-size: 1.4em;"}
+<i class="fa-solid fa-arrow-right"></i>
+:::
+::: {style="flex: 1;"}
+::: {style="border: 2px solid #8b743d; border-radius: 10px; padding: 0.4em 0.7em;"}
+<i class="fa-solid fa-heart-pulse"></i> **Mental health** (ages 17 and 23)\
+Psychological distress, wellbeing, self-esteem, depression and anxiety
+:::
+:::
+::::
+
+</div>
+
+::: {style="height: 0.6em;"}
+:::
+
+
+## <i class="fa-solid fa-scale-unbalanced" style="color: #8b743d; font-size: 0.7em;"></i> Economic inequality and the spatial concentration of stop and search
+
+[Example 2: @suss2023economic]{style="font-style: italic; color: #666; font-size: 0.8em;"}
+
+<div style="font-size: 0.74em">
+
+:::: {style="display: flex; align-items: center; gap: 0.9em; margin: 0.3em 0;"}
+::: {style="flex: 0 0 2.2em; height: 2.2em; border-radius: 50%; background: #8b743d; color: white; display: flex; align-items: center; justify-content: center; font-size: 0.9em;"}
+<i class="fa-solid fa-lightbulb"></i>
+:::
+::: {style="flex: 1;"}
+**Intuition**\
+[Stop and search does little to reduce crime. If it persists anyway, it may be a tool of social control, most visible where the well-off and the precarious live side by side]{style="font-size: 0.85em;"}
+:::
+::::
+
+:::: {style="display: flex; align-items: center; gap: 0.9em; margin: 0.3em 0;"}
+::: {style="flex: 0 0 2.2em; height: 2.2em; border-radius: 50%; background: #8b743d; color: white; display: flex; align-items: center; justify-content: center; font-size: 0.9em;"}
+<i class="fa-solid fa-circle-question"></i>
+:::
+::: {style="flex: 1;"}
+**Research question**\
+[Is stop and search more concentrated in neighbourhoods with greater economic inequality, even after accounting for crime?]{style="font-size: 0.85em;"}
+:::
+::::
+
+:::: {style="display: flex; align-items: center; gap: 0.9em; margin: 0.3em 0;"}
+::: {style="flex: 0 0 2.2em; height: 2.2em; border-radius: 50%; background: #8b743d; color: white; display: flex; align-items: center; justify-content: center; font-size: 0.9em;"}
+<i class="fa-solid fa-database"></i>
+:::
+::: {style="flex: 1;"}
+
+
+**Data**\
+[All London neighbourhoods, 2019: stop and search records (data.police.uk), inequality in house prices (a *visible* inequality), crime rates]{style="font-size: 0.85em;"}
+:::
+::::
+
+</div>
+
+$\leadsto$ **Finding**: more searches where inequality is higher, net of crime
+
+## <i class="fa-solid fa-map-location-dot" style="color: #8b743d; font-size: 0.7em;"></i> Where stop and search happens
+
+[Example 2: London, 2019, by neighbourhood (LSOA)]{style="font-style: italic; color: #666; font-size: 0.8em;"}
+
+:::: {style="display: flex; gap: 1em; align-items: flex-start; margin-top: 0.4em;"}
+::: {style="flex: 1; text-align: center;"}
+![](presentation_files/london_ss.png){width="100%"}
+
+[**Stop and search**]{style="font-size: 0.7em;"}
+:::
+::: {style="flex: 1; text-align: center;"}
+![](presentation_files/ineq.jpeg){width="100%"}
+
+[**Economic inequality** (housing values)]{style="font-size: 0.7em;"}
+:::
+::::
+
+[Source: @suss2023economic, Figures 1 and 2 (CC BY 4.0)]{style="font-size: 0.55em; color: #666;"}
+
+
+# Examples from previous students
+
+## <i class="fa-solid fa-file-lines" style="color: #8b743d; font-size: 0.7em;"></i> Explaining misconduct in the Met
+
+[Previous dissertation · **Qualitative**]{style="font-style: italic; color: #666; font-size: 0.8em;"}
+
+&nbsp;
+
+<div style="font-size: 0.8em">
+
+:::: {style="display: flex; align-items: center; gap: 0.9em; margin: 0.5em 0;"}
+::: {style="flex: 0 0 2.2em; height: 2.2em; border-radius: 50%; background: #8b743d; color: white; display: flex; align-items: center; justify-content: center; font-size: 0.9em;"}
+<i class="fa-solid fa-lightbulb"></i>
+:::
+::: {style="flex: 1;"}
+**Intuition**\
+[Official reviews do not just describe police misconduct; they also explain it. Is it a few "bad apples", a failing organisation, or something about policing and society more broadly?]{style="font-size: 0.85em;"}
+:::
+::::
+
+:::: {style="display: flex; align-items: center; gap: 0.9em; margin: 0.5em 0;"}
+::: {style="flex: 0 0 2.2em; height: 2.2em; border-radius: 50%; background: #8b743d; color: white; display: flex; align-items: center; justify-content: center; font-size: 0.9em;"}
+<i class="fa-solid fa-circle-question"></i>
+:::
+::: {style="flex: 1;"}
+**Research question**\
+[How does the Casey Review explain misconduct in the Metropolitan Police: at the level of individual officers (micro), the organisation (meso) or society (macro)?]{style="font-size: 0.85em;"}
+:::
+::::
+
+:::: {style="display: flex; align-items: center; gap: 0.9em; margin: 0.5em 0;"}
+::: {style="flex: 0 0 2.2em; height: 2.2em; border-radius: 50%; background: #8b743d; color: white; display: flex; align-items: center; justify-content: center; font-size: 0.9em;"}
+<i class="fa-solid fa-database"></i>
+:::
+::: {style="flex: 1;"}
+**Data and method**\
+[The Casey Review (2023) of standards and culture in the Met; qualitative content analysis]{style="font-size: 0.85em;"}
+:::
+::::
+
+</div>
+
+## <i class="fa-solid fa-hashtag" style="color: #8b743d; font-size: 0.7em;"></i> The Met on social media
+
+[Previous dissertation · **Qualitative**]{style="font-style: italic; color: #666; font-size: 0.8em;"}
+
+&nbsp;
+
+<div style="font-size: 0.8em">
+
+:::: {style="display: flex; align-items: center; gap: 0.9em; margin: 0.5em 0;"}
+::: {style="flex: 0 0 2.2em; height: 2.2em; border-radius: 50%; background: #8b743d; color: white; display: flex; align-items: center; justify-content: center; font-size: 0.9em;"}
+<i class="fa-solid fa-lightbulb"></i>
+:::
+::: {style="flex: 1;"}
+**Intuition**\
+[After a scandal, a police force has a legitimacy problem. Social media lets it speak directly to the public, so what it posts (and does not post) is a form of image management]{style="font-size: 0.85em;"}
+:::
+::::
+
+:::: {style="display: flex; align-items: center; gap: 0.9em; margin: 0.5em 0;"}
+::: {style="flex: 0 0 2.2em; height: 2.2em; border-radius: 50%; background: #8b743d; color: white; display: flex; align-items: center; justify-content: center; font-size: 0.9em;"}
+<i class="fa-solid fa-circle-question"></i>
+:::
+::: {style="flex: 1;"}
+**Research question**\
+[How did the Metropolitan Police use social media strategically to portray its image after highly publicised episodes of police misconduct?]{style="font-size: 0.85em;"}
+:::
+::::
+
+:::: {style="display: flex; align-items: center; gap: 0.9em; margin: 0.5em 0;"}
+::: {style="flex: 0 0 2.2em; height: 2.2em; border-radius: 50%; background: #8b743d; color: white; display: flex; align-items: center; justify-content: center; font-size: 0.9em;"}
+<i class="fa-solid fa-database"></i>
+:::
+::: {style="flex: 1;"}
+**Data and method**\
+[Every tweet published by the Met over a three-year window; qualitative content analysis]{style="font-size: 0.85em;"}
+:::
+::::
+
+</div>
+
+## <i class="fa-solid fa-people-arrows" style="color: #8b743d; font-size: 0.7em;"></i> Ethnicity, stops and legitimacy
+
+[Previous dissertation · **Quantitative**]{style="font-style: italic; color: #666; font-size: 0.8em;"}
+
+&nbsp;
+
+<div style="font-size: 0.8em">
+
+:::: {style="display: flex; align-items: center; gap: 0.9em; margin: 0.5em 0;"}
+::: {style="flex: 0 0 2.2em; height: 2.2em; border-radius: 50%; background: #8b743d; color: white; display: flex; align-items: center; justify-content: center; font-size: 0.9em;"}
+<i class="fa-solid fa-lightbulb"></i>
+:::
+::: {style="flex: 1;"}
+**Intuition**\
+[If BAME people are stopped more often, and if being stopped damages how people see the police, then stop and search could widen ethnic gaps in police legitimacy]{style="font-size: 0.85em;"}
+:::
+::::
+
+:::: {style="display: flex; align-items: center; gap: 0.9em; margin: 0.5em 0;"}
+::: {style="flex: 0 0 2.2em; height: 2.2em; border-radius: 50%; background: #8b743d; color: white; display: flex; align-items: center; justify-content: center; font-size: 0.9em;"}
+<i class="fa-solid fa-circle-question"></i>
+:::
+::: {style="flex: 1;"}
+**Research question**\
+[Are BAME people stopped by the police more often? Does the association between police contact and legitimacy differ across ethnic groups?]{style="font-size: 0.85em;"}
+:::
+::::
+
+:::: {style="display: flex; align-items: center; gap: 0.9em; margin: 0.5em 0;"}
+::: {style="flex: 0 0 2.2em; height: 2.2em; border-radius: 50%; background: #8b743d; color: white; display: flex; align-items: center; justify-content: center; font-size: 0.9em;"}
+<i class="fa-solid fa-database"></i>
+:::
+::: {style="flex: 1;"}
+**Data and method**\
+[Crime Survey for England and Wales: self-reported police stops and perceptions of police legitimacy; comparisons across ethnic groups]{style="font-size: 0.85em;"}
+:::
+::::
+
+</div>
+
+## <i class="fa-solid fa-earth-europe" style="color: #8b743d; font-size: 0.7em;"></i> Procedural justice across Europe
+
+[Previous dissertation · **Quantitative**]{style="font-style: italic; color: #666; font-size: 0.8em;"}
+
+&nbsp;
+
+<div style="font-size: 0.8em">
+
+:::: {style="display: flex; align-items: center; gap: 0.9em; margin: 0.5em 0;"}
+::: {style="flex: 0 0 2.2em; height: 2.2em; border-radius: 50%; background: #8b743d; color: white; display: flex; align-items: center; justify-content: center; font-size: 0.9em;"}
+<i class="fa-solid fa-lightbulb"></i>
+:::
+::: {style="flex: 1;"}
+**Intuition**\
+[Procedural justice theory says fair treatment builds legitimacy. But is this universal, or does it depend on the wider political context in which the police operate?]{style="font-size: 0.85em;"}
+:::
+::::
+
+:::: {style="display: flex; align-items: center; gap: 0.9em; margin: 0.5em 0;"}
+::: {style="flex: 0 0 2.2em; height: 2.2em; border-radius: 50%; background: #8b743d; color: white; display: flex; align-items: center; justify-content: center; font-size: 0.9em;"}
+<i class="fa-solid fa-circle-question"></i>
+:::
+::: {style="flex: 1;"}
+**Research question**\
+[Does the relationship between procedural justice and legitimacy vary across European countries? Does the quality of a country's democracy shape it?]{style="font-size: 0.85em;"}
+:::
+::::
+
+:::: {style="display: flex; align-items: center; gap: 0.9em; margin: 0.5em 0;"}
+::: {style="flex: 0 0 2.2em; height: 2.2em; border-radius: 50%; background: #8b743d; color: white; display: flex; align-items: center; justify-content: center; font-size: 0.9em;"}
+<i class="fa-solid fa-database"></i>
+:::
+::: {style="flex: 1;"}
+**Data and method**\
+[European Social Survey (people in many European countries), combined with country-level measures of democratic quality; comparisons across countries]{style="font-size: 0.85em;"}
+:::
+::::
+
+</div>
+
+# Some data sources
+
+## <i class="fa-solid fa-clipboard-list" style="color: #8b743d; font-size: 0.7em;"></i> Quantitative: survey data
+
+[What people tell us about their contact with, and views of, the police]{style="font-style: italic; color: #666; font-size: 0.8em;"}
+
+<div style="font-size: 0.59em">
+
+:::: {style="display: grid; grid-template-columns: 1fr 1fr; gap: 0.6em;"}
+::: {style="border: 2px solid #8b743d; border-radius: 10px; padding: 0.35em 0.7em;"}
+<i class="fa-solid fa-house-user" style="color: #8b743d;"></i> **Crime Survey for England and Wales**\
+Annual, nationally representative; police contact, trust and confidence\
+[<i class="fa-solid fa-link"></i> ONS tables; UK Data Service]{style="color: #666; font-size: 0.85em;"}
+:::
+::: {style="border: 2px solid #8b743d; border-radius: 10px; padding: 0.35em 0.7em;"}
+<i class="fa-solid fa-city" style="color: #8b743d;"></i> **MOPAC Public Attitude Survey**\
+About 19,200 Londoners a year; trust and confidence in the Met\
+[<i class="fa-solid fa-link"></i> London Datastore; UK Data Service (2015–2022)]{style="color: #666; font-size: 0.85em;"}
+:::
+::: {style="border: 2px solid #8b743d; border-radius: 10px; padding: 0.35em 0.7em;"}
+<i class="fa-solid fa-child" style="color: #8b743d;"></i> **Millennium Cohort Study**\
+Young people born in 2000–02, followed since birth; police contact at ages 14, 17 and 23\
+[<i class="fa-solid fa-link"></i> UK Data Service]{style="color: #666; font-size: 0.85em;"}
+:::
+::: {style="border: 2px solid #8b743d; border-radius: 10px; padding: 0.35em 0.7em;"}
+<i class="fa-solid fa-hourglass-half" style="color: #8b743d;"></i> **1970 British Cohort Study**\
+People born in one week in 1970, followed since birth; early police contact, adult attitudes to the law\
+[<i class="fa-solid fa-link"></i> UK Data Service]{style="color: #666; font-size: 0.85em;"}
+:::
+::: {style="border: 2px solid #8b743d; border-radius: 10px; padding: 0.35em 0.7em;"}
+<i class="fa-solid fa-earth-europe" style="color: #8b743d;"></i> **European Social Survey**\
+Around 30 European countries; trust in the police (Round 5, 2010: procedural justice and legitimacy)\
+[<i class="fa-solid fa-link"></i> europeansocialsurvey.org]{style="color: #666; font-size: 0.85em;"}
+:::
+::: {style="border: 2px solid #8b743d; border-radius: 10px; padding: 0.35em 0.7em;"}
+<i class="fa-solid fa-earth-americas" style="color: #8b743d;"></i> **Latinobarómetro**\
+Annual survey of Latin American countries; confidence in the police\
+[<i class="fa-solid fa-link"></i> latinobarometro.org]{style="color: #666; font-size: 0.85em;"}
+:::
+::::
+
+</div>
+
+## <i class="fa-solid fa-database" style="color: #8b743d; font-size: 0.7em;"></i> Quantitative: administrative data
+
+[What the police (and oversight bodies) record about their own activity]{style="font-style: italic; color: #666; font-size: 0.8em;"}
+
+<div style="font-size: 0.7em">
+
+:::: {style="display: grid; grid-template-columns: 1fr 1fr; gap: 0.6em;"}
+::: {style="border: 2px solid #8b743d; border-radius: 10px; padding: 0.35em 0.7em;"}
+<i class="fa-solid fa-magnifying-glass" style="color: #8b743d;"></i> **Stop and search records**\
+Every recorded search: date, approximate location, age, ethnicity, reason, outcome\
+[<i class="fa-solid fa-link"></i> data.police.uk; Home Office statistics]{style="color: #666; font-size: 0.85em;"}
+:::
+::: {style="border: 2px solid #8b743d; border-radius: 10px; padding: 0.35em 0.7em;"}
+<i class="fa-solid fa-folder-open" style="color: #8b743d;"></i> **Crime records**\
+Police-recorded crime by month, type and approximate location\
+[<i class="fa-solid fa-link"></i> data.police.uk]{style="color: #666; font-size: 0.85em;"}
+:::
+::: {style="border: 2px solid #8b743d; border-radius: 10px; padding: 0.35em 0.7em;"}
+<i class="fa-solid fa-hand-fist" style="color: #8b743d;"></i> **Use of force records**\
+England and Wales: force-level annual statistics; some cities elsewhere (e.g., Chicago) release incident-level records\
+[<i class="fa-solid fa-link"></i> gov.uk; city open data]{style="color: #666; font-size: 0.85em;"}
+:::
+::: {style="border: 2px solid #8b743d; border-radius: 10px; padding: 0.35em 0.7em;"}
+<i class="fa-solid fa-comment-slash" style="color: #8b743d;"></i> **Complaints data**\
+Chicago: complaints against individual officers\
+[<i class="fa-solid fa-link"></i> Chicago Civic Police Data Project]{style="color: #666; font-size: 0.85em;"}
+:::
+::::
+
+</div>
+
+
+## <i class="fa-solid fa-book-open" style="color: #8b743d; font-size: 0.7em;"></i> Qualitative data
+
+[Texts, images and interactions that show how policing is done, explained and experienced]{style="font-style: italic; color: #666; font-size: 0.8em;"}
+
+<div style="font-size: 0.59em">
+
+:::: {style="display: grid; grid-template-columns: 1fr 1fr; gap: 0.6em;"}
+::: {style="border: 2px solid #8b743d; border-radius: 10px; padding: 0.35em 0.7em;"}
+<i class="fa-solid fa-file-lines" style="color: #8b743d;"></i> **Official reviews and inquiries**\
+e.g., the Casey Review (2023); HMICFRS inspections; Home Affairs Committee inquiries\
+[<i class="fa-solid fa-link"></i> gov.uk; HMICFRS; parliament.uk]{style="color: #666; font-size: 0.85em;"}
+:::
+::: {style="border: 2px solid #8b743d; border-radius: 10px; padding: 0.35em 0.7em;"}
+<i class="fa-solid fa-hashtag" style="color: #8b743d;"></i> **Social media**\
+Police forces' own posts; public reactions to policing\
+[<i class="fa-solid fa-link"></i> Platform archives; manual collection]{style="color: #666; font-size: 0.85em;"}
+:::
+::: {style="border: 2px solid #8b743d; border-radius: 10px; padding: 0.35em 0.7em;"}
+<i class="fa-solid fa-display" style="color: #8b743d;"></i> **Digital ethnography**\
+Observing online spaces where policing is discussed: forums, comment threads, campaign groups\
+[<i class="fa-solid fa-link"></i> Public online communities]{style="color: #666; font-size: 0.85em;"}
+:::
+::: {style="border: 2px solid #8b743d; border-radius: 10px; padding: 0.35em 0.7em;"}
+<i class="fa-solid fa-comments" style="color: #8b743d;"></i> **Complaints records**\
+What people complain about, and how complaints are handled\
+[<i class="fa-solid fa-link"></i> Chicago Civic Police Data Project]{style="color: #666; font-size: 0.85em;"}
+:::
+::: {style="grid-column: 1 / -1; border: 2px solid #8b743d; border-radius: 10px; padding: 0.35em 0.7em;"}
+<i class="fa-solid fa-newspaper" style="color: #8b743d;"></i> **News media and documentaries**\
+How police, police violence and scandals are framed\
+[<i class="fa-solid fa-link"></i> Nexis; Box of Broadcasts (University Library)]{style="color: #666; font-size: 0.85em;"}
+:::
+::::
+
+</div>
+
+
+## <i class="fa-solid fa-map-location-dot" style="color: #8b743d; font-size: 0.7em;"></i> Look beyond England and Wales
+
+[Example: complaints against the police in Chicago]{style="font-style: italic; color: #666; font-size: 0.8em;"}
+
+:::: {style="display: flex; gap: 1.5em; align-items: center; margin-top: -0.3em;"}
+::: {style="flex: 0 0 auto; text-align: center;"}
+![](presentation_files/sqf_map.svg){height="480px"}
+:::
+::: {style="flex: 1; font-size: 0.72em;"}
+<i class="fa-solid fa-landmark" style="color: #8b743d;"></i> The **Invisible Institute**'s Civic Police Data Project makes **every complaint filed against Chicago Police Department officers, 1988--2018**, publicly available
+
+<i class="fa-solid fa-chart-column" style="color: #8b743d;"></i> **Quantitative**: complaints by officer, neighbourhood, type of allegation and outcome
+
+<i class="fa-solid fa-file-lines" style="color: #8b743d;"></i> **Qualitative**: complaint narratives and investigation documents
+
+<i class="fa-solid fa-link" style="color: #8b743d;"></i> [cpdp.co](https://cpdp.co)
+
+$\leadsto$ Some of the richest policing data, quantitative *and* qualitative, are outside England and Wales
+:::
+::::
+
+## References {.scrollable}
+
+::: {#refs style="font-size: 0.55em;"}
+:::
