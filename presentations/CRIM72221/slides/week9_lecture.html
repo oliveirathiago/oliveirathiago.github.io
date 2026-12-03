@@ -1,0 +1,1435 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<script src="week9_lecture_files/libs/clipboard/clipboard.min.js"></script>
+<script src="week9_lecture_files/libs/quarto-html/tabby.min.js"></script>
+<script src="week9_lecture_files/libs/quarto-html/popper.min.js"></script>
+<script src="week9_lecture_files/libs/quarto-html/tippy.umd.min.js"></script>
+<link href="week9_lecture_files/libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="week9_lecture_files/libs/quarto-html/light-border.css" rel="stylesheet">
+<link href="week9_lecture_files/libs/quarto-html/quarto-syntax-highlighting-7b89279ff1a6dce999919e0e67d4d9ec.css" rel="stylesheet" id="quarto-text-highlighting-styles"><meta charset="utf-8">
+  <meta name="generator" content="quarto-1.8.25">
+
+  <meta name="author" content="Thiago R. Oliveira">
+  <meta name="dcterms.date" content="2026-12-04">
+  <title>Qualitative Research Design II: Interviews &amp; Focus Groups</title>
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, minimal-ui">
+  <link rel="stylesheet" href="week9_lecture_files/libs/revealjs/dist/reset.css">
+  <link rel="stylesheet" href="week9_lecture_files/libs/revealjs/dist/reveal.css">
+  <style>
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    ul.task-list{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+      vertical-align: middle;
+    }
+    /* CSS for citations */
+    div.csl-bib-body { }
+    div.csl-entry {
+      clear: both;
+      margin-bottom: 0em;
+    }
+    .hanging-indent div.csl-entry {
+      margin-left:2em;
+      text-indent:-2em;
+    }
+    div.csl-left-margin {
+      min-width:2em;
+      float:left;
+    }
+    div.csl-right-inline {
+      margin-left:2em;
+      padding-left:1em;
+    }
+    div.csl-indent {
+      margin-left: 2em;
+    }  </style>
+  <link rel="stylesheet" href="week9_lecture_files/libs/revealjs/dist/theme/quarto-99eeafcedac04850354b682963cedae3.css">
+  <link rel="stylesheet" href="data/styles.css">
+  <link href="week9_lecture_files/libs/revealjs/plugin/quarto-line-highlight/line-highlight.css" rel="stylesheet">
+  <link href="week9_lecture_files/libs/revealjs/plugin/reveal-menu/menu.css" rel="stylesheet">
+  <link href="week9_lecture_files/libs/revealjs/plugin/reveal-menu/quarto-menu.css" rel="stylesheet">
+  <link href="week9_lecture_files/libs/revealjs/plugin/quarto-support/footer.css" rel="stylesheet">
+  <style type="text/css">
+    .reveal div.sourceCode {
+      margin: 0;
+      overflow: auto;
+    }
+    .reveal div.hanging-indent {
+      margin-left: 1em;
+      text-indent: -1em;
+    }
+    .reveal .slide:not(.center) {
+      height: 100%;
+    }
+    .reveal .slide.scrollable {
+      overflow-y: auto;
+    }
+    .reveal .footnotes {
+      height: 100%;
+      overflow-y: auto;
+    }
+    .reveal .slide .absolute {
+      position: absolute;
+      display: block;
+    }
+    .reveal .footnotes ol {
+      counter-reset: ol;
+      list-style-type: none; 
+      margin-left: 0;
+    }
+    .reveal .footnotes ol li:before {
+      counter-increment: ol;
+      content: counter(ol) ". "; 
+    }
+    .reveal .footnotes ol li > p:first-child {
+      display: inline-block;
+    }
+    .reveal .slide ul,
+    .reveal .slide ol {
+      margin-bottom: 0.5em;
+    }
+    .reveal .slide ul li,
+    .reveal .slide ol li {
+      margin-top: 0.4em;
+      margin-bottom: 0.2em;
+    }
+    .reveal .slide ul[role="tablist"] li {
+      margin-bottom: 0;
+    }
+    .reveal .slide ul li > *:first-child,
+    .reveal .slide ol li > *:first-child {
+      margin-block-start: 0;
+    }
+    .reveal .slide ul li > *:last-child,
+    .reveal .slide ol li > *:last-child {
+      margin-block-end: 0;
+    }
+    .reveal .slide .columns:nth-child(3) {
+      margin-block-start: 0.8em;
+    }
+    .reveal blockquote {
+      box-shadow: none;
+    }
+    .reveal .tippy-content>* {
+      margin-top: 0.2em;
+      margin-bottom: 0.7em;
+    }
+    .reveal .tippy-content>*:last-child {
+      margin-bottom: 0.2em;
+    }
+    .reveal .slide > img.stretch.quarto-figure-center,
+    .reveal .slide > img.r-stretch.quarto-figure-center {
+      display: block;
+      margin-left: auto;
+      margin-right: auto; 
+    }
+    .reveal .slide > img.stretch.quarto-figure-left,
+    .reveal .slide > img.r-stretch.quarto-figure-left  {
+      display: block;
+      margin-left: 0;
+      margin-right: auto; 
+    }
+    .reveal .slide > img.stretch.quarto-figure-right,
+    .reveal .slide > img.r-stretch.quarto-figure-right  {
+      display: block;
+      margin-left: auto;
+      margin-right: 0; 
+    }
+  </style>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="quarto-light">
+  <div class="reveal">
+    <div class="slides">
+
+<section id="title-slide" class="quarto-title-block center">
+  <h1 class="title">Qualitative Research Design II: Interviews &amp; Focus Groups</h1>
+  <p class="subtitle">CRIM72221: Criminological Research Methods | Week 9</p>
+
+<div class="quarto-title-authors">
+<div class="quarto-title-author">
+<div class="quarto-title-author-name">
+Thiago R. Oliveira 
+</div>
+        <p class="quarto-title-affiliation">
+            University of Manchester
+          </p>
+    </div>
+</div>
+
+  <p class="date">4 December 2026</p>
+</section>
+<section id="todays-session" class="slide level2">
+<h2>Today’s session</h2>
+<p>&nbsp;</p>
+<ul>
+<li>Why qualitative?</li>
+<li>Interviews</li>
+<li>Focus groups</li>
+<li>Sampling</li>
+<li>Qualitative analysis</li>
+<li>Data quality</li>
+</ul>
+</section>
+<section id="brainstorm" class="slide level2 center">
+<h2>Brainstorm</h2>
+<p>&nbsp;</p>
+<div style="text-align: center; font-size: 1.2em;">
+<p><i class="fa-solid fa-brain"></i></p>
+<p>&nbsp;</p>
+<p>You are researching gang members’ motivations for violence</p>
+<p>&nbsp;</p>
+<p>Which assumptions about knowledge justify a qualitative approach here?</p>
+</div>
+</section>
+<section id="why-qualitative-methods" class="slide level2">
+<h2>Why qualitative methods?</h2>
+<div class="fragment" data-fragment-index="2;&quot;">
+<ul>
+<li><strong>Subjective knowledge &amp; meaning-making</strong>: reality is socially constructed; motivations are rooted in personal, emotional, and social contexts</li>
+<li><strong>Context matters</strong>: violence is shaped by community, history, and group norms</li>
+</ul>
+</div>
+<div class="fragment" data-fragment-index="3;&quot;">
+<ul>
+<li><strong>Complex and hidden processes</strong>: trauma, loyalty, power, identity <span class="math inline">\(\leadsto\)</span> best explored through open-ended, iterative methods</li>
+<li><strong>Giving voice to marginalised populations</strong>: marginalised groups are often stereotyped in official records</li>
+</ul>
+</div>
+<div class="fragment" data-fragment-index="4;&quot;">
+<ul>
+<li><strong>Flexibility and responsiveness</strong>: the design can adapt as insights (and access) emerge</li>
+</ul>
+</div>
+</section>
+<section id="qualitative-vs.-quantitative" class="slide level2">
+<h2>Qualitative vs.&nbsp;quantitative</h2>
+<p>&nbsp;</p>
+<table class="caption-top">
+<colgroup>
+<col style="width: 17%">
+<col style="width: 40%">
+<col style="width: 41%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;"></th>
+<th style="text-align: left;">Qualitative</th>
+<th style="text-align: left;">Quantitative</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><strong>Purpose</strong></td>
+<td style="text-align: left;">Answer “why?” and “how” questions</td>
+<td style="text-align: left;">Answer “how many/much?” / “whether” questions</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Data type</strong></td>
+<td style="text-align: left;">Observations, symbols, words</td>
+<td style="text-align: left;">Numbers / countable data / statistical outputs</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>Approach</strong></td>
+<td style="text-align: left;">Observe and interpret</td>
+<td style="text-align: left;">Measure and test</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Analysis</strong></td>
+<td style="text-align: left;">Grouping common data (non-statistical)</td>
+<td style="text-align: left;">Statistical analysis</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section>
+<section id="interviews" class="title-slide slide level1 center">
+<h1>Interviews</h1>
+
+</section>
+<section id="what-is-an-interview" class="slide level2">
+<h2>What is an interview?</h2>
+<p>&nbsp;</p>
+<ul>
+<li>A method for gathering <em>rich</em>, <em>detailed</em> data</li>
+</ul>
+<p>&nbsp;</p>
+<ul>
+<li>Focused on <strong>meaning</strong>, <strong>experience</strong>, and <strong>perspective</strong></li>
+</ul>
+<p>&nbsp;</p>
+<ul>
+<li>Typically one-on-one, but can be adapted (e.g., dyads, virtual)</li>
+</ul>
+</section>
+<section id="types-of-interviews" class="slide level2">
+<h2>Types of interviews</h2>
+<p>&nbsp;</p>
+<div style="font-size: 0.75em">
+<div style="display: flex; gap: 1.5em;">
+<div style="flex: 1;">
+<div class="fragment" data-fragment-index="2;&quot;">
+<p><strong>Structured</strong></p>
+<p>Specific, close-ended, focused on facts</p>
+<p>&nbsp;</p>
+<blockquote>
+<p><em>“How many times have you attended the anger management programme?”</em></p>
+</blockquote>
+</div>
+</div>
+<div style="flex: 1;">
+<div class="fragment" data-fragment-index="3;&quot;">
+<p><strong>Semi-structured</strong></p>
+<p>Follows a guide, but allows exploration of meanings and feelings</p>
+<p>&nbsp;</p>
+<blockquote>
+<p><em>“Can you tell me about your experience with the anger management programme?”</em></p>
+</blockquote>
+</div>
+</div>
+<div style="flex: 1;">
+<div class="fragment" data-fragment-index="4;&quot;">
+<p><strong>Unstructured</strong></p>
+<p>Participant-led, narrative-driven, highly contextual</p>
+<p>&nbsp;</p>
+<blockquote>
+<p><em>“I’m interested in hearing your story—start wherever you’d like.”</em></p>
+</blockquote>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section id="interview-stages" class="slide level2">
+<h2>Interview stages</h2>
+<p>&nbsp;</p>
+<div style="font-size: 0.85em">
+<div class="fragment" data-fragment-index="2;&quot;">
+<ol type="1">
+<li><strong>Thematising</strong>: clarify the purpose and research questions</li>
+<li><strong>Designing</strong>: participants, interview guide, consent, recording, ethical clearance</li>
+<li><strong>Interviewing</strong>: rapport, active listening, flexibility <span class="math inline">\(\leadsto\)</span> general before sensitive topics</li>
+</ol>
+</div>
+<div class="fragment" data-fragment-index="3;&quot;">
+<ol start="4" type="1">
+<li><strong>Transcribing</strong>: turning oral data into written text</li>
+<li><strong>Analysing</strong>: identify patterns, themes, contradictions, narratives (often begins <em>during</em> data collection)</li>
+</ol>
+</div>
+<div class="fragment" data-fragment-index="4;&quot;">
+<ol start="6" type="1">
+<li><strong>Verifying</strong>: check reliability and vality of the findings; peer debriefing, triangulation, member checks</li>
+<li><strong>Reporting</strong>: participants’ voices <em>and</em> the researcher’s interpretation <span class="citation" data-cites="kvale2009interviews">(<a href="#/references" role="doc-biblioref" onclick="">Kvale and Brinkmann 2009</a>)</span></li>
+</ol>
+</div>
+</div>
+</section>
+<section id="bad-and-good-interviews" class="slide level2">
+<h2>Bad and good interviews</h2>
+<p>&nbsp;</p>
+<!-- Check this is the video from last year's slides (it was embedded, not linked) -->
+<iframe data-external="1" src="https://www.youtube.com/embed/9t-_hYjAKww" width="960" height="540" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen=""></iframe>
+</section>
+<section id="what-makes-a-good-interview" class="slide level2">
+<h2>What makes a good interview?</h2>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<ul>
+<li><i class="fa-solid fa-ear-listen fa-fw"></i> <strong>Active listening</strong>: be fully present, don’t interrupt</li>
+<li><i class="fa-solid fa-handshake fa-fw"></i> <strong>Rapport and trust</strong>: warm-up questions, shared understanding</li>
+<li><i class="fa-solid fa-arrows-split-up-and-left fa-fw"></i> <strong>Flexibility</strong>: adapt questions while staying on topic</li>
+<li><i class="fa-solid fa-lightbulb fa-fw"></i> <strong>Clarity</strong>: avoid jargon, check for understanding</li>
+<li><i class="fa-solid fa-heart fa-fw"></i> <strong>Sensitivity</strong>: respect boundaries and emotional responses</li>
+</ul>
+</section>
+<section id="activity-interview-critique" class="slide level2">
+<h2>Activity: Interview critique</h2>
+<p>&nbsp;</p>
+<div style="font-size: 0.75em">
+<p>Semi-structured interview with an ex-offender <span class="math inline">\(\leadsto\)</span> note <em>strengths</em> &amp; <em>weaknesses</em></p>
+<blockquote>
+<p><strong>Interviewer</strong>: Thanks for joining me today. Can you tell me about the first time you got involved in a robbery?<br>
+<strong>Participant</strong>: Uh, yeah. I was 15, and I guess I was just trying to fit in with this crew in my neighbourhood.<br>
+<strong>I</strong>: So, you were peer-pressured, right?<br>
+<strong>P</strong>: Maybe a little. But it was also that I needed money, and my mum—<em>(interrupted)</em><br>
+<strong>I</strong>: Right, so it was mostly about financial stress and your environment?<br>
+<strong>P</strong>: Yeah, but also like, I didn’t think much about consequences.<br>
+<strong>I</strong>: That makes sense. A lot of people in your situation probably don’t see alternatives. So did you keep doing it after that?<br>
+<strong>P</strong>: Yeah, off and on for a couple years. Mostly shops, phones. Nothing big.</p>
+</blockquote>
+</div>
+</section>
+<section id="activity-interview-critique-1" class="slide level2">
+<h2>Activity: Interview critique</h2>
+<p>&nbsp;</p>
+<div style="font-size: 0.8em">
+<table class="caption-top">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 42%">
+<col style="width: 23%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Issue</th>
+<th style="text-align: left;">Example</th>
+<th style="text-align: left;">Fix</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Leading questions</td>
+<td style="text-align: left;">“So you were peer-pressured, right?”</td>
+<td style="text-align: left;">“What motivated you at the time?”</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Interruption</td>
+<td style="text-align: left;">Cuts off the participant</td>
+<td style="text-align: left;">Allow silence: “Tell me more about that”</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Confirming assumptions</td>
+<td style="text-align: left;">“That makes sense” imposes interviewer’s judgement</td>
+<td style="text-align: left;">Neutral prompts: “How did that feel for you?”</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Overgeneralisation</td>
+<td style="text-align: left;">“A lot of people in your situation…” risks stereotyping</td>
+<td style="text-align: left;">Focus on the participant’s own experience</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<section id="interviews-strengths-limitations" class="slide level2">
+<h2>Interviews: Strengths &amp; limitations</h2>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<div style="font-size: 0.8em">
+<table class="caption-top">
+<colgroup>
+<col style="width: 11%">
+<col style="width: 40%">
+<col style="width: 48%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;"></th>
+<th style="text-align: left;">Strengths</th>
+<th style="text-align: left;">Limitations</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><strong>Structured</strong></td>
+<td style="text-align: left;">Replicable, comparable, efficient for large samples</td>
+<td style="text-align: left;">Lacks depth; little room for new ideas</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Semi-structured</strong></td>
+<td style="text-align: left;">Balances focus and flexibility</td>
+<td style="text-align: left;">Requires a skilled interviewer; more time-consuming</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>Unstructured</strong></td>
+<td style="text-align: left;">Rapport; participant-led; ideal for sensitive topics</td>
+<td style="text-align: left;">Harder to analyse; high risk of interviewer bias</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section></section>
+<section>
+<section id="focus-groups" class="title-slide slide level1 center">
+<h1>Focus groups</h1>
+
+</section>
+<section id="what-is-a-focus-group" class="slide level2">
+<h2>What is a focus group?</h2>
+<p>&nbsp;</p>
+<ul>
+<li>Group discussion with <strong>6–8 participants</strong>, led by a moderator following a topic guide</li>
+<li><strong>Aim</strong>: explore views, experiences, and <em>interactions</em>—how and why people behave in certain ways</li>
+<li>Less appropriate for <strong>sensitive topics</strong> participants may not disclose in a group</li>
+</ul>
+</section>
+<section id="focus-groups-good-practice" class="slide level2">
+<h2>Focus groups: Good practice</h2>
+<p>&nbsp;</p>
+<ul>
+<li>Diverse but <em>comparable</em> group composition (similar backgrounds, experiences)</li>
+<li>Neutral facilitation; balance participation</li>
+<li>60–90 minutes, semi-structured guide</li>
+<li>Ground rules: respect, turn-taking, confidentiality</li>
+<li>Observe non-verbal cues and group tensions</li>
+<li>Use codes or pseudonyms in your notes</li>
+</ul>
+</section>
+<section id="focus-groups-strengths-limitations" class="slide level2">
+<h2>Focus groups: Strengths &amp; limitations</h2>
+<p>&nbsp;</p>
+<div class="columns">
+<div class="column" style="width:50%;">
+<p><strong>Strengths</strong></p>
+<ul>
+<li>Group dynamics and shared norms</li>
+<li>Rich discussion, new ideas</li>
+<li>Efficient: many participants at once</li>
+<li>Useful to generate hypotheses or test materials (e.g., policies, programmes)</li>
+</ul>
+</div><div class="column" style="width:50%;">
+<p><strong>Limitations</strong></p>
+<ul>
+<li>Groupthink, dominant voices</li>
+<li>Confidentiality is hard to ensure</li>
+<li>Not ideal for sensitive topics</li>
+<li>Overlapping speech complicates analysis</li>
+</ul>
+</div></div>
+</section>
+<section id="interviews-vs.-focus-groups" class="slide level2">
+<h2>Interviews vs.&nbsp;focus groups</h2>
+<p>&nbsp;</p>
+<div style="font-size: 0.8em">
+<table class="caption-top">
+<colgroup>
+<col style="width: 10%">
+<col style="width: 41%">
+<col style="width: 48%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;"></th>
+<th style="text-align: left;">Interviews</th>
+<th style="text-align: left;">Focus groups</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><strong>Interaction</strong></td>
+<td style="text-align: left;">One-on-one; researcher controls the flow</td>
+<td style="text-align: left;">Group; researcher <em>facilitates</em></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Data focus</strong></td>
+<td style="text-align: left;">Individual experiences and meanings</td>
+<td style="text-align: left;">Social norms, consensus, disagreement</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>Depth vs.&nbsp;breadth</strong></td>
+<td style="text-align: left;">Deeper per person</td>
+<td style="text-align: left;">Broader range of views</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Structure</strong></td>
+<td style="text-align: left;">Easily adapted per participant</td>
+<td style="text-align: left;">Can become unpredictable</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>Ethics</strong></td>
+<td style="text-align: left;">Easier confidentiality; suits vulnerable groups</td>
+<td style="text-align: left;">Confidentiality harder; peer pressure</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<section id="activity-planning-a-focus-group" class="slide level2">
+<h2>Activity: Planning a focus group</h2>
+<p>&nbsp;</p>
+<p>You’re planning a focus group with <strong>young people recently released from youth custody</strong> to explore how they perceive community supervision</p>
+<p>&nbsp;</p>
+<ol type="1">
+<li>How would you design the group composition?</li>
+</ol>
+<p>&nbsp;</p>
+<ol start="2" type="1">
+<li>What questions might you ask to spark discussion?</li>
+</ol>
+<p>&nbsp;</p>
+<ol start="3" type="1">
+<li>What ethical issues should you consider?</li>
+</ol>
+</section>
+<section id="activity-planning-a-focus-group-1" class="slide level2">
+<h2>Activity: Planning a focus group</h2>
+<p>&nbsp;</p>
+<div style="font-size: 0.8em">
+<p><strong>1) Composition</strong>: 6–8 participants with similar recent experiences; avoid power differences (e.g., staff and clients)</p>
+<p>&nbsp;</p>
+<p><strong>2) Questions</strong>: open, relatable, no jargon</p>
+<ul>
+<li><em>“What was your first day like after being released?”</em></li>
+<li><em>“What has helped—or made it harder—to stay out of trouble?”</em></li>
+</ul>
+<p>&nbsp;</p>
+<p><strong>3) Ethics</strong>: confidentiality, dominant participants, sensitive disclosures (incl.&nbsp;self-incrimination), peer pressure</p>
+<p><span class="math inline">\(\leadsto\)</span> Ground rules, icebreakers, a neutral space, a support plan, one-on-one follow-ups if needed</p>
+</div>
+</section></section>
+<section>
+<section id="sampling" class="title-slide slide level1 center">
+<h1>Sampling</h1>
+<!--
+## Non-probability sampling
+
+&nbsp;
+
+:::: {.columns}
+::: {.column width="50%"}
+* **Convenience**: whoever is available
+* **Purposive**: selected on criteria relevant to the research question
+* **Snowball**: participants refer others
+* **Quota**: fixed numbers per subgroup
+:::
+
+::: {.column width="50%"}
+**Sample size**
+
+Not about statistical power $\leadsto$ *saturation* (with caution)
+
+**Trade-off**
+
+Quicker and easier, but less generalisable than probability sampling
+:::
+::::
+-->
+</section>
+<section id="non-probability-sampling" class="slide level2">
+<h2>Non-probability sampling</h2>
+<p>&nbsp;</p>
+<div style="display: flex; align-items: center; gap: 1.5em;">
+<div style="flex: 0 0 70%;">
+<svg viewbox="0 0 1000 640" width="100%" xmlns="http://www.w3.org/2000/svg">
+<defs> <g id="p"><circle cx="0" cy="-17" r="8"></circle><path d="M-11,14 V-1 a11,11 0 0 1 22,0 V14 Z"></path></g> <g id="s"><ellipse cx="0" cy="19" rx="17" ry="5" fill="none" stroke="#5b6470" stroke-width="1.5"></ellipse><path d="M-5,2 l4,4 l7,-8" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"></path></g> <marker id="a" viewbox="0 0 10 10" refx="9" refy="5" markerwidth="7" markerheight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6470"></path></marker> </defs> <g stroke="#c9c4b8" stroke-width="1.5"><line x1="500" y1="20" x2="500" y2="620"></line><line x1="20" y1="320" x2="980" y2="320"></line></g> <g font-size="26" fill="currentColor"> <text x="250" y="28" text-anchor="middle" font-weight="bold">Convenience</text> <text x="250" y="52" text-anchor="middle" font-size="19" font-style="italic">whoever is available</text> <text x="750" y="28" text-anchor="middle" font-weight="bold">Purposive</text> <text x="750" y="52" text-anchor="middle" font-size="19" font-style="italic">selected on criteria</text> <text x="250" y="348" text-anchor="middle" font-weight="bold">Snowball</text> <text x="250" y="372" text-anchor="middle" font-size="19" font-style="italic">participants refer others</text> <text x="750" y="348" text-anchor="middle" font-weight="bold">Quota</text> <text x="750" y="372" text-anchor="middle" font-size="19" font-style="italic">fixed numbers per subgroup</text> </g> <g stroke="#5b6470" stroke-width="1.5"> <line x1="227" y1="100" x2="214" y2="103" marker-end="url(#a)"></line> <line x1="273" y1="100" x2="286" y2="103" marker-end="url(#a)"></line> <line x1="238" y1="116" x2="220" y2="149" marker-end="url(#a)"></line> <line x1="250" y1="119" x2="250" y2="150" marker-end="url(#a)"></line> <line x1="262" y1="116" x2="280" y2="149" marker-end="url(#a)"></line> <line x1="726" y1="104" x2="680" y2="101" marker-end="url(#a)"></line> <line x1="773" y1="113" x2="912" y2="160" marker-end="url(#a)"></line> <line x1="761" y1="126" x2="786" y2="173" marker-end="url(#a)"></line> <line x1="734" y1="123" x2="621" y2="243" marker-end="url(#a)"></line> <line x1="750" y1="129" x2="750" y2="220" marker-end="url(#a)"></line> <line x1="231" y1="424" x2="164" y2="472" marker-end="url(#a)"></line> <line x1="125" y1="509" x2="89" y2="552" marker-end="url(#a)"></line> <line x1="140" y1="514" x2="140" y2="545" marker-end="url(#a)"></line> <line x1="155" y1="509" x2="191" y2="552" marker-end="url(#a)"></line> <line x1="269" y1="424" x2="336" y2="472" marker-end="url(#a)"></line> <line x1="345" y1="509" x2="309" y2="552" marker-end="url(#a)"></line> <line x1="360" y1="514" x2="360" y2="545" marker-end="url(#a)"></line> <line x1="375" y1="509" x2="411" y2="552" marker-end="url(#a)"></line> <line x1="729" y1="422" x2="596" y2="495" marker-end="url(#a)"></line> <line x1="731" y1="425" x2="644" y2="492" marker-end="url(#a)"></line> <line x1="735" y1="429" x2="689" y2="487" marker-end="url(#a)"></line> <line x1="765" y1="429" x2="811" y2="487" marker-end="url(#a)"></line> <line x1="769" y1="425" x2="856" y2="492" marker-end="url(#a)"></line> <line x1="771" y1="422" x2="904" y2="495" marker-end="url(#a)"></line> </g> <use href="#p" x="250" y="95" fill="#9aa0a6"></use> <use href="#p" x="185" y="110" fill="#2a6fdb"></use><use href="#s" x="185" y="110"></use> <use href="#p" x="315" y="110" fill="#2a6fdb"></use><use href="#s" x="315" y="110"></use> <use href="#p" x="205" y="175" fill="#2a6fdb"></use><use href="#s" x="205" y="175"></use> <use href="#p" x="250" y="180" fill="#2bb5a0"></use><use href="#s" x="250" y="180"></use> <use href="#p" x="295" y="175" fill="#2a6fdb"></use><use href="#s" x="295" y="175"></use> <use href="#p" x="90" y="120" fill="#2bb5a0"></use> <use href="#p" x="410" y="120" fill="#2bb5a0"></use> <use href="#p" x="130" y="185" fill="#2a6fdb"></use> <use href="#p" x="370" y="190" fill="#2a6fdb"></use> <use href="#p" x="80" y="250" fill="#2a6fdb"></use> <use href="#p" x="160" y="265" fill="#2bb5a0"></use> <use href="#p" x="240" y="265" fill="#2a6fdb"></use> <use href="#p" x="320" y="260" fill="#2a6fdb"></use> <use href="#p" x="410" y="255" fill="#2bb5a0"></use> <use href="#p" x="750" y="105" fill="#9aa0a6"></use> <use href="#p" x="570" y="110" fill="#2bb5a0"></use> <use href="#p" x="650" y="100" fill="#2bb5a0"></use><use href="#s" x="650" y="100"></use> <use href="#p" x="840" y="95" fill="#2bb5a0"></use> <use href="#p" x="910" y="95" fill="#2a6fdb"></use> <use href="#p" x="940" y="170" fill="#2bb5a0"></use><use href="#s" x="940" y="170"></use> <use href="#p" x="590" y="190" fill="#2a6fdb"></use> <use href="#p" x="660" y="180" fill="#2a6fdb"></use> <use href="#p" x="870" y="180" fill="#2a6fdb"></use> <use href="#p" x="800" y="200" fill="#2a6fdb"></use><use href="#s" x="800" y="200"></use> <use href="#p" x="600" y="265" fill="#2bb5a0"></use><use href="#s" x="600" y="265"></use> <use href="#p" x="690" y="255" fill="#2a6fdb"></use> <use href="#p" x="750" y="250" fill="#2a6fdb"></use><use href="#s" x="750" y="250"></use> <use href="#p" x="830" y="260" fill="#2bb5a0"></use> <use href="#p" x="910" y="255" fill="#2bb5a0"></use> <use href="#p" x="250" y="410" fill="#9aa0a6"></use> <use href="#p" x="140" y="490" fill="#2bb5a0"></use><use href="#s" x="140" y="490"></use> <use href="#p" x="70" y="575" fill="#2bb5a0"></use><use href="#s" x="70" y="575"></use> <use href="#p" x="140" y="575" fill="#2bb5a0"></use><use href="#s" x="140" y="575"></use> <use href="#p" x="210" y="575" fill="#2bb5a0"></use><use href="#s" x="210" y="575"></use> <use href="#p" x="360" y="490" fill="#2a6fdb"></use><use href="#s" x="360" y="490"></use> <use href="#p" x="290" y="575" fill="#2a6fdb"></use><use href="#s" x="290" y="575"></use> <use href="#p" x="360" y="575" fill="#2a6fdb"></use><use href="#s" x="360" y="575"></use> <use href="#p" x="430" y="575" fill="#2a6fdb"></use><use href="#s" x="430" y="575"></use> <use href="#p" x="750" y="410" fill="#9aa0a6"></use> <use href="#p" x="570" y="510" fill="#2bb5a0"></use><use href="#s" x="570" y="510"></use> <use href="#p" x="620" y="510" fill="#2bb5a0"></use><use href="#s" x="620" y="510"></use> <use href="#p" x="670" y="510" fill="#2bb5a0"></use><use href="#s" x="670" y="510"></use> <use href="#p" x="570" y="582" fill="#2bb5a0"></use> <use href="#p" x="620" y="582" fill="#2bb5a0"></use> <use href="#p" x="670" y="582" fill="#2bb5a0"></use> <use href="#p" x="830" y="510" fill="#2a6fdb"></use><use href="#s" x="830" y="510"></use> <use href="#p" x="880" y="510" fill="#2a6fdb"></use><use href="#s" x="880" y="510"></use> <use href="#p" x="930" y="510" fill="#2a6fdb"></use><use href="#s" x="930" y="510"></use> <use href="#p" x="830" y="582" fill="#2a6fdb"></use> <use href="#p" x="880" y="582" fill="#2a6fdb"></use> <use href="#p" x="930" y="582" fill="#2a6fdb"></use>
+</svg>
+</div>
+<div style="flex: 1; font-size: 0.8em;">
+<p><strong>Sample size</strong></p>
+<p>Not about statistical power</p>
+<p><span class="math inline">\(\leadsto\)</span> <em>saturation</em> (with caution)</p>
+<p>&nbsp;</p>
+<p><strong>Trade-off</strong></p>
+<p>Quicker and easier, but less generalisable than probability sampling</p>
+</div>
+</div>
+</section>
+<section id="activity-sampling-challenge" class="slide level2">
+<h2>Activity: Sampling challenge</h2>
+<p>&nbsp;</p>
+<p>You want to study the experiences of <strong>formerly incarcerated transgender people</strong></p>
+<p>&nbsp;</p>
+<p><span class="math inline">\(\leadsto\)</span> Design a sampling strategy</p>
+<p>&nbsp;</p>
+<div class="fragment">
+<p><strong>Solutions:</strong></p>
+<p>&nbsp;</p>
+<ul>
+<li><strong>Snowball</strong> sampling from activist organisations</li>
+<li><strong>Gatekeepers</strong>: social workers, NGOs</li>
+<li><strong>Purposive</strong> criteria: age, region, time since release</li>
+</ul>
+</div>
+</section></section>
+<section>
+<section id="qualitative-analysis" class="title-slide slide level1 center">
+<h1>Qualitative analysis</h1>
+
+</section>
+<section id="from-conversation-to-data" class="slide level2">
+<h2>From conversation to data</h2>
+<p>&nbsp;</p>
+<ul>
+<li>Setting and recording</li>
+<li>Field notes and interviewer reflexivity</li>
+</ul>
+<p>&nbsp;</p>
+<ul>
+<li><strong>Transcription</strong>
+<ul>
+<li>Verbatim vs.&nbsp;intelligent</li>
+<li>With or without behaviour (laughing, crying, pausing), dialect, filler words</li>
+<li>Depends on your analysis… and it’s time-consuming</li>
+</ul></li>
+</ul>
+</section>
+<section id="types-of-analysis" class="slide level2">
+<h2>Types of analysis</h2>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<div style="font-size: 1.1em">
+<div class="columns">
+<div class="column" style="width:50%;">
+<p><i class="fa-solid fa-layer-group fa-fw"></i> Thematic</p>
+<p>&nbsp;</p>
+<p><i class="fa-solid fa-masks-theater fa-fw"></i> Narrative</p>
+<p>&nbsp;</p>
+<p><i class="fa-solid fa-seedling fa-fw"></i> Grounded theory</p>
+</div><div class="column" style="width:50%;">
+<p><i class="fa-solid fa-file-lines fa-fw"></i> Content</p>
+<p>&nbsp;</p>
+<p><i class="fa-solid fa-comments fa-fw"></i> Discourse</p>
+<p>&nbsp;</p>
+<p><i class="fa-solid fa-magnifying-glass fa-fw"></i> Analytic induction</p>
+</div></div>
+</div>
+<!--
+## Thematic, content, and discourse analysis
+
+<div style="font-size: 0.85em">
+
+**Thematic analysis**: the most common; six-phase framework to identify themes and patterns [@braun2006using]
+
+* e.g., motivations behind sexual homicide [@kerr2016thematic]
+
+**Content analysis**: the presence, frequency, and relationships of words, themes, or concepts
+
+* e.g., 35 years of serial murder in film [@call2019serial]
+
+**Discourse analysis**: how language reproduces social "scripts" and value systems
+
+* e.g., child sex offender narratives in South Africa [@naidoo2021child]
+
+</div>
+-->
+</section>
+<section id="thematic-analysis" class="slide level2">
+<h2>Thematic analysis</h2>
+<p>Identifying, analysing, and reporting <em>patterns</em> (themes) across a dataset <span class="citation" data-cites="braun2006using">(<a href="#/references" role="doc-biblioref" onclick="">Braun and Clarke 2006</a>)</span></p>
+<div style="display: flex; align-items: stretch; gap: 0.3em; margin-top: 0.6em; font-size: 0.55em; text-align: center;">
+<div style="flex: 1; background: rgba(255,255,255,0.6); border-top: 5px solid #2bb5a0; border-radius: 8px; padding: 0.6em 0.4em;">
+<p><span style="display: inline-block; width: 1.7em; height: 1.7em; line-height: 1.7em; border-radius: 50%; background: #2bb5a0; color: white; font-weight: bold;">1</span></p>
+<p><i class="fa-solid fa-book-open" style="font-size: 1.6em; color: #2bb5a0;"></i></p>
+<p><strong>Familiarising</strong></p>
+<p>Read and re-read; note initial ideas</p>
+</div>
+<div style="align-self: center;">
+<p><i class="fa-solid fa-arrow-right" style="color: #5b6470;"></i></p>
+</div>
+<div style="flex: 1; background: rgba(255,255,255,0.6); border-top: 5px solid #2bb5a0; border-radius: 8px; padding: 0.6em 0.4em;">
+<p><span style="display: inline-block; width: 1.7em; height: 1.7em; line-height: 1.7em; border-radius: 50%; background: #2bb5a0; color: white; font-weight: bold;">2</span></p>
+<p><i class="fa-solid fa-tags" style="font-size: 1.6em; color: #2bb5a0;"></i></p>
+<p><strong>Generating codes</strong></p>
+<p>Code interesting features systematically</p>
+</div>
+<div style="align-self: center;">
+<p><i class="fa-solid fa-arrow-right" style="color: #5b6470;"></i></p>
+</div>
+<div style="flex: 1; background: rgba(255,255,255,0.6); border-top: 5px solid #2bb5a0; border-radius: 8px; padding: 0.6em 0.4em;">
+<p><span style="display: inline-block; width: 1.7em; height: 1.7em; line-height: 1.7em; border-radius: 50%; background: #2bb5a0; color: white; font-weight: bold;">3</span></p>
+<p><i class="fa-solid fa-magnifying-glass" style="font-size: 1.6em; color: #2bb5a0;"></i></p>
+<p><strong>Searching for themes</strong></p>
+<p>Collate codes into candidate themes</p>
+</div>
+<div style="align-self: center;">
+<p><i class="fa-solid fa-arrow-right" style="color: #5b6470;"></i></p>
+</div>
+<div style="flex: 1; background: rgba(255,255,255,0.6); border-top: 5px solid #2a6fdb; border-radius: 8px; padding: 0.6em 0.4em;">
+<p><span style="display: inline-block; width: 1.7em; height: 1.7em; line-height: 1.7em; border-radius: 50%; background: #2a6fdb; color: white; font-weight: bold;">4</span></p>
+<p><i class="fa-solid fa-arrows-rotate" style="font-size: 1.6em; color: #2a6fdb;"></i></p>
+<p><strong>Reviewing themes</strong></p>
+<p>Check themes against the codes and the whole dataset</p>
+</div>
+<div style="align-self: center;">
+<p><i class="fa-solid fa-arrow-right" style="color: #5b6470;"></i></p>
+</div>
+<div style="flex: 1; background: rgba(255,255,255,0.6); border-top: 5px solid #2a6fdb; border-radius: 8px; padding: 0.6em 0.4em;">
+<p><span style="display: inline-block; width: 1.7em; height: 1.7em; line-height: 1.7em; border-radius: 50%; background: #2a6fdb; color: white; font-weight: bold;">5</span></p>
+<p><i class="fa-solid fa-signature" style="font-size: 1.6em; color: #2a6fdb;"></i></p>
+<p><strong>Defining &amp; naming</strong></p>
+<p>Refine what each theme is about</p>
+</div>
+<div style="align-self: center;">
+<p><i class="fa-solid fa-arrow-right" style="color: #5b6470;"></i></p>
+</div>
+<div style="flex: 1; background: rgba(255,255,255,0.6); border-top: 5px solid #2a6fdb; border-radius: 8px; padding: 0.6em 0.4em;">
+<p><span style="display: inline-block; width: 1.7em; height: 1.7em; line-height: 1.7em; border-radius: 50%; background: #2a6fdb; color: white; font-weight: bold;">6</span></p>
+<p><i class="fa-solid fa-file-pen" style="font-size: 1.6em; color: #2a6fdb;"></i></p>
+<p><strong>Producing the report</strong></p>
+<p>Vivid extracts linked back to the research question</p>
+</div>
+</div>
+<svg viewbox="0 0 1200 90" width="100%" xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="ta-arrow" viewbox="0 0 10 10" refx="5" refy="5" markerwidth="8" markerheight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6470"></path></marker></defs> <path d="M1110,4 C1110,62 90,62 90,8" fill="none" stroke="#5b6470" stroke-width="2" stroke-dasharray="7 6" marker-end="url(#ta-arrow)"></path> <text x="600" y="84" text-anchor="middle" font-size="24" font-style="italic" fill="currentColor">Recursive, not linear: move back and forth between phases</text>
+</svg>
+<p><span class="math inline">\(\leadsto\)</span> e.g., motivations behind sexual homicide <span class="citation" data-cites="kerr2016thematic">(<a href="#/references" role="doc-biblioref" onclick="">Kerr and Beech 2016</a>)</span></p>
+</section>
+<section id="content-analysis" class="slide level2">
+<h2>Content analysis</h2>
+<p>Systematically <strong>categorising</strong> and <strong>counting</strong> words, themes, or concepts in texts</p>
+<div style="display: flex; align-items: stretch; gap: 0.5em; margin-top: 0.6em; font-size: 0.55em;">
+<div style="flex: 1.1; background: rgba(255,255,255,0.6); border-top: 5px solid #5b6470; border-radius: 8px; padding: 0.6em;">
+<p><strong>1) Texts</strong> <i class="fa-solid fa-newspaper" style="color: #5b6470;"></i></p>
+<p><em>“<span style="background: #f6c9c3;">Feral</span> youths terrorise estate”</em></p>
+<p><em>“<span style="background: #c6dbf7;">Gang</span> violence: <span style="background: #c3ece5;">teen</span> stabbed”</em></p>
+<p><em>“Knife crime <span style="background: #f6c9c3;">thugs</span> jailed”</em></p>
+<p><em>“<span style="background: #c3ece5;">Schoolboy</span> killed in <span style="background: #c6dbf7;">gang</span> feud”</em></p>
+</div>
+<div style="align-self: center;">
+<p><i class="fa-solid fa-arrow-right" style="color: #5b6470;"></i></p>
+</div>
+<div style="flex: 1.1; background: rgba(255,255,255,0.6); border-top: 5px solid #5b6470; border-radius: 8px; padding: 0.6em;">
+<p><strong>2) Coding frame</strong> <i class="fa-solid fa-table-list" style="color: #5b6470;"></i></p>
+<p><span style="background: #f6c9c3; padding: 0 0.2em;">Dehumanising</span>: feral, thugs, animals</p>
+<p><span style="background: #c6dbf7; padding: 0 0.2em;">Gang framing</span>: gang, crew, postcode</p>
+<p><span style="background: #c3ece5; padding: 0 0.2em;">Victim framing</span>: teen, schoolboy, young victim</p>
+</div>
+<div style="align-self: center;">
+<p><i class="fa-solid fa-arrow-right" style="color: #5b6470;"></i></p>
+</div>
+<div style="flex: 1; background: rgba(255,255,255,0.6); border-top: 5px solid #5b6470; border-radius: 8px; padding: 0.6em;">
+<p><strong>3) Count &amp; compare</strong> <i class="fa-solid fa-chart-bar" style="color: #5b6470;"></i></p>
+<p>Gang framing<br>
+<span style="display: inline-block; width: 84%; height: 0.8em; background: #2a6fdb; border-radius: 3px;"></span> 42%</p>
+<p>Dehumanising<br>
+<span style="display: inline-block; width: 62%; height: 0.8em; background: #e07a6f; border-radius: 3px;"></span> 31%</p>
+<p>Victim framing<br>
+<span style="display: inline-block; width: 36%; height: 0.8em; background: #2bb5a0; border-radius: 3px;"></span> 18%</p>
+<p><span style="font-size: 0.8em; font-style: italic;">Illustrative data</span></p>
+</div>
+</div>
+<ul>
+<li><strong>Manifest</strong> content (what is said) vs.&nbsp;<strong>latent</strong> content (what it implies)</li>
+<li>e.g., 35 years of serial murder in film <span class="citation" data-cites="call2019serial">(<a href="#/references" role="doc-biblioref" onclick="">Call 2019</a>)</span></li>
+</ul>
+</section>
+<section id="discourse-analysis" class="slide level2">
+<h2>Discourse analysis</h2>
+<p>How language <em>constructs</em> social reality, not just describes it</p>
+<div style="display: flex; gap: 1em; margin-top: 0.5em;">
+<div style="flex: 1; background: rgba(255,255,255,0.6); border-left: 5px solid #2a6fdb; border-radius: 8px; padding: 0.5em 0.8em;">
+<p><em>“<span style="border-bottom: 3px solid #2a6fdb;">Police shoot</span> man during arrest”</em></p>
+<p><span style="font-size: 0.6em; color: #2a6fdb;"><i class="fa-solid fa-user"></i> <strong>Active voice</strong>: the police are the actors</span></p>
+</div>
+<div style="flex: 1; background: rgba(255,255,255,0.6); border-left: 5px solid #e07a6f; border-radius: 8px; padding: 0.5em 0.8em;">
+<p><em>“Man <span style="border-bottom: 3px solid #e07a6f;">dies</span> in police <span style="border-bottom: 3px solid #e07a6f;">incident</span>”</em></p>
+<p><span style="font-size: 0.6em; color: #e07a6f;"><i class="fa-solid fa-user-slash"></i> <strong>No actor</strong>: the “incident” hides who did what</span></p>
+</div>
+</div>
+<div style="text-align: center; font-size: 0.5em; font-style: italic; margin-top: 0.2em;">
+<p>Same event, two (illustrative) headlines</p>
+</div>
+<div style="display: flex; gap: 1.5em; font-size: 0.65em; margin-top: 0.4em;">
+<div style="flex: 1;">
+<ul>
+<li><i class="fa-solid fa-user fa-fw"></i> Who is the <strong>actor</strong>? Who is acted upon?</li>
+<li><i class="fa-solid fa-tag fa-fw"></i> What <strong>labels</strong> are used (“teenager” vs.&nbsp;“gang member”)?</li>
+</ul>
+</div>
+<div style="flex: 1;">
+<ul>
+<li><i class="fa-solid fa-eye-slash fa-fw"></i> What is left <strong>unsaid</strong> or taken for granted?</li>
+<li><i class="fa-solid fa-scale-balanced fa-fw"></i> Whose <strong>interests</strong> does this framing serve?</li>
+</ul>
+</div>
+</div>
+<p><span class="math inline">\(\leadsto\)</span> e.g., child sex offender narratives in South Africa <span class="citation" data-cites="naidoo2021child">(<a href="#/references" role="doc-biblioref" onclick="">Naidoo and Van Hout 2021</a>)</span></p>
+</section>
+<section id="coding" class="slide level2">
+<h2>Coding</h2>
+<p>&nbsp;</p>
+<ul>
+<li>Transcripts are <strong>coded</strong>: tagged with short descriptors of the content of a sentence or paragraph</li>
+<li>Coding makes raw data <em>sortable</em></li>
+<li>Codes can be about <span class="citation" data-cites="lofland2006analyzing">(<a href="#/references" role="doc-biblioref" onclick="">Lofland et al. 2006</a>)</span>…
+<ul>
+<li>…acts, activities, and settings</li>
+<li>…meanings, participation, and relationships</li>
+</ul></li>
+</ul>
+<p>&nbsp;</p>
+<p><span class="math inline">\(\leadsto\)</span> <strong>Identifying themes</strong>: repetitions, metaphors, similarities and differences, linguistic connections, what is <em>missing</em></p>
+</section>
+<section id="activity-coding" class="slide level2">
+<h2>Activity: Coding</h2>
+<p>&nbsp;</p>
+<p>You interviewed young men about their experiences with <strong>stop and search</strong></p>
+<p>&nbsp;</p>
+<div style="font-size: 0.8em">
+<blockquote>
+<p><em>It’s not just the way they stop you… it’s how they do it. They don’t say nothing polite. Just shove you against the wall and start asking things like you’re guilty already. I get it, some guys do bad things, but not everyone with a hoodie is up to something. It’s happened to me three times this year. Sometimes in front of my mates or my girlfriend—that’s embarrassing. Makes me angry, you know? And then they just walk off like nothing happened.</em></p>
+</blockquote>
+</div>
+<p>&nbsp;</p>
+<p><span class="math inline">\(\leadsto\)</span> What are the <strong>codes</strong>? What are the <strong>themes</strong>?</p>
+</section>
+<section id="activity-coding-1" class="slide level2">
+<h2>Activity: Coding</h2>
+<p>&nbsp;</p>
+<div style="display: flex; gap: 1.2em; font-size: 0.68em; margin-top: 0.3em;">
+<div style="flex: 1.25; line-height: 1.7;">
+<p><strong>Response</strong></p>
+<p><em>It’s not just the way they stop you… it’s <span style="background: #ffe08a; padding: 0 0.1em;">how they do it</span><sup>1</sup>. They don’t say nothing polite. Just <span style="background: #b8f0b0; padding: 0 0.1em;">shove you against the wall</span><sup>2</sup> and start asking things <span style="background: #f5b8ef; padding: 0 0.1em;">like you’re guilty already</span><sup>3</sup>. I get it, some guys do bad things, but <span style="background: #f6a9a0; padding: 0 0.1em;">not everyone with a hoodie</span><sup>4</sup> is up to something. It’s happened to me three times this year. Sometimes <span style="background: #a8ecf5; padding: 0 0.1em;">in front of my mates or my girlfriend</span><sup>5</sup>—that’s <span style="background: #d8c8f5; padding: 0 0.1em;">embarrassing</span><sup>6</sup>. Makes me <span style="background: #d8c8f5; padding: 0 0.1em;">angry</span><sup>6</sup>, you know? And then they <span style="background: #ffc999; padding: 0 0.1em;">just walk off like nothing happened</span><sup>7</sup>.</em></p>
+</div>
+<div style="flex: 1; border-left: 2px solid #c9c4b8; padding-left: 1em;">
+<p><strong>Codes</strong></p>
+<p><span style="display: inline-block; min-width: 1.4em; text-align: center; border-radius: 4px; background: #ffe08a; font-weight: bold;">1</span> Aggressive policing</p>
+<p><span style="display: inline-block; min-width: 1.4em; text-align: center; border-radius: 4px; background: #b8f0b0; font-weight: bold;">2</span> Physical intimidation</p>
+<p><span style="display: inline-block; min-width: 1.4em; text-align: center; border-radius: 4px; background: #f5b8ef; font-weight: bold;">3</span> Presumption of guilt</p>
+<p><span style="display: inline-block; min-width: 1.4em; text-align: center; border-radius: 4px; background: #f6a9a0; font-weight: bold;">4</span> Stereotyping based on appearance</p>
+<p><span style="display: inline-block; min-width: 1.4em; text-align: center; border-radius: 4px; background: #a8ecf5; font-weight: bold;">5</span> Public humiliation</p>
+<p><span style="display: inline-block; min-width: 1.4em; text-align: center; border-radius: 4px; background: #d8c8f5; font-weight: bold;">6</span> Emotional response: anger, frustration, embarrassment</p>
+<p><span style="display: inline-block; min-width: 1.4em; text-align: center; border-radius: 4px; background: #ffc999; font-weight: bold;">7</span> Lack of accountability</p>
+</div>
+<div style="flex: 1; border-left: 2px solid #c9c4b8; padding-left: 1em;">
+<p><strong>Themes</strong></p>
+<p><strong>Erosion of police legitimacy</strong><br>
+<span style="display: inline-block; min-width: 1.4em; text-align: center; border-radius: 4px; background: #ffe08a; font-weight: bold;">1</span> <span style="display: inline-block; min-width: 1.4em; text-align: center; border-radius: 4px; background: #b8f0b0; font-weight: bold;">2</span> <span style="display: inline-block; min-width: 1.4em; text-align: center; border-radius: 4px; background: #f5b8ef; font-weight: bold;">3</span> <span style="display: inline-block; min-width: 1.4em; text-align: center; border-radius: 4px; background: #ffc999; font-weight: bold;">7</span></p>
+<p><strong>Profiling</strong><br>
+<span style="display: inline-block; min-width: 1.4em; text-align: center; border-radius: 4px; background: #f5b8ef; font-weight: bold;">3</span> <span style="display: inline-block; min-width: 1.4em; text-align: center; border-radius: 4px; background: #f6a9a0; font-weight: bold;">4</span></p>
+<p><strong>Emotional impact on young people</strong><br>
+<span style="display: inline-block; min-width: 1.4em; text-align: center; border-radius: 4px; background: #a8ecf5; font-weight: bold;">5</span> <span style="display: inline-block; min-width: 1.4em; text-align: center; border-radius: 4px; background: #d8c8f5; font-weight: bold;">6</span></p>
+</div>
+</div>
+<!--
+## Activity: Coding
+
+&nbsp;
+
+<div style="font-size: 0.85em">
+
+:::: {.columns}
+::: {.column width="50%"}
+**Codes**
+
+1. Aggressive policing
+2. Physical intimidation
+3. Presumption of guilt
+4. Stereotyping based on appearance
+5. Public humiliation
+6. Anger, frustration, embarrassment
+7. Lack of accountability
+:::
+
+::: {.column width="50%"}
+**Themes**
+
+* Erosion of police legitimacy: 1, 3, 7
+* Profiling: 3, 4
+* Emotional impact on young people: 5, 6
+:::
+::::
+
+</div>
+-->
+</section>
+<section id="organising-and-displaying-qualitative-data" class="slide level2">
+<h2>Organising and displaying qualitative data</h2>
+<p>&nbsp;</p>
+<ul>
+<li><strong>Keep track of participants</strong>: ID, pseudonym, and key characteristics</li>
+<li><strong>Count your codes</strong>: frequencies and percentages of (sub)themes</li>
+<li><strong>Visualise</strong>: diagrams, flow charts, process models</li>
+<li><strong>Memos</strong> on patterns and inductive findings</li>
+<li><strong>Quotes</strong> organised by theme</li>
+</ul>
+<p><span class="math inline">\(\leadsto\)</span> Software: NVivo, MAXQDA, ATLAS.ti</p>
+</section></section>
+<section>
+<section id="data-quality" class="title-slide slide level1 center">
+<h1>Data quality</h1>
+
+</section>
+<section id="trustworthiness" class="slide level2">
+<h2>Trustworthiness</h2>
+<div style="font-size: 0.75em">
+<table class="caption-top">
+<colgroup>
+<col style="width: 17%">
+<col style="width: 35%">
+<col style="width: 18%">
+<col style="width: 30%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Criterion</th>
+<th style="text-align: left;">Meaning</th>
+<th style="text-align: left;">Quantitative parallel</th>
+<th style="text-align: left;">Strategies</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><strong>Credibility</strong></td>
+<td style="text-align: left;">Findings accurately represent participants’ experiences</td>
+<td style="text-align: left;">Internal validity</td>
+<td style="text-align: left;">Triangulation, member checking, prolonged engagement</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Dependability</strong></td>
+<td style="text-align: left;">The process is consistent and could be replicated in logic</td>
+<td style="text-align: left;">Reliability</td>
+<td style="text-align: left;">Audit trail, transparent procedures</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>Confirmability</strong></td>
+<td style="text-align: left;">Findings are shaped by the data, not researcher bias</td>
+<td style="text-align: left;">Objectivity</td>
+<td style="text-align: left;">Reflexive journaling, peer debriefing, evidence quotes</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Transferability</strong></td>
+<td style="text-align: left;">Findings apply to other contexts or groups</td>
+<td style="text-align: left;">External validity</td>
+<td style="text-align: left;">Thick description, contextual detail</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><span class="citation" data-cites="lincoln1985naturalistic">(<a href="#/references" role="doc-biblioref" onclick="">Lincoln and Guba 1985</a>)</span></p>
+</section>
+<section id="ensuring-rigour-reflexivity" class="slide level2">
+<h2>Ensuring rigour: Reflexivity</h2>
+<p>&nbsp;</p>
+<ul>
+<li><strong>Reflexivity</strong> = making the researcher’s influence on the study <em>visible</em>, not pretending it away <span class="citation" data-cites="olmosvega2023practical">(<a href="#/references" role="doc-biblioref" onclick="">Olmos-Vega et al. 2023</a>)</span></li>
+</ul>
+<p>&nbsp;</p>
+<ul>
+<li>When interpreting findings, ask…
+<ul>
+<li>…have I double-checked my findings?</li>
+<li>…what are my filters and influences?</li>
+<li>…am I adequately representing people’s voices and lives?</li>
+<li>…will my representation benefit the population of interest?</li>
+</ul></li>
+</ul>
+</section>
+<section id="take-away-message" class="slide level2">
+<h2>Take-away message</h2>
+<p>&nbsp;</p>
+<ul>
+<li>Qualitative methods explore <strong>context</strong> and <strong>meaning</strong></li>
+<li>Interviews and focus groups both allow in-depth understanding, but have <strong>different aims</strong></li>
+<li><strong>Rapport</strong> is key to good qualitative data</li>
+<li><strong>Reflexivity</strong> is crucial</li>
+<li>Thematic analysis is the most widely used method</li>
+<li><strong>Trustworthiness</strong> ensures rigour</li>
+</ul>
+</section>
+<section id="references" class="slide level2 smaller scrollable">
+<h2>References</h2>
+<div id="refs" class="references csl-bib-body hanging-indent" style="font-size: 0.6em" data-entry-spacing="0" role="list">
+<div id="ref-braun2006using" class="csl-entry" role="listitem">
+Braun, Virginia, and Victoria Clarke. 2006. <span>“Using Thematic Analysis in Psychology.”</span> <em>Qualitative Research in Psychology</em> 3 (2): 77–101. <a href="https://doi.org/10.1191/1478088706qp063oa">https://doi.org/10.1191/1478088706qp063oa</a>.
+</div>
+<div id="ref-call2019serial" class="csl-entry" role="listitem">
+Call, Chelsea. 2019. <span>“Serial Entertainment: A Content Analysis of 35 Years of Serial Murder in Film.”</span> <em>Homicide Studies</em> 23 (4): 362–80. <a href="https://doi.org/10.1177/1088767919841660">https://doi.org/10.1177/1088767919841660</a>.
+</div>
+<div id="ref-kerr2016thematic" class="csl-entry" role="listitem">
+Kerr, Kevin J., and Anthony R. Beech. 2016. <span>“A Thematic Analysis of the Motivation Behind Sexual Homicide from the Perspective of the Killer.”</span> <em>Journal of Interpersonal Violence</em> 31 (20): 3464–89. <a href="https://doi.org/10.1177/0886260515585529">https://doi.org/10.1177/0886260515585529</a>.
+</div>
+<div id="ref-kvale2009interviews" class="csl-entry" role="listitem">
+Kvale, Steinar, and Svend Brinkmann. 2009. <em>InterViews: Learning the Craft of Qualitative Research Interviewing</em>. 2nd ed. Thousand Oaks, CA: SAGE.
+</div>
+<div id="ref-lincoln1985naturalistic" class="csl-entry" role="listitem">
+Lincoln, Yvonna S., and Egon G. Guba. 1985. <em>Naturalistic Inquiry</em>. Beverly Hills, CA: SAGE.
+</div>
+<div id="ref-lofland2006analyzing" class="csl-entry" role="listitem">
+Lofland, John, David A. Snow, Leon Anderson, and Lyn H. Lofland. 2006. <em>Analyzing Social Settings: A Guide to Qualitative Observation and Analysis</em>. 4th ed. Belmont, CA: Wadsworth.
+</div>
+<div id="ref-naidoo2021child" class="csl-entry" role="listitem">
+Naidoo, Lynn, and Marie Claire Van Hout. 2021. <span>“Child Sex Offender Mind-Set and Grooming Strategies: A Discourse Analysis of Sex Offender Narratives from <span>South Africa</span>.”</span> <em>Journal of Child Sexual Abuse</em> 30 (5): 616–35. <a href="https://doi.org/10.1080/10538712.2021.1890296">https://doi.org/10.1080/10538712.2021.1890296</a>.
+</div>
+<div id="ref-olmosvega2023practical" class="csl-entry" role="listitem">
+Olmos-Vega, Francisco M., Renée E. Stalmeijer, Lara Varpio, and Renate Kahlke. 2023. <span>“A Practical Guide to Reflexivity in Qualitative Research: <span>AMEE</span> Guide No. 149.”</span> <em>Medical Teacher</em> 45 (3): 241–51. <a href="https://doi.org/10.1080/0142159X.2022.2057287">https://doi.org/10.1080/0142159X.2022.2057287</a>.
+</div>
+</div>
+
+</section></section>
+    </div>
+  <div class="quarto-auto-generated-content" style="display: none;">
+<div class="footer footer-default">
+<div class="footer-logos">
+<p><img src="data/TAB_black.png" alt="UoM"></p>
+</div>
+</div>
+</div></div>
+
+  <script>window.backupDefine = window.define; window.define = undefined;</script>
+  <script src="week9_lecture_files/libs/revealjs/dist/reveal.js"></script>
+  <!-- reveal.js plugins -->
+  <script src="week9_lecture_files/libs/revealjs/plugin/quarto-line-highlight/line-highlight.js"></script>
+  <script src="week9_lecture_files/libs/revealjs/plugin/pdf-export/pdfexport.js"></script>
+  <script src="week9_lecture_files/libs/revealjs/plugin/reveal-menu/menu.js"></script>
+  <script src="week9_lecture_files/libs/revealjs/plugin/reveal-menu/quarto-menu.js"></script>
+  <script src="week9_lecture_files/libs/revealjs/plugin/quarto-support/support.js"></script>
+  
+
+  <script src="week9_lecture_files/libs/revealjs/plugin/notes/notes.js"></script>
+  <script src="week9_lecture_files/libs/revealjs/plugin/search/search.js"></script>
+  <script src="week9_lecture_files/libs/revealjs/plugin/zoom/zoom.js"></script>
+  <script src="week9_lecture_files/libs/revealjs/plugin/math/math.js"></script>
+  <script>window.define = window.backupDefine; window.backupDefine = undefined;</script>
+
+  <script>
+
+      // Full list of configuration options available at:
+      // https://revealjs.com/config/
+      Reveal.initialize({
+'controlsAuto': true,
+'previewLinksAuto': false,
+'pdfSeparateFragments': false,
+'autoAnimateEasing': "ease",
+'autoAnimateDuration': 1,
+'autoAnimateUnmatched': true,
+'jumpToSlide': true,
+'menu': {"side":"left","useTextContentForMissingTitles":true,"markers":false,"loadIcons":false,"custom":[{"title":"Tools","icon":"<i class=\"fas fa-gear\"></i>","content":"<ul class=\"slide-menu-items\">\n<li class=\"slide-tool-item active\" data-item=\"0\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.fullscreen(event)\"><kbd>f</kbd> Fullscreen</a></li>\n<li class=\"slide-tool-item\" data-item=\"1\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.speakerMode(event)\"><kbd>s</kbd> Speaker View</a></li>\n<li class=\"slide-tool-item\" data-item=\"2\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.overview(event)\"><kbd>o</kbd> Slide Overview</a></li>\n<li class=\"slide-tool-item\" data-item=\"3\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.togglePdfExport(event)\"><kbd>e</kbd> PDF Export Mode</a></li>\n<li class=\"slide-tool-item\" data-item=\"4\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.toggleScrollView(event)\"><kbd>r</kbd> Scroll View Mode</a></li>\n<li class=\"slide-tool-item\" data-item=\"5\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.keyboardHelp(event)\"><kbd>?</kbd> Keyboard Help</a></li>\n</ul>"}],"openButton":true},
+'smaller': false,
+ 
+        // Display controls in the bottom right corner
+        controls: false,
+
+        // Help the user learn the controls by providing hints, for example by
+        // bouncing the down arrow when they first encounter a vertical slide
+        controlsTutorial: false,
+
+        // Determines where controls appear, "edges" or "bottom-right"
+        controlsLayout: 'edges',
+
+        // Visibility rule for backwards navigation arrows; "faded", "hidden"
+        // or "visible"
+        controlsBackArrows: 'faded',
+
+        // Display a presentation progress bar
+        progress: true,
+
+        // Display the page number of the current slide
+        slideNumber: 'c/t',
+
+        // 'all', 'print', or 'speaker'
+        showSlideNumber: 'all',
+
+        // Add the current slide number to the URL hash so that reloading the
+        // page/copying the URL will return you to the same slide
+        hash: true,
+
+        // Start with 1 for the hash rather than 0
+        hashOneBasedIndex: false,
+
+        // Flags if we should monitor the hash and change slides accordingly
+        respondToHashChanges: true,
+
+        // Push each slide change to the browser history
+        history: false,
+
+        // Enable keyboard shortcuts for navigation
+        keyboard: true,
+
+        // Enable the slide overview mode
+        overview: true,
+
+        // Disables the default reveal.js slide layout (scaling and centering)
+        // so that you can use custom CSS layout
+        disableLayout: false,
+
+        // Vertical centering of slides
+        center: false,
+
+        // Enables touch navigation on devices with touch input
+        touch: true,
+
+        // Loop the presentation
+        loop: false,
+
+        // Change the presentation direction to be RTL
+        rtl: false,
+
+        // see https://revealjs.com/vertical-slides/#navigation-mode
+        navigationMode: 'linear',
+
+        // Randomizes the order of slides each time the presentation loads
+        shuffle: false,
+
+        // Turns fragments on and off globally
+        fragments: true,
+
+        // Flags whether to include the current fragment in the URL,
+        // so that reloading brings you to the same fragment position
+        fragmentInURL: false,
+
+        // Flags if the presentation is running in an embedded mode,
+        // i.e. contained within a limited portion of the screen
+        embedded: false,
+
+        // Flags if we should show a help overlay when the questionmark
+        // key is pressed
+        help: true,
+
+        // Flags if it should be possible to pause the presentation (blackout)
+        pause: true,
+
+        // Flags if speaker notes should be visible to all viewers
+        showNotes: false,
+
+        // Global override for autoplaying embedded media (null/true/false)
+        autoPlayMedia: null,
+
+        // Global override for preloading lazy-loaded iframes (null/true/false)
+        preloadIframes: null,
+
+        // Number of milliseconds between automatically proceeding to the
+        // next slide, disabled when set to 0, this value can be overwritten
+        // by using a data-autoslide attribute on your slides
+        autoSlide: 0,
+
+        // Stop auto-sliding after user input
+        autoSlideStoppable: true,
+
+        // Use this method for navigation when auto-sliding
+        autoSlideMethod: null,
+
+        // Specify the average time in seconds that you think you will spend
+        // presenting each slide. This is used to show a pacing timer in the
+        // speaker view
+        defaultTiming: null,
+
+        // Enable slide navigation via mouse wheel
+        mouseWheel: true,
+
+        // The display mode that will be used to show slides
+        display: 'block',
+
+        // Hide cursor if inactive
+        hideInactiveCursor: true,
+
+        // Time before the cursor is hidden (in ms)
+        hideCursorTime: 5000,
+
+        // Opens links in an iframe preview overlay
+        previewLinks: false,
+
+        // Transition style (none/fade/slide/convex/concave/zoom)
+        transition: 'none',
+
+        // Transition speed (default/fast/slow)
+        transitionSpeed: 'default',
+
+        // Transition style for full page slide backgrounds
+        // (none/fade/slide/convex/concave/zoom)
+        backgroundTransition: 'none',
+
+        // Number of slides away from the current that are visible
+        viewDistance: 3,
+
+        // Number of slides away from the current that are visible on mobile
+        // devices. It is advisable to set this to a lower number than
+        // viewDistance in order to save resources.
+        mobileViewDistance: 2,
+
+        // The "normal" size of the presentation, aspect ratio will be preserved
+        // when the presentation is scaled to fit different resolutions. Can be
+        // specified using percentage units.
+        width: 1200,
+
+        height: 800,
+
+        // Factor of the display size that should remain empty around the content
+        margin: 0.1,
+
+        math: {
+          mathjax: 'https://cdn.jsdelivr.net/npm/mathjax@2.7.9/MathJax.js',
+          config: 'TeX-AMS_HTML-full',
+          tex2jax: {
+            inlineMath: [['\\(','\\)']],
+            displayMath: [['\\[','\\]']],
+            balanceBraces: true,
+            processEscapes: false,
+            processRefs: true,
+            processEnvironments: true,
+            preview: 'TeX',
+            skipTags: ['script','noscript','style','textarea','pre','code'],
+            ignoreClass: 'tex2jax_ignore',
+            processClass: 'tex2jax_process'
+          },
+        },
+
+        // reveal.js plugins
+        plugins: [QuartoLineHighlight, PdfExport, RevealMenu, QuartoSupport,
+
+          RevealMath,
+          RevealNotes,
+          RevealSearch,
+          RevealZoom
+        ]
+      });
+    </script>
+    <script id="quarto-html-after-body" type="application/javascript">
+      window.document.addEventListener("DOMContentLoaded", function (event) {
+        const tabsets =  window.document.querySelectorAll(".panel-tabset-tabby")
+        tabsets.forEach(function(tabset) {
+          const tabby = new Tabby('#' + tabset.id);
+        });
+        const isCodeAnnotation = (el) => {
+          for (const clz of el.classList) {
+            if (clz.startsWith('code-annotation-')) {                     
+              return true;
+            }
+          }
+          return false;
+        }
+        const onCopySuccess = function(e) {
+          // button target
+          const button = e.trigger;
+          // don't keep focus
+          button.blur();
+          // flash "checked"
+          button.classList.add('code-copy-button-checked');
+          var currentTitle = button.getAttribute("title");
+          button.setAttribute("title", "Copied!");
+          let tooltip;
+          if (window.bootstrap) {
+            button.setAttribute("data-bs-toggle", "tooltip");
+            button.setAttribute("data-bs-placement", "left");
+            button.setAttribute("data-bs-title", "Copied!");
+            tooltip = new bootstrap.Tooltip(button, 
+              { trigger: "manual", 
+                customClass: "code-copy-button-tooltip",
+                offset: [0, -8]});
+            tooltip.show();    
+          }
+          setTimeout(function() {
+            if (tooltip) {
+              tooltip.hide();
+              button.removeAttribute("data-bs-title");
+              button.removeAttribute("data-bs-toggle");
+              button.removeAttribute("data-bs-placement");
+            }
+            button.setAttribute("title", currentTitle);
+            button.classList.remove('code-copy-button-checked');
+          }, 1000);
+          // clear code selection
+          e.clearSelection();
+        }
+        const getTextToCopy = function(trigger) {
+          const outerScaffold = trigger.parentElement.cloneNode(true);
+          const codeEl = outerScaffold.querySelector('code');
+          for (const childEl of codeEl.children) {
+            if (isCodeAnnotation(childEl)) {
+              childEl.remove();
+            }
+          }
+          return codeEl.innerText;
+        }
+        const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+          text: getTextToCopy
+        });
+        clipboard.on('success', onCopySuccess);
+        if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+          const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+            text: getTextToCopy,
+            container: window.document.getElementById('quarto-embedded-source-code-modal')
+          });
+          clipboardModal.on('success', onCopySuccess);
+        }
+          var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+          var mailtoRegex = new RegExp(/^mailto:/);
+            var filterRegex = new RegExp('/' + window.location.host + '/');
+          var isInternal = (href) => {
+              return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+          }
+          // Inspect non-navigation links and adorn them if external
+         var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+          for (var i=0; i<links.length; i++) {
+            const link = links[i];
+            if (!isInternal(link.href)) {
+              // undo the damage that might have been done by quarto-nav.js in the case of
+              // links that we want to consider external
+              if (link.dataset.originalHref !== undefined) {
+                link.href = link.dataset.originalHref;
+              }
+            }
+          }
+        function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+          const config = {
+            allowHTML: true,
+            maxWidth: 500,
+            delay: 100,
+            arrow: false,
+            appendTo: function(el) {
+                return el.closest('section.slide') || el.parentElement;
+            },
+            interactive: true,
+            interactiveBorder: 10,
+            theme: 'light-border',
+            placement: 'bottom-start',
+          };
+          if (contentFn) {
+            config.content = contentFn;
+          }
+          if (onTriggerFn) {
+            config.onTrigger = onTriggerFn;
+          }
+          if (onUntriggerFn) {
+            config.onUntrigger = onUntriggerFn;
+          }
+            config['offset'] = [0,0];
+            config['maxWidth'] = 700;
+          window.tippy(el, config); 
+        }
+        const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+        for (var i=0; i<noterefs.length; i++) {
+          const ref = noterefs[i];
+          tippyHover(ref, function() {
+            // use id or data attribute instead here
+            let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+            try { href = new URL(href).hash; } catch {}
+            const id = href.replace(/^#\/?/, "");
+            const note = window.document.getElementById(id);
+            if (note) {
+              return note.innerHTML;
+            } else {
+              return "";
+            }
+          });
+        }
+        const findCites = (el) => {
+          const parentEl = el.parentElement;
+          if (parentEl) {
+            const cites = parentEl.dataset.cites;
+            if (cites) {
+              return {
+                el,
+                cites: cites.split(' ')
+              };
+            } else {
+              return findCites(el.parentElement)
+            }
+          } else {
+            return undefined;
+          }
+        };
+        var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+        for (var i=0; i<bibliorefs.length; i++) {
+          const ref = bibliorefs[i];
+          const citeInfo = findCites(ref);
+          if (citeInfo) {
+            tippyHover(citeInfo.el, function() {
+              var popup = window.document.createElement('div');
+              citeInfo.cites.forEach(function(cite) {
+                var citeDiv = window.document.createElement('div');
+                citeDiv.classList.add('hanging-indent');
+                citeDiv.classList.add('csl-entry');
+                var biblioDiv = window.document.getElementById('ref-' + cite);
+                if (biblioDiv) {
+                  citeDiv.innerHTML = biblioDiv.innerHTML;
+                }
+                popup.appendChild(citeDiv);
+              });
+              return popup.innerHTML;
+            });
+          }
+        }
+      });
+      </script>
+    
+
+</body></html>

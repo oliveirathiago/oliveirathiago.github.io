@@ -1,0 +1,917 @@
+---
+title: "Qualitative Research Design II: Interviews & Focus Groups"
+subtitle: "CRIM72221: Criminological Research Methods | Week 9"
+author:
+  - name: Thiago R. Oliveira
+    affiliation: University of Manchester
+date: 2026-12-04
+date-format: "D MMMM YYYY"
+format:
+  revealjs:
+    theme: serif
+    footer: |
+      <div class="footer-logos">
+      <img src="data/TAB_black.png" alt="UoM">
+      </div>
+    css: data/styles.css
+    incremental: false
+    slide-number: true
+    include-in-header:
+      - text: |
+          <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    width: 1200
+    height: 800
+execute:
+  fig-format: svg
+bibliography: data/week9.bib
+mouse-wheel: true
+history: false
+---
+
+## Today's session
+
+&nbsp;
+
+* Why qualitative?
+* Interviews
+* Focus groups
+* Sampling
+* Qualitative analysis
+* Data quality
+
+## Brainstorm {.center}
+
+&nbsp;
+
+::: {style="text-align: center; font-size: 1.2em;"}
+<i class="fa-solid fa-brain"></i>
+
+&nbsp;
+
+You are researching gang members' motivations for violence
+
+&nbsp;
+
+Which assumptions about knowledge justify a qualitative approach here?
+:::
+
+## Why qualitative methods?
+
+
+::: {.fragment fragment-index=2;"}
+* **Subjective knowledge & meaning-making**: reality is socially constructed; motivations are rooted in personal, emotional, and social contexts
+* **Context matters**: violence is shaped by community, history, and group norms
+:::
+::: {.fragment fragment-index=3;"}
+* **Complex and hidden processes**: trauma, loyalty, power, identity $\leadsto$ best explored through open-ended, iterative methods
+* **Giving voice to marginalised populations**: marginalised groups are often stereotyped in official records
+:::
+::: {.fragment fragment-index=4;"}
+* **Flexibility and responsiveness**: the design can adapt as insights (and access) emerge
+
+:::
+
+## Qualitative vs. quantitative
+
+&nbsp;
+
+|                | Qualitative                        | Quantitative                        |
+|:---------------|:-----------------------------------|:------------------------------------|
+| **Purpose**    | Answer "why?" and "how" questions  | Answer "how many/much?" / "whether" questions   |
+| **Data type**  | Observations, symbols, words       | Numbers / countable data / statistical outputs       |
+| **Approach**   | Observe and interpret              | Measure and test                    |
+| **Analysis**   | Grouping common data (non-statistical) | Statistical analysis            |
+
+# Interviews
+
+## What is an interview?
+
+&nbsp;
+
+* A method for gathering *rich*, *detailed* data
+
+&nbsp;
+
+* Focused on **meaning**, **experience**, and **perspective**
+
+&nbsp;
+
+* Typically one-on-one, but can be adapted (e.g., dyads, virtual)
+
+## Types of interviews
+
+&nbsp;
+
+<div style="font-size: 0.75em">
+
+::::: {style="display: flex; gap: 1.5em;"}
+:::: {style="flex: 1;"}
+::: {.fragment fragment-index=2;"}
+**Structured**
+
+Specific, close-ended, focused on facts
+
+&nbsp;
+
+> *"How many times have you attended the anger management programme?"*
+::::
+:::
+
+:::: {style="flex: 1;"}
+::: {.fragment fragment-index=3;"}
+**Semi-structured**
+
+Follows a guide, but allows exploration of meanings and feelings
+
+&nbsp;
+
+> *"Can you tell me about your experience with the anger management programme?"*
+::::
+:::
+
+:::: {style="flex: 1;"}
+::: {.fragment fragment-index=4;"}
+**Unstructured**
+
+Participant-led, narrative-driven, highly contextual
+
+&nbsp;
+
+> *"I'm interested in hearing your story---start wherever you'd like."*
+:::
+::::
+:::::
+
+</div>
+
+## Interview stages
+
+&nbsp;
+
+<div style="font-size: 0.85em">
+
+::: {.fragment fragment-index=2;"}
+1. **Thematising**: clarify the purpose and research questions
+2. **Designing**: participants, interview guide, consent, recording, ethical clearance
+3. **Interviewing**: rapport, active listening, flexibility $\leadsto$ general before sensitive topics
+:::
+::: {.fragment fragment-index=3;"}
+4. **Transcribing**: turning oral data into written text
+5. **Analysing**: identify patterns, themes, contradictions, narratives (often begins *during* data collection)
+:::
+::: {.fragment fragment-index=4;"}
+6. **Verifying**: check reliability and vality of the findings; peer debriefing, triangulation, member checks
+7. **Reporting**: participants' voices *and* the researcher's interpretation [@kvale2009interviews]
+:::
+
+</div>
+
+## Bad and good interviews
+
+&nbsp;
+
+<!-- Check this is the video from last year's slides (it was embedded, not linked) -->
+{{< video https://www.youtube.com/watch?v=9t-_hYjAKww width="960" height="540" >}}
+
+## What makes a good interview?
+
+&nbsp;
+
+&nbsp;
+
+* <i class="fa-solid fa-ear-listen fa-fw"></i> **Active listening**: be fully present, don't interrupt
+* <i class="fa-solid fa-handshake fa-fw"></i> **Rapport and trust**: warm-up questions, shared understanding
+* <i class="fa-solid fa-arrows-split-up-and-left fa-fw"></i> **Flexibility**: adapt questions while staying on topic
+* <i class="fa-solid fa-lightbulb fa-fw"></i> **Clarity**: avoid jargon, check for understanding
+* <i class="fa-solid fa-heart fa-fw"></i> **Sensitivity**: respect boundaries and emotional responses
+
+## Activity: Interview critique
+
+&nbsp;
+
+<div style="font-size: 0.75em">
+
+Semi-structured interview with an ex-offender $\leadsto$ note *strengths* & *weaknesses*
+
+> **Interviewer**: Thanks for joining me today. Can you tell me about the first time you got involved in a robbery?\
+> **Participant**: Uh, yeah. I was 15, and I guess I was just trying to fit in with this crew in my neighbourhood.\
+> **I**: So, you were peer-pressured, right?\
+> **P**: Maybe a little. But it was also that I needed money, and my mum---*(interrupted)*\
+> **I**: Right, so it was mostly about financial stress and your environment?\
+> **P**: Yeah, but also like, I didn't think much about consequences.\
+> **I**: That makes sense. A lot of people in your situation probably don't see alternatives. So did you keep doing it after that?\
+> **P**: Yeah, off and on for a couple years. Mostly shops, phones. Nothing big.
+
+</div>
+
+## Activity: Interview critique
+
+&nbsp;
+
+<div style="font-size: 0.8em">
+
+| Issue | Example | Fix |
+|:------|:--------|:----|
+| Leading questions | "So you were peer-pressured, right?" | "What motivated you at the time?" |
+| Interruption | Cuts off the participant | Allow silence: "Tell me more about that" |
+| Confirming assumptions | "That makes sense" imposes interviewer's judgement | Neutral prompts: "How did that feel for you?" |
+| Overgeneralisation | "A lot of people in your situation..." risks stereotyping | Focus on the participant's own experience |
+
+</div>
+
+## Interviews: Strengths & limitations
+
+&nbsp;
+
+&nbsp;
+
+<div style="font-size: 0.8em">
+
+| | Strengths | Limitations |
+|:--|:----------|:------------|
+| **Structured** | Replicable, comparable, efficient for large samples | Lacks depth; little room for new ideas |
+| **Semi-structured** | Balances focus and flexibility | Requires a skilled interviewer; more time-consuming |
+| **Unstructured** | Rapport; participant-led; ideal for sensitive topics | Harder to analyse; high risk of interviewer bias |
+
+</div>
+
+
+# Focus groups
+
+## What is a focus group?
+
+&nbsp;
+
+* Group discussion with **6--8 participants**, led by a moderator following a topic guide
+* **Aim**: explore views, experiences, and *interactions*---how and why people behave in certain ways
+* Less appropriate for **sensitive topics** participants may not disclose in a group
+
+## Focus groups: Good practice
+
+&nbsp;
+
+* Diverse but *comparable* group composition (similar backgrounds, experiences)
+* Neutral facilitation; balance participation
+* 60--90 minutes, semi-structured guide
+* Ground rules: respect, turn-taking, confidentiality
+* Observe non-verbal cues and group tensions
+* Use codes or pseudonyms in your notes
+
+## Focus groups: Strengths & limitations
+
+&nbsp;
+
+:::: {.columns}
+::: {.column width="50%"}
+**Strengths**
+
+* Group dynamics and shared norms
+* Rich discussion, new ideas
+* Efficient: many participants at once
+* Useful to generate hypotheses or test materials (e.g., policies, programmes)
+:::
+
+::: {.column width="50%"}
+**Limitations**
+
+* Groupthink, dominant voices
+* Confidentiality is hard to ensure
+* Not ideal for sensitive topics
+* Overlapping speech complicates analysis
+:::
+::::
+
+## Interviews vs. focus groups
+
+&nbsp;
+
+<div style="font-size: 0.8em">
+
+| | Interviews | Focus groups |
+|:--|:-----------|:-------------|
+| **Interaction** | One-on-one; researcher controls the flow | Group; researcher *facilitates* |
+| **Data focus** | Individual experiences and meanings | Social norms, consensus, disagreement |
+| **Depth vs. breadth** | Deeper per person | Broader range of views |
+| **Structure** | Easily adapted per participant | Can become unpredictable |
+| **Ethics** | Easier confidentiality; suits vulnerable groups | Confidentiality harder; peer pressure |
+
+</div>
+
+## Activity: Planning a focus group
+
+&nbsp;
+
+You're planning a focus group with **young people recently released from youth custody** to explore how they perceive community supervision
+
+&nbsp;
+
+1. How would you design the group composition?
+
+&nbsp;
+
+2. What questions might you ask to spark discussion?
+
+&nbsp;
+
+3. What ethical issues should you consider?
+
+## Activity: Planning a focus group
+
+&nbsp;
+
+<div style="font-size: 0.8em">
+
+**1) Composition**: 6--8 participants with similar recent experiences; avoid power differences (e.g., staff and clients)
+
+&nbsp;
+
+**2) Questions**: open, relatable, no jargon
+
+* *"What was your first day like after being released?"*
+* *"What has helped---or made it harder---to stay out of trouble?"*
+
+&nbsp;
+
+**3) Ethics**: confidentiality, dominant participants, sensitive disclosures (incl. self-incrimination), peer pressure
+
+$\leadsto$ Ground rules, icebreakers, a neutral space, a support plan, one-on-one follow-ups if needed
+
+</div>
+
+# Sampling
+
+<!--
+## Non-probability sampling
+
+&nbsp;
+
+:::: {.columns}
+::: {.column width="50%"}
+* **Convenience**: whoever is available
+* **Purposive**: selected on criteria relevant to the research question
+* **Snowball**: participants refer others
+* **Quota**: fixed numbers per subgroup
+:::
+
+::: {.column width="50%"}
+**Sample size**
+
+Not about statistical power $\leadsto$ *saturation* (with caution)
+
+**Trade-off**
+
+Quicker and easier, but less generalisable than probability sampling
+:::
+::::
+-->
+
+## Non-probability sampling
+
+&nbsp;
+
+:::: {style="display: flex; align-items: center; gap: 1.5em;"}
+::: {style="flex: 0 0 70%;"}
+<svg viewBox="0 0 1000 640" width="100%" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<g id="p"><circle cx="0" cy="-17" r="8"/><path d="M-11,14 V-1 a11,11 0 0 1 22,0 V14 Z"/></g>
+<g id="s"><ellipse cx="0" cy="19" rx="17" ry="5" fill="none" stroke="#5b6470" stroke-width="1.5"/><path d="M-5,2 l4,4 l7,-8" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6470"/></marker>
+</defs>
+<g stroke="#c9c4b8" stroke-width="1.5"><line x1="500" y1="20" x2="500" y2="620"/><line x1="20" y1="320" x2="980" y2="320"/></g>
+<g font-size="26" fill="currentColor">
+<text x="250" y="28" text-anchor="middle" font-weight="bold">Convenience</text>
+<text x="250" y="52" text-anchor="middle" font-size="19" font-style="italic">whoever is available</text>
+<text x="750" y="28" text-anchor="middle" font-weight="bold">Purposive</text>
+<text x="750" y="52" text-anchor="middle" font-size="19" font-style="italic">selected on criteria</text>
+<text x="250" y="348" text-anchor="middle" font-weight="bold">Snowball</text>
+<text x="250" y="372" text-anchor="middle" font-size="19" font-style="italic">participants refer others</text>
+<text x="750" y="348" text-anchor="middle" font-weight="bold">Quota</text>
+<text x="750" y="372" text-anchor="middle" font-size="19" font-style="italic">fixed numbers per subgroup</text>
+</g>
+<g stroke="#5b6470" stroke-width="1.5">
+<line x1="227" y1="100" x2="214" y2="103" marker-end="url(#a)"/>
+<line x1="273" y1="100" x2="286" y2="103" marker-end="url(#a)"/>
+<line x1="238" y1="116" x2="220" y2="149" marker-end="url(#a)"/>
+<line x1="250" y1="119" x2="250" y2="150" marker-end="url(#a)"/>
+<line x1="262" y1="116" x2="280" y2="149" marker-end="url(#a)"/>
+<line x1="726" y1="104" x2="680" y2="101" marker-end="url(#a)"/>
+<line x1="773" y1="113" x2="912" y2="160" marker-end="url(#a)"/>
+<line x1="761" y1="126" x2="786" y2="173" marker-end="url(#a)"/>
+<line x1="734" y1="123" x2="621" y2="243" marker-end="url(#a)"/>
+<line x1="750" y1="129" x2="750" y2="220" marker-end="url(#a)"/>
+<line x1="231" y1="424" x2="164" y2="472" marker-end="url(#a)"/>
+<line x1="125" y1="509" x2="89" y2="552" marker-end="url(#a)"/>
+<line x1="140" y1="514" x2="140" y2="545" marker-end="url(#a)"/>
+<line x1="155" y1="509" x2="191" y2="552" marker-end="url(#a)"/>
+<line x1="269" y1="424" x2="336" y2="472" marker-end="url(#a)"/>
+<line x1="345" y1="509" x2="309" y2="552" marker-end="url(#a)"/>
+<line x1="360" y1="514" x2="360" y2="545" marker-end="url(#a)"/>
+<line x1="375" y1="509" x2="411" y2="552" marker-end="url(#a)"/>
+<line x1="729" y1="422" x2="596" y2="495" marker-end="url(#a)"/>
+<line x1="731" y1="425" x2="644" y2="492" marker-end="url(#a)"/>
+<line x1="735" y1="429" x2="689" y2="487" marker-end="url(#a)"/>
+<line x1="765" y1="429" x2="811" y2="487" marker-end="url(#a)"/>
+<line x1="769" y1="425" x2="856" y2="492" marker-end="url(#a)"/>
+<line x1="771" y1="422" x2="904" y2="495" marker-end="url(#a)"/>
+</g>
+<use href="#p" x="250" y="95" fill="#9aa0a6"/>
+<use href="#p" x="185" y="110" fill="#2a6fdb"/><use href="#s" x="185" y="110"/>
+<use href="#p" x="315" y="110" fill="#2a6fdb"/><use href="#s" x="315" y="110"/>
+<use href="#p" x="205" y="175" fill="#2a6fdb"/><use href="#s" x="205" y="175"/>
+<use href="#p" x="250" y="180" fill="#2bb5a0"/><use href="#s" x="250" y="180"/>
+<use href="#p" x="295" y="175" fill="#2a6fdb"/><use href="#s" x="295" y="175"/>
+<use href="#p" x="90" y="120" fill="#2bb5a0"/>
+<use href="#p" x="410" y="120" fill="#2bb5a0"/>
+<use href="#p" x="130" y="185" fill="#2a6fdb"/>
+<use href="#p" x="370" y="190" fill="#2a6fdb"/>
+<use href="#p" x="80" y="250" fill="#2a6fdb"/>
+<use href="#p" x="160" y="265" fill="#2bb5a0"/>
+<use href="#p" x="240" y="265" fill="#2a6fdb"/>
+<use href="#p" x="320" y="260" fill="#2a6fdb"/>
+<use href="#p" x="410" y="255" fill="#2bb5a0"/>
+<use href="#p" x="750" y="105" fill="#9aa0a6"/>
+<use href="#p" x="570" y="110" fill="#2bb5a0"/>
+<use href="#p" x="650" y="100" fill="#2bb5a0"/><use href="#s" x="650" y="100"/>
+<use href="#p" x="840" y="95" fill="#2bb5a0"/>
+<use href="#p" x="910" y="95" fill="#2a6fdb"/>
+<use href="#p" x="940" y="170" fill="#2bb5a0"/><use href="#s" x="940" y="170"/>
+<use href="#p" x="590" y="190" fill="#2a6fdb"/>
+<use href="#p" x="660" y="180" fill="#2a6fdb"/>
+<use href="#p" x="870" y="180" fill="#2a6fdb"/>
+<use href="#p" x="800" y="200" fill="#2a6fdb"/><use href="#s" x="800" y="200"/>
+<use href="#p" x="600" y="265" fill="#2bb5a0"/><use href="#s" x="600" y="265"/>
+<use href="#p" x="690" y="255" fill="#2a6fdb"/>
+<use href="#p" x="750" y="250" fill="#2a6fdb"/><use href="#s" x="750" y="250"/>
+<use href="#p" x="830" y="260" fill="#2bb5a0"/>
+<use href="#p" x="910" y="255" fill="#2bb5a0"/>
+<use href="#p" x="250" y="410" fill="#9aa0a6"/>
+<use href="#p" x="140" y="490" fill="#2bb5a0"/><use href="#s" x="140" y="490"/>
+<use href="#p" x="70" y="575" fill="#2bb5a0"/><use href="#s" x="70" y="575"/>
+<use href="#p" x="140" y="575" fill="#2bb5a0"/><use href="#s" x="140" y="575"/>
+<use href="#p" x="210" y="575" fill="#2bb5a0"/><use href="#s" x="210" y="575"/>
+<use href="#p" x="360" y="490" fill="#2a6fdb"/><use href="#s" x="360" y="490"/>
+<use href="#p" x="290" y="575" fill="#2a6fdb"/><use href="#s" x="290" y="575"/>
+<use href="#p" x="360" y="575" fill="#2a6fdb"/><use href="#s" x="360" y="575"/>
+<use href="#p" x="430" y="575" fill="#2a6fdb"/><use href="#s" x="430" y="575"/>
+<use href="#p" x="750" y="410" fill="#9aa0a6"/>
+<use href="#p" x="570" y="510" fill="#2bb5a0"/><use href="#s" x="570" y="510"/>
+<use href="#p" x="620" y="510" fill="#2bb5a0"/><use href="#s" x="620" y="510"/>
+<use href="#p" x="670" y="510" fill="#2bb5a0"/><use href="#s" x="670" y="510"/>
+<use href="#p" x="570" y="582" fill="#2bb5a0"/>
+<use href="#p" x="620" y="582" fill="#2bb5a0"/>
+<use href="#p" x="670" y="582" fill="#2bb5a0"/>
+<use href="#p" x="830" y="510" fill="#2a6fdb"/><use href="#s" x="830" y="510"/>
+<use href="#p" x="880" y="510" fill="#2a6fdb"/><use href="#s" x="880" y="510"/>
+<use href="#p" x="930" y="510" fill="#2a6fdb"/><use href="#s" x="930" y="510"/>
+<use href="#p" x="830" y="582" fill="#2a6fdb"/>
+<use href="#p" x="880" y="582" fill="#2a6fdb"/>
+<use href="#p" x="930" y="582" fill="#2a6fdb"/>
+</svg>
+:::
+
+::: {style="flex: 1; font-size: 0.8em;"}
+**Sample size**
+
+Not about statistical power 
+
+$\leadsto$ *saturation* (with caution)
+
+&nbsp;
+
+**Trade-off**
+
+Quicker and easier, but less generalisable than probability sampling
+:::
+::::
+
+## Activity: Sampling challenge
+
+&nbsp;
+
+You want to study the experiences of **formerly incarcerated transgender people**
+
+&nbsp;
+
+$\leadsto$ Design a sampling strategy
+
+&nbsp;
+
+. . .
+
+**Solutions:**
+
+&nbsp;
+
+* **Snowball** sampling from activist organisations
+* **Gatekeepers**: social workers, NGOs
+* **Purposive** criteria: age, region, time since release
+
+# Qualitative analysis
+
+## From conversation to data
+
+&nbsp;
+
+* Setting and recording
+* Field notes and interviewer reflexivity
+
+&nbsp;
+
+
+* **Transcription**
+    * Verbatim vs. intelligent
+    * With or without behaviour (laughing, crying, pausing), dialect, filler words
+    * Depends on your analysis... and it's time-consuming
+
+## Types of analysis
+
+&nbsp;
+
+&nbsp;
+
+<div style="font-size: 1.1em">
+
+:::: {.columns}
+::: {.column width="50%"}
+<i class="fa-solid fa-layer-group fa-fw"></i> Thematic
+
+&nbsp;
+
+<i class="fa-solid fa-masks-theater fa-fw"></i> Narrative
+
+&nbsp;
+
+<i class="fa-solid fa-seedling fa-fw"></i> Grounded theory
+:::
+
+::: {.column width="50%"}
+<i class="fa-solid fa-file-lines fa-fw"></i> Content
+
+&nbsp;
+
+<i class="fa-solid fa-comments fa-fw"></i> Discourse
+
+&nbsp;
+
+<i class="fa-solid fa-magnifying-glass fa-fw"></i> Analytic induction
+:::
+::::
+
+</div>
+
+<!--
+## Thematic, content, and discourse analysis
+
+<div style="font-size: 0.85em">
+
+**Thematic analysis**: the most common; six-phase framework to identify themes and patterns [@braun2006using]
+
+* e.g., motivations behind sexual homicide [@kerr2016thematic]
+
+**Content analysis**: the presence, frequency, and relationships of words, themes, or concepts
+
+* e.g., 35 years of serial murder in film [@call2019serial]
+
+**Discourse analysis**: how language reproduces social "scripts" and value systems
+
+* e.g., child sex offender narratives in South Africa [@naidoo2021child]
+
+</div>
+-->
+
+## Thematic analysis
+
+Identifying, analysing, and reporting *patterns* (themes) across a dataset [@braun2006using]
+
+:::: {style="display: flex; align-items: stretch; gap: 0.3em; margin-top: 0.6em; font-size: 0.55em; text-align: center;"}
+::: {style="flex: 1; background: rgba(255,255,255,0.6); border-top: 5px solid #2bb5a0; border-radius: 8px; padding: 0.6em 0.4em;"}
+[1]{style="display: inline-block; width: 1.7em; height: 1.7em; line-height: 1.7em; border-radius: 50%; background: #2bb5a0; color: white; font-weight: bold;"}
+
+<i class="fa-solid fa-book-open" style="font-size: 1.6em; color: #2bb5a0;"></i>
+
+**Familiarising**
+
+Read and re-read; note initial ideas
+:::
+::: {style="align-self: center;"}
+<i class="fa-solid fa-arrow-right" style="color: #5b6470;"></i>
+:::
+::: {style="flex: 1; background: rgba(255,255,255,0.6); border-top: 5px solid #2bb5a0; border-radius: 8px; padding: 0.6em 0.4em;"}
+[2]{style="display: inline-block; width: 1.7em; height: 1.7em; line-height: 1.7em; border-radius: 50%; background: #2bb5a0; color: white; font-weight: bold;"}
+
+<i class="fa-solid fa-tags" style="font-size: 1.6em; color: #2bb5a0;"></i>
+
+**Generating codes**
+
+Code interesting features systematically
+:::
+::: {style="align-self: center;"}
+<i class="fa-solid fa-arrow-right" style="color: #5b6470;"></i>
+:::
+::: {style="flex: 1; background: rgba(255,255,255,0.6); border-top: 5px solid #2bb5a0; border-radius: 8px; padding: 0.6em 0.4em;"}
+[3]{style="display: inline-block; width: 1.7em; height: 1.7em; line-height: 1.7em; border-radius: 50%; background: #2bb5a0; color: white; font-weight: bold;"}
+
+<i class="fa-solid fa-magnifying-glass" style="font-size: 1.6em; color: #2bb5a0;"></i>
+
+**Searching for themes**
+
+Collate codes into candidate themes
+:::
+::: {style="align-self: center;"}
+<i class="fa-solid fa-arrow-right" style="color: #5b6470;"></i>
+:::
+::: {style="flex: 1; background: rgba(255,255,255,0.6); border-top: 5px solid #2a6fdb; border-radius: 8px; padding: 0.6em 0.4em;"}
+[4]{style="display: inline-block; width: 1.7em; height: 1.7em; line-height: 1.7em; border-radius: 50%; background: #2a6fdb; color: white; font-weight: bold;"}
+
+<i class="fa-solid fa-arrows-rotate" style="font-size: 1.6em; color: #2a6fdb;"></i>
+
+**Reviewing themes**
+
+Check themes against the codes and the whole dataset
+:::
+::: {style="align-self: center;"}
+<i class="fa-solid fa-arrow-right" style="color: #5b6470;"></i>
+:::
+::: {style="flex: 1; background: rgba(255,255,255,0.6); border-top: 5px solid #2a6fdb; border-radius: 8px; padding: 0.6em 0.4em;"}
+[5]{style="display: inline-block; width: 1.7em; height: 1.7em; line-height: 1.7em; border-radius: 50%; background: #2a6fdb; color: white; font-weight: bold;"}
+
+<i class="fa-solid fa-signature" style="font-size: 1.6em; color: #2a6fdb;"></i>
+
+**Defining & naming**
+
+Refine what each theme is about
+:::
+::: {style="align-self: center;"}
+<i class="fa-solid fa-arrow-right" style="color: #5b6470;"></i>
+:::
+::: {style="flex: 1; background: rgba(255,255,255,0.6); border-top: 5px solid #2a6fdb; border-radius: 8px; padding: 0.6em 0.4em;"}
+[6]{style="display: inline-block; width: 1.7em; height: 1.7em; line-height: 1.7em; border-radius: 50%; background: #2a6fdb; color: white; font-weight: bold;"}
+
+<i class="fa-solid fa-file-pen" style="font-size: 1.6em; color: #2a6fdb;"></i>
+
+**Producing the report**
+
+Vivid extracts linked back to the research question
+:::
+::::
+
+<svg viewBox="0 0 1200 90" width="100%" xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="ta-arrow" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6470"/></marker></defs>
+<path d="M1110,4 C1110,62 90,62 90,8" fill="none" stroke="#5b6470" stroke-width="2" stroke-dasharray="7 6" marker-end="url(#ta-arrow)"/>
+<text x="600" y="84" text-anchor="middle" font-size="24" font-style="italic" fill="currentColor">Recursive, not linear: move back and forth between phases</text>
+</svg>
+
+$\leadsto$ e.g., motivations behind sexual homicide [@kerr2016thematic]
+
+## Content analysis
+
+Systematically **categorising** and **counting** words, themes, or concepts in texts
+
+:::: {style="display: flex; align-items: stretch; gap: 0.5em; margin-top: 0.6em; font-size: 0.55em;"}
+::: {style="flex: 1.1; background: rgba(255,255,255,0.6); border-top: 5px solid #5b6470; border-radius: 8px; padding: 0.6em;"}
+**1) Texts** <i class="fa-solid fa-newspaper" style="color: #5b6470;"></i>
+
+*"[Feral]{style="background: #f6c9c3;"} youths terrorise estate"*
+
+*"[Gang]{style="background: #c6dbf7;"} violence: [teen]{style="background: #c3ece5;"} stabbed"*
+
+*"Knife crime [thugs]{style="background: #f6c9c3;"} jailed"*
+
+*"[Schoolboy]{style="background: #c3ece5;"} killed in [gang]{style="background: #c6dbf7;"} feud"*
+:::
+::: {style="align-self: center;"}
+<i class="fa-solid fa-arrow-right" style="color: #5b6470;"></i>
+:::
+::: {style="flex: 1.1; background: rgba(255,255,255,0.6); border-top: 5px solid #5b6470; border-radius: 8px; padding: 0.6em;"}
+**2) Coding frame** <i class="fa-solid fa-table-list" style="color: #5b6470;"></i>
+
+[Dehumanising]{style="background: #f6c9c3; padding: 0 0.2em;"}: feral, thugs, animals
+
+[Gang framing]{style="background: #c6dbf7; padding: 0 0.2em;"}: gang, crew, postcode
+
+[Victim framing]{style="background: #c3ece5; padding: 0 0.2em;"}: teen, schoolboy, young victim
+:::
+::: {style="align-self: center;"}
+<i class="fa-solid fa-arrow-right" style="color: #5b6470;"></i>
+:::
+::: {style="flex: 1; background: rgba(255,255,255,0.6); border-top: 5px solid #5b6470; border-radius: 8px; padding: 0.6em;"}
+**3) Count & compare** <i class="fa-solid fa-chart-bar" style="color: #5b6470;"></i>
+
+Gang framing\
+[]{style="display: inline-block; width: 84%; height: 0.8em; background: #2a6fdb; border-radius: 3px;"} 42%
+
+Dehumanising\
+[]{style="display: inline-block; width: 62%; height: 0.8em; background: #e07a6f; border-radius: 3px;"} 31%
+
+Victim framing\
+[]{style="display: inline-block; width: 36%; height: 0.8em; background: #2bb5a0; border-radius: 3px;"} 18%
+
+[Illustrative data]{style="font-size: 0.8em; font-style: italic;"}
+:::
+::::
+
+* **Manifest** content (what is said) vs. **latent** content (what it implies)
+* e.g., 35 years of serial murder in film [@call2019serial]
+
+## Discourse analysis
+
+How language *constructs* social reality, not just describes it
+
+:::: {style="display: flex; gap: 1em; margin-top: 0.5em;"}
+::: {style="flex: 1; background: rgba(255,255,255,0.6); border-left: 5px solid #2a6fdb; border-radius: 8px; padding: 0.5em 0.8em;"}
+*"[Police shoot]{style="border-bottom: 3px solid #2a6fdb;"} man during arrest"*
+
+[<i class="fa-solid fa-user"></i> **Active voice**: the police are the actors]{style="font-size: 0.6em; color: #2a6fdb;"}
+:::
+::: {style="flex: 1; background: rgba(255,255,255,0.6); border-left: 5px solid #e07a6f; border-radius: 8px; padding: 0.5em 0.8em;"}
+*"Man [dies]{style="border-bottom: 3px solid #e07a6f;"} in police [incident]{style="border-bottom: 3px solid #e07a6f;"}"*
+
+[<i class="fa-solid fa-user-slash"></i> **No actor**: the "incident" hides who did what]{style="font-size: 0.6em; color: #e07a6f;"}
+:::
+::::
+
+::: {style="text-align: center; font-size: 0.5em; font-style: italic; margin-top: 0.2em;"}
+Same event, two (illustrative) headlines
+:::
+
+:::: {style="display: flex; gap: 1.5em; font-size: 0.65em; margin-top: 0.4em;"}
+::: {style="flex: 1;"}
+* <i class="fa-solid fa-user fa-fw"></i> Who is the **actor**? Who is acted upon?
+* <i class="fa-solid fa-tag fa-fw"></i> What **labels** are used ("teenager" vs. "gang member")?
+:::
+::: {style="flex: 1;"}
+* <i class="fa-solid fa-eye-slash fa-fw"></i> What is left **unsaid** or taken for granted?
+* <i class="fa-solid fa-scale-balanced fa-fw"></i> Whose **interests** does this framing serve?
+:::
+::::
+
+$\leadsto$ e.g., child sex offender narratives in South Africa [@naidoo2021child]
+
+## Coding
+
+&nbsp;
+
+* Transcripts are **coded**: tagged with short descriptors of the content of a sentence or paragraph
+* Coding makes raw data *sortable*
+* Codes can be about [@lofland2006analyzing]...
+    * ...acts, activities, and settings
+    * ...meanings, participation, and relationships
+    
+&nbsp;
+
+$\leadsto$ **Identifying themes**: repetitions, metaphors, similarities and differences, linguistic connections, what is *missing*
+
+## Activity: Coding
+
+&nbsp;
+
+You interviewed young men about their experiences with **stop and search**
+
+&nbsp;
+
+<div style="font-size: 0.8em">
+
+> *It's not just the way they stop you... it's how they do it. They don't say nothing polite. Just shove you against the wall and start asking things like you're guilty already. I get it, some guys do bad things, but not everyone with a hoodie is up to something. It's happened to me three times this year. Sometimes in front of my mates or my girlfriend---that's embarrassing. Makes me angry, you know? And then they just walk off like nothing happened.*
+
+</div>
+
+&nbsp;
+
+$\leadsto$ What are the **codes**? What are the **themes**?
+
+## Activity: Coding
+
+&nbsp;
+
+:::: {style="display: flex; gap: 1.2em; font-size: 0.68em; margin-top: 0.3em;"}
+::: {style="flex: 1.25; line-height: 1.7;"}
+**Response**
+
+*It's not just the way they stop you... it's [how they do it]{style="background: #ffe08a; padding: 0 0.1em;"}^1^. They don't say nothing polite. Just [shove you against the wall]{style="background: #b8f0b0; padding: 0 0.1em;"}^2^ and start asking things [like you're guilty already]{style="background: #f5b8ef; padding: 0 0.1em;"}^3^. I get it, some guys do bad things, but [not everyone with a hoodie]{style="background: #f6a9a0; padding: 0 0.1em;"}^4^ is up to something. It's happened to me three times this year. Sometimes [in front of my mates or my girlfriend]{style="background: #a8ecf5; padding: 0 0.1em;"}^5^---that's [embarrassing]{style="background: #d8c8f5; padding: 0 0.1em;"}^6^. Makes me [angry]{style="background: #d8c8f5; padding: 0 0.1em;"}^6^, you know? And then they [just walk off like nothing happened]{style="background: #ffc999; padding: 0 0.1em;"}^7^.*
+:::
+
+::: {style="flex: 1; border-left: 2px solid #c9c4b8; padding-left: 1em;"}
+**Codes**
+
+[1]{style="display: inline-block; min-width: 1.4em; text-align: center; border-radius: 4px; background: #ffe08a; font-weight: bold;"} Aggressive policing
+
+[2]{style="display: inline-block; min-width: 1.4em; text-align: center; border-radius: 4px; background: #b8f0b0; font-weight: bold;"} Physical intimidation
+
+[3]{style="display: inline-block; min-width: 1.4em; text-align: center; border-radius: 4px; background: #f5b8ef; font-weight: bold;"} Presumption of guilt
+
+[4]{style="display: inline-block; min-width: 1.4em; text-align: center; border-radius: 4px; background: #f6a9a0; font-weight: bold;"} Stereotyping based on appearance
+
+[5]{style="display: inline-block; min-width: 1.4em; text-align: center; border-radius: 4px; background: #a8ecf5; font-weight: bold;"} Public humiliation
+
+[6]{style="display: inline-block; min-width: 1.4em; text-align: center; border-radius: 4px; background: #d8c8f5; font-weight: bold;"} Emotional response: anger, frustration, embarrassment
+
+[7]{style="display: inline-block; min-width: 1.4em; text-align: center; border-radius: 4px; background: #ffc999; font-weight: bold;"} Lack of accountability
+:::
+
+::: {style="flex: 1; border-left: 2px solid #c9c4b8; padding-left: 1em;"}
+**Themes**
+
+**Erosion of police legitimacy**\
+[1]{style="display: inline-block; min-width: 1.4em; text-align: center; border-radius: 4px; background: #ffe08a; font-weight: bold;"} [2]{style="display: inline-block; min-width: 1.4em; text-align: center; border-radius: 4px; background: #b8f0b0; font-weight: bold;"} [3]{style="display: inline-block; min-width: 1.4em; text-align: center; border-radius: 4px; background: #f5b8ef; font-weight: bold;"} [7]{style="display: inline-block; min-width: 1.4em; text-align: center; border-radius: 4px; background: #ffc999; font-weight: bold;"}
+
+**Profiling**\
+[3]{style="display: inline-block; min-width: 1.4em; text-align: center; border-radius: 4px; background: #f5b8ef; font-weight: bold;"} [4]{style="display: inline-block; min-width: 1.4em; text-align: center; border-radius: 4px; background: #f6a9a0; font-weight: bold;"}
+
+**Emotional impact on young people**\
+[5]{style="display: inline-block; min-width: 1.4em; text-align: center; border-radius: 4px; background: #a8ecf5; font-weight: bold;"} [6]{style="display: inline-block; min-width: 1.4em; text-align: center; border-radius: 4px; background: #d8c8f5; font-weight: bold;"}
+:::
+::::
+
+<!--
+## Activity: Coding
+
+&nbsp;
+
+<div style="font-size: 0.85em">
+
+:::: {.columns}
+::: {.column width="50%"}
+**Codes**
+
+1. Aggressive policing
+2. Physical intimidation
+3. Presumption of guilt
+4. Stereotyping based on appearance
+5. Public humiliation
+6. Anger, frustration, embarrassment
+7. Lack of accountability
+:::
+
+::: {.column width="50%"}
+**Themes**
+
+* Erosion of police legitimacy: 1, 3, 7
+* Profiling: 3, 4
+* Emotional impact on young people: 5, 6
+:::
+::::
+
+</div>
+-->
+
+## Organising and displaying qualitative data
+
+&nbsp;
+
+* **Keep track of participants**: ID, pseudonym, and key characteristics
+* **Count your codes**: frequencies and percentages of (sub)themes
+* **Visualise**: diagrams, flow charts, process models
+* **Memos** on patterns and inductive findings
+* **Quotes** organised by theme
+
+$\leadsto$ Software: NVivo, MAXQDA, ATLAS.ti
+
+# Data quality
+
+## Trustworthiness
+
+<div style="font-size: 0.75em">
+
+| Criterion | Meaning | Quantitative parallel | Strategies |
+|:----------|:--------|:----------------------|:-----------|
+| **Credibility** | Findings accurately represent participants' experiences | Internal validity | Triangulation, member checking, prolonged engagement |
+| **Dependability** | The process is consistent and could be replicated in logic | Reliability | Audit trail, transparent procedures |
+| **Confirmability** | Findings are shaped by the data, not researcher bias | Objectivity | Reflexive journaling, peer debriefing, evidence quotes |
+| **Transferability** | Findings apply to other contexts or groups | External validity | Thick description, contextual detail |
+
+: {tbl-colwidths="[17,35,18,30]"}
+
+</div>
+
+[@lincoln1985naturalistic]
+
+## Ensuring rigour: Reflexivity
+
+&nbsp;
+
+* **Reflexivity** = making the researcher's influence on the study *visible*, not pretending it away [@olmosvega2023practical]
+
+&nbsp;
+
+
+* When interpreting findings, ask...
+    * ...have I double-checked my findings?
+    * ...what are my filters and influences?
+    * ...am I adequately representing people's voices and lives?
+    * ...will my representation benefit the population of interest?
+
+## Take-away message
+
+&nbsp;
+
+* Qualitative methods explore **context** and **meaning**
+* Interviews and focus groups both allow in-depth understanding, but have **different aims**
+* **Rapport** is key to good qualitative data
+* **Reflexivity** is crucial
+* Thematic analysis is the most widely used method
+* **Trustworthiness** ensures rigour
+
+## References
+
+::: {#refs style="font-size: 0.6em"}
+:::
