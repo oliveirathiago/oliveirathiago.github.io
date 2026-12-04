@@ -1,0 +1,312 @@
+---
+title: "Qualitative Research Design II: Interviews & Focus Groups"
+subtitle: "CRIM72221: Criminological Research Methods | Week 9 Tutorial"
+author:
+  - name: Thiago R. Oliveira
+    affiliation: University of Manchester
+date: 2026-12-04
+date-format: "D MMMM YYYY"
+format:
+  revealjs:
+    theme: serif
+    footer: |
+      <div class="footer-logos">
+      <img src="data/TAB_black.png" alt="UoM">
+      </div>
+    css: data/styles.css
+    incremental: false
+    slide-number: true
+    include-in-header:
+      - text: |
+          <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    width: 1200
+    height: 800
+execute:
+  fig-format: svg
+mouse-wheel: true
+history: false
+---
+
+# Activity 1
+
+## Activity 1: Coding
+
+&nbsp;
+
+Interview transcript
+
+> *"When I first joined the rehab sessions, I didn't trust anyone. But after hearing others share their stories, I realised I wasn't alone. That helped me open up. Still, I was always afraid the staff would use what I said against me"* (Participant 1)
+
+&nbsp;
+
+1. Identify the **codes** (phrases or sentences)
+2. Identify the possible **themes** (what they represent)
+
+## Activity 1: Coding
+
+&nbsp;
+
+:::: {style="display: flex; gap: 1.2em; font-size: 0.85em;"}
+::: {style="flex: 1.25; line-height: 1.7;"}
+**Response**
+
+*"When I first joined the rehab sessions, I [didn't trust anyone]{style="background: #ffe08a; padding: 0 0.1em;"}^1^. But after [hearing others share]{style="background: #b8f0b0; padding: 0 0.1em;"}^2^ their stories, I realised I wasn't alone. That helped me [open up]{style="background: #d8c8f5; padding: 0 0.1em;"}^3^. Still, I was always afraid the staff would [use what I said against me]{style="background: #f6a9a0; padding: 0 0.1em;"}^4^"* (Participant 1)
+:::
+
+::: {style="flex: 1; border-left: 2px solid #c9c4b8; padding-left: 1em;"}
+**Codes**
+
+[1]{style="display: inline-block; min-width: 1.4em; text-align: center; border-radius: 4px; background: #ffe08a; font-weight: bold;"} Distrust
+
+[2]{style="display: inline-block; min-width: 1.4em; text-align: center; border-radius: 4px; background: #b8f0b0; font-weight: bold;"} Peer support
+
+[3]{style="display: inline-block; min-width: 1.4em; text-align: center; border-radius: 4px; background: #d8c8f5; font-weight: bold;"} Emotional expression
+
+[4]{style="display: inline-block; min-width: 1.4em; text-align: center; border-radius: 4px; background: #f6a9a0; font-weight: bold;"} Fear of authority
+:::
+
+::: {style="flex: 1; border-left: 2px solid #c9c4b8; padding-left: 1em;"}
+**Themes**
+
+**Trust building**\
+[1]{style="display: inline-block; min-width: 1.4em; text-align: center; border-radius: 4px; background: #ffe08a; font-weight: bold;"} [3]{style="display: inline-block; min-width: 1.4em; text-align: center; border-radius: 4px; background: #d8c8f5; font-weight: bold;"}
+
+**Importance of peer validation**\
+[2]{style="display: inline-block; min-width: 1.4em; text-align: center; border-radius: 4px; background: #b8f0b0; font-weight: bold;"}
+
+**Power and vulnerability in institutional settings**\
+[4]{style="display: inline-block; min-width: 1.4em; text-align: center; border-radius: 4px; background: #f6a9a0; font-weight: bold;"}
+:::
+::::
+
+# Activity 2
+
+## Activity 2: Are these results true?
+
+&nbsp;
+
+For each vignette:
+
+1. Which aspects of **trustworthiness** are strong?
+2. Which aspects are **weak** or missing?
+3. What could the researcher do to **strengthen** the study?
+
+&nbsp;
+
+::: {style="font-size: 0.7em; text-align: center;"}
+[Credibility]{style="background: #c3ece5; padding: 0 0.3em; border-radius: 4px; font-weight: bold;"} &nbsp; [Dependability]{style="background: #c6dbf7; padding: 0 0.3em; border-radius: 4px; font-weight: bold;"} &nbsp; [Confirmability]{style="background: #ddd0f5; padding: 0 0.3em; border-radius: 4px; font-weight: bold;"} &nbsp; [Transferability]{style="background: #ffd9b0; padding: 0 0.3em; border-radius: 4px; font-weight: bold;"}
+:::
+
+## Activity 2: Are these results true?
+
+:::: {style="display: flex; gap: 1em; font-size: 0.66em; margin-top: 0.5em;"}
+::: {style="flex: 1; background: rgba(255,255,255,0.6); border-top: 5px solid #5b6470; border-radius: 8px; padding: 0.5em 0.8em;"}
+**Vignette 1**: *Prison drug rehabilitation programme*
+
+* Interviews with **five men** in a prison-based drug rehabilitation programme
+* Conducted in a **busy corridor**; no private rooms available
+* Participants chosen by officers as those who **"would talk"**
+* **10--15 minutes**; handwritten notes, **no audio**; no follow-ups or member checking
+* Researcher had volunteered in prisons, but **did not reflect** on how this shaped the research
+:::
+
+::: {style="flex: 1; background: rgba(255,255,255,0.6); border-top: 5px solid #5b6470; border-radius: 8px; padding: 0.5em 0.8em;"}
+**Vignette 2**: *Experiences of women on probation*
+
+* **Three focus groups** at a community centre
+* Recruited via **flyers** posted by probation officers
+* Demographics collected (age, offence type, sentence length)
+* Sessions **recorded** and professionally **transcribed**
+* Thematic analysis and a **reflexive journal**, but **no peer debriefing** or sharing findings with participants
+* Only women who **regularly attended** probation meetings
+:::
+::::
+
+## Activity 2: Are these results true?
+
+:::: {style="display: flex; gap: 1em; font-size: 0.66em; margin-top: 0.5em;"}
+::: {style="flex: 1; background: rgba(255,255,255,0.6); border-top: 5px solid #5b6470; border-radius: 8px; padding: 0.5em 0.8em;"}
+**Vignette 3**: *Police use of body-worn cameras*
+
+* Semi-structured interviews with **20 officers** from three stations
+* **Voluntary** recruitment via email
+* Private, **audio-recorded** interviews
+* A second researcher **double-coded 30%** of transcripts
+* All participants **supported cameras**; most had attended training promoting them
+* No opposing views; officers who refused cameras not interviewed; **no reflexivity statement**
+:::
+
+::: {style="flex: 1; background: rgba(255,255,255,0.6); border-top: 5px solid #5b6470; border-radius: 8px; padding: 0.5em 0.8em;"}
+**Vignette 4**: *Youth experiences with stop and search*
+
+* **Six weeks** of ethnographic observation in a high stop-and-search neighbourhood
+* Shadowed youth workers; field notes; informal conversations; **daily** detailed observations
+* **No formal consent** from youths or police ("public space")
+* No systematic coding; narrative based on **"general impressions"**
+* No record of analytic decisions; **no reflexive log**
+:::
+::::
+
+# Actitivy 2: Are these results true?
+
+## Activity 2: Vignette 1
+
+[Prison drug rehabilitation programme]{style="font-style: italic;"}
+
+:::: {style="display: flex; gap: 1.2em; font-size: 0.66em; margin-top: 0.4em;"}
+::: {style="flex: 1;"}
+<i class="fa-solid fa-circle-check" style="color: #2bb5a0;"></i> **Strong**
+
+[Credibility (some)]{style="background: #c3ece5; padding: 0 0.3em; border-radius: 4px; font-weight: bold;"}\
+Prior prison volunteering may have helped rapport; access to incarcerated people is hard to get: the data are still valuable
+:::
+
+::: {style="flex: 1; border-left: 2px solid #c9c4b8; padding-left: 1em;"}
+<i class="fa-solid fa-triangle-exclamation" style="color: #e07a6f;"></i> **Weak or missing**
+
+[Credibility]{style="background: #c3ece5; padding: 0 0.3em; border-radius: 4px; font-weight: bold;"}\
+No audio; incomplete notes; very short interviews; no member checking
+
+[Transferability]{style="background: #ffd9b0; padding: 0 0.3em; border-radius: 4px; font-weight: bold;"}\
+Small sample chosen by officers; only men from one programme
+
+[Dependability]{style="background: #c6dbf7; padding: 0 0.3em; border-radius: 4px; font-weight: bold;"}\
+No interview guide or coding process documented
+
+[Confirmability]{style="background: #ddd0f5; padding: 0 0.3em; border-radius: 4px; font-weight: bold;"}\
+No reflexivity on positionality; no audit trail
+:::
+
+::: {style="flex: 1; border-left: 2px solid #c9c4b8; padding-left: 1em;"}
+<i class="fa-solid fa-screwdriver-wrench" style="color: #2a6fdb;"></i> **How to strengthen**
+
+* Private room; audio-record
+* Purposive sampling (e.g., by stage of programme)
+* Longer and follow-up interviews
+* Member checking
+* Reflexivity section and analytic documentation
+:::
+::::
+
+## Activity 2: Vignette 2
+
+[Experiences of women on probation]{style="font-style: italic;"}
+
+:::: {style="display: flex; gap: 1.2em; font-size: 0.66em; margin-top: 0.4em;"}
+::: {style="flex: 1;"}
+<i class="fa-solid fa-circle-check" style="color: #2bb5a0;"></i> **Strong**
+
+[Credibility]{style="background: #c3ece5; padding: 0 0.3em; border-radius: 4px; font-weight: bold;"}\
+Recorded and transcribed data; reflexive journal
+
+[Dependability (moderate)]{style="background: #c6dbf7; padding: 0 0.3em; border-radius: 4px; font-weight: bold;"}\
+Analytic approach documented
+
+[Transferability (moderate)]{style="background: #ffd9b0; padding: 0 0.3em; border-radius: 4px; font-weight: bold;"}\
+Demographic information collected
+:::
+
+::: {style="flex: 1; border-left: 2px solid #c9c4b8; padding-left: 1em;"}
+<i class="fa-solid fa-triangle-exclamation" style="color: #e07a6f;"></i> **Weak or missing**
+
+[Credibility]{style="background: #c3ece5; padding: 0 0.3em; border-radius: 4px; font-weight: bold;"}\
+No member checking or peer debriefing
+
+[Transferability]{style="background: #ffd9b0; padding: 0 0.3em; border-radius: 4px; font-weight: bold;"}\
+Only compliant probationers: excludes high-risk/no-show clients
+
+[Confirmability]{style="background: #ddd0f5; padding: 0 0.3em; border-radius: 4px; font-weight: bold;"}\
+No triangulation or external audit
+:::
+
+::: {style="flex: 1; border-left: 2px solid #c9c4b8; padding-left: 1em;"}
+<i class="fa-solid fa-screwdriver-wrench" style="color: #2a6fdb;"></i> **How to strengthen**
+
+* Member checking
+* Peer debriefing or inter-coder agreement
+* Include less compliant, hard-to-reach probationers
+* Triangulate (e.g., officer interviews, case notes)
+:::
+::::
+
+## Activity 2: Vignette 3
+
+[Police use of body-worn cameras]{style="font-style: italic;"}
+
+:::: {style="display: flex; gap: 1.2em; font-size: 0.66em; margin-top: 0.4em;"}
+::: {style="flex: 1;"}
+<i class="fa-solid fa-circle-check" style="color: #2bb5a0;"></i> **Strong**
+
+[Credibility]{style="background: #c3ece5; padding: 0 0.3em; border-radius: 4px; font-weight: bold;"}\
+Audio-recorded, semi-structured interviews
+
+[Dependability]{style="background: #c6dbf7; padding: 0 0.3em; border-radius: 4px; font-weight: bold;"}\
+Double-coding of 30% of transcripts
+:::
+
+::: {style="flex: 1; border-left: 2px solid #c9c4b8; padding-left: 1em;"}
+<i class="fa-solid fa-triangle-exclamation" style="color: #e07a6f;"></i> **Weak or missing**
+
+[Credibility]{style="background: #c3ece5; padding: 0 0.3em; border-radius: 4px; font-weight: bold;"}\
+Sample biased towards pro-camera officers: negative experiences missing
+
+[Transferability]{style="background: #ffd9b0; padding: 0 0.3em; border-radius: 4px; font-weight: bold;"}\
+Findings do not apply to officers who resist cameras
+
+[Confirmability]{style="background: #ddd0f5; padding: 0 0.3em; border-radius: 4px; font-weight: bold;"}\
+No reflexivity statement or discussion of researcher bias
+:::
+
+::: {style="flex: 1; border-left: 2px solid #c9c4b8; padding-left: 1em;"}
+<i class="fa-solid fa-screwdriver-wrench" style="color: #2a6fdb;"></i> **How to strengthen**
+
+* Maximum-variation sampling, incl. critics and refusers
+* Reflexivity section
+* Triangulate with policy documents or observations
+:::
+::::
+
+## Activity 2: Vignette 4
+
+[Youth experiences with stop and search]{style="font-style: italic;"}
+
+:::: {style="display: flex; gap: 1.2em; font-size: 0.66em; margin-top: 0.4em;"}
+::: {style="flex: 1;"}
+<i class="fa-solid fa-circle-check" style="color: #2bb5a0;"></i> **Strong**
+
+[Credibility (moderate)]{style="background: #c3ece5; padding: 0 0.3em; border-radius: 4px; font-weight: bold;"}\
+Deep immersion: authenticity and contextual richness
+
+[Transferability (moderate)]{style="background: #ffd9b0; padding: 0 0.3em; border-radius: 4px; font-weight: bold;"}\
+Thick description helps readers judge applicability
+:::
+
+::: {style="flex: 1; border-left: 2px solid #c9c4b8; padding-left: 1em;"}
+<i class="fa-solid fa-triangle-exclamation" style="color: #e07a6f;"></i> **Weak or missing**
+
+[Credibility]{style="background: #c3ece5; padding: 0 0.3em; border-radius: 4px; font-weight: bold;"}\
+No systematic coding; no triangulation
+
+[Dependability]{style="background: #c6dbf7; padding: 0 0.3em; border-radius: 4px; font-weight: bold;"}\
+No audit trail or explanation of analytic decisions
+
+[Confirmability]{style="background: #ddd0f5; padding: 0 0.3em; border-radius: 4px; font-weight: bold;"}\
+No reflexive log
+
+[Transferability]{style="background: #ffd9b0; padding: 0 0.3em; border-radius: 4px; font-weight: bold;"}\
+No demographic details of participants
+
+[Ethics]{style="background: #f6c9c3; padding: 0 0.3em; border-radius: 4px; font-weight: bold;"}\
+No informed consent
+:::
+
+::: {style="flex: 1; border-left: 2px solid #c9c4b8; padding-left: 1em;"}
+<i class="fa-solid fa-screwdriver-wrench" style="color: #2a6fdb;"></i> **How to strengthen**
+
+* Obtain informed consent
+* Systematic coding (e.g., NVivo)
+* Reflexive diary
+* Triangulate (e.g., interviews, police data)
+* Clear analytic documentation
+:::
+::::
