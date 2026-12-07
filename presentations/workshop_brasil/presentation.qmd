@@ -1,0 +1,409 @@
+---
+title: "Criminologia quantitativa e carreira acadêmica no exterior"
+author:
+  - name: Thiago R. Oliveira
+    affiliation: University of Manchester
+date: 2026-12-07
+date-format: "D [de] MMMM [de] YYYY"
+lang: pt-BR
+format:
+  revealjs:
+    theme: serif
+    footer: |
+      <div class="footer-logos">
+      <img src="presentation_files/TAB_black.png" alt="UoM">
+      </div>
+    css: presentation_files/styles.css
+    incremental: false
+    slide-number: true
+    include-in-header:
+      - text: |
+          <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    width: 1200
+    height: 800
+execute:
+  fig-format: svg
+mouse-wheel: true
+history: false
+---
+
+## Roteiro
+
+&nbsp;
+
+<div style="font-size: 0.9em">
+
+<i class="fa-solid fa-fw fa-route" style="color: #8b743d;"></i> Trajetória
+
+<i class="fa-solid fa-fw fa-graduation-cap" style="color: #8b743d;"></i> Doutorado fora
+
+<i class="fa-solid fa-fw fa-building-columns" style="color: #8b743d;"></i> Carreira no Reino Unido
+
+<i class="fa-solid fa-fw fa-chart-line" style="color: #8b743d;"></i> Ser criminólogo quanti
+
+<i class="fa-solid fa-fw fa-earth-americas" style="color: #8b743d;"></i> Dicas para quem quer ir para fora
+
+</div>
+
+
+## <i class="fa-solid fa-route" style="color: #8b743d; font-size: 0.7em;"></i> Trajetória
+
+&nbsp;
+
+&nbsp;
+
+&nbsp;
+
+<div style="font-size: 0.75em">
+
+:::: {style="display: flex; align-items: stretch; justify-content: space-between; gap: 0.4em;"}
+::: {style="flex: 1; display: flex; flex-direction: column; justify-content: center; text-align: center; border-radius: 10px; padding: 0.5em 0.3em; border: 2px solid #8b743d;"}
+<i class="fa-solid fa-location-dot" style="color: #8b743d;"></i>\
+**Brasil (USP)**\
+[Graduação, mestrado]{style="font-size: 0.8em; color: #666;"}
+:::
+::: {style="flex: 0 0 auto; align-self: center; color: #8b743d;"}
+<i class="fa-solid fa-arrow-right"></i>
+:::
+::: {style="flex: 1; display: flex; flex-direction: column; justify-content: center; text-align: center; border-radius: 10px; padding: 0.5em 0.3em; border: 2px solid #8b743d;"}
+<i class="fa-solid fa-graduation-cap" style="color: #8b743d;"></i>\
+**LSE**\
+[Doutorado]{style="font-size: 0.8em; color: #666;"}
+:::
+::: {style="flex: 0 0 auto; align-self: center; color: #8b743d;"}
+<i class="fa-solid fa-arrow-right"></i>
+:::
+::: {style="flex: 1; display: flex; flex-direction: column; justify-content: center; text-align: center; border-radius: 10px; padding: 0.5em 0.3em; border: 2px solid #8b743d;"}
+<i class="fa-solid fa-book" style="color: #8b743d;"></i>\
+**Oxford**\
+[Pós-doutorado]{style="font-size: 0.8em; color: #666;"}
+:::
+::: {style="flex: 0 0 auto; align-self: center; color: #8b743d;"}
+<i class="fa-solid fa-arrow-right"></i>
+:::
+::: {style="flex: 1; display: flex; flex-direction: column; justify-content: center; text-align: center; border-radius: 10px; padding: 0.5em 0.3em; background: #8b743d; color: white;"}
+<i class="fa-solid fa-building-columns"></i>\
+**Manchester**\
+[Lecturer $\leadsto$ Senior Lecturer]{style="font-size: 0.8em;"}
+:::
+::::
+
+</div>
+
+
+
+## <i class="fa-solid fa-location-dot" style="color: #8b743d; font-size: 0.7em;"></i> No Brasil
+
+&nbsp;
+
+<div style="font-size: 0.8em">
+
+:::: {style="display: flex; gap: 1em;"}
+::: {style="flex: 1; border: 2px solid #8b743d; border-radius: 10px; padding: 0.5em 0.8em;"}
+<i class="fa-solid fa-circle-check" style="color: #8b743d;"></i> **O que tive**
+
+&nbsp;
+
+<i class="fa-solid fa-fw fa-graduation-cap" style="color: #8b743d;"></i> Graduação e mestrado (USP)
+
+<i class="fa-solid fa-fw fa-magnifying-glass" style="color: #8b743d;"></i> Experiência no NEV-USP
+:::
+::: {.fragment style="flex: 1; border: 2px solid #8b743d; border-radius: 10px; padding: 0.5em 0.8em;"}
+<i class="fa-solid fa-circle-question" style="color: #8b743d;"></i> **O que faltava**
+
+&nbsp;
+
+<i class="fa-solid fa-fw fa-chart-line" style="color: #8b743d;"></i> Treinamento metodológico quantitativo
+
+<i class="fa-solid fa-fw fa-scale-balanced" style="color: #8b743d;"></i> Criminologia como disciplina
+:::
+::::
+
+</div>
+
+
+## <i class="fa-solid fa-graduation-cap" style="color: #8b743d; font-size: 0.7em;"></i> Doutorado fora
+
+&nbsp;
+
+<div style="font-size: 0.8em">
+
+:::: {style="display: flex; gap: 1em;"}
+::: {style="flex: 1; border: 2px solid #8b743d; border-radius: 10px; padding: 0.5em 0.8em;"}
+<i class="fa-solid fa-door-open" style="color: #8b743d;"></i> **Conseguir a vaga**
+
+[Relativamente fácil]{style="font-style: italic; color: #666;"}
+
+<i class="fa-solid fa-fw fa-envelope" style="color: #8b743d;"></i> Contato prévio com potenciais orientadores
+:::
+::: {.fragment style="flex: 1; border: 2px solid #8b743d; border-radius: 10px; padding: 0.5em 0.8em;"}
+<i class="fa-solid fa-sack-dollar" style="color: #8b743d;"></i> **Conseguir financiamento**
+
+[Mais competitivo, e cada vez mais difícil]{style="font-style: italic; color: #666;"}
+
+<i class="fa-solid fa-fw fa-arrow-trend-down" style="color: #8b743d;"></i> Menos bolsas, mais candidatos
+:::
+::::
+
+</div>
+
+&nbsp;
+
+::: {.fragment}
+$\leadsto$ <i class="fa-solid fa-magnifying-glass" style="color: #8b743d;"></i> **Seja curioso com os programas**: muitos têm títulos "menos convencionais"
+:::
+
+::: notes
+Vaga ≠ bolsa: muita gente é aceita e não vai por falta de financiamento. Criminologia quanti também está em programas de sociologia, políticas públicas, metodologia, direito.
+:::
+
+
+## <i class="fa-solid fa-flask" style="color: #8b743d; font-size: 0.7em;"></i> Pós-doc no Reino Unido
+
+&nbsp;
+
+<div style="font-size: 0.8em">
+
+:::: {style="display: flex; gap: 1em;"}
+::: {style="flex: 1; border: 2px solid #8b743d; border-radius: 10px; padding: 0.5em 0.8em;"}
+<i class="fa-solid fa-people-group" style="color: #8b743d;"></i> **Grants**
+
+[Entrar numa pesquisa em andamento]{style="font-style: italic; color: #666;"}
+
+<i class="fa-solid fa-fw fa-handshake" style="color: #8b743d;"></i> Ser conhecido pelo PI
+
+<i class="fa-solid fa-fw fa-list-check" style="color: #8b743d;"></i> Ter todos os pré-requisitos da vaga
+:::
+::: {.fragment style="flex: 1; border: 2px solid #8b743d; border-radius: 10px; padding: 0.5em 0.8em;"}
+<i class="fa-solid fa-user-pen" style="color: #8b743d;"></i> **Fellowships**
+
+[Mais competitivo]{style="font-style: italic; color: #666;"}
+
+<i class="fa-solid fa-fw fa-lightbulb" style="color: #8b743d;"></i> Sua própria pesquisa
+
+<i class="fa-solid fa-fw fa-hourglass-half" style="color: #8b743d;"></i> Por cerca de 3 anos
+:::
+::::
+
+</div>
+
+&nbsp;
+
+::: {.fragment}
+$\leadsto$ <i class="fa-solid fa-plane" style="color: #8b743d;"></i> Experiência prévia no exterior (sanduíche, estágios de pesquisa) **conta muito**
+:::
+
+
+## <i class="fa-solid fa-building-columns" style="color: #8b743d; font-size: 0.7em;"></i> Carreira no Reino Unido
+
+&nbsp;
+
+<div style="font-size: 0.7em">
+
+:::: {style="display: grid; grid-template-columns: 1fr auto 1fr auto 1fr auto 1fr; column-gap: 0.4em; row-gap: 0.5em; align-items: stretch;"}
+::: {style="display: flex; flex-direction: column; justify-content: center; text-align: center; border: 2px dashed #999; color: #666; border-radius: 10px; padding: 0.5em 0.3em;"}
+**Fixed-term lectureship**
+:::
+::: {style="align-self: center; color: #8b743d;"}
+<i class="fa-solid fa-arrow-right"></i>
+:::
+::: {style="display: flex; flex-direction: column; justify-content: center; text-align: center; border: 2px solid #8b743d; border-radius: 10px; padding: 0.5em 0.3em;"}
+**Lecturer**\
+[Assistant Professor]{style="font-size: 0.8em; color: #666;"}
+:::
+::: {style="align-self: center; color: #8b743d;"}
+<i class="fa-solid fa-arrow-right"></i>
+:::
+::: {style="display: flex; flex-direction: column; justify-content: center; text-align: center; border: 2px solid #8b743d; border-radius: 10px; padding: 0.5em 0.3em;"}
+**Senior Lecturer**\
+[Associate Professor]{style="font-size: 0.8em; color: #666;"}
+:::
+::: {style="align-self: center; color: #8b743d;"}
+<i class="fa-solid fa-arrow-right"></i>
+:::
+::: {style="display: flex; flex-direction: column; justify-content: center; text-align: center; border: 2px solid #8b743d; border-radius: 10px; padding: 0.5em 0.3em;"}
+**Professor**
+:::
+::: {style="grid-column: 1 / 2; border-top: 4px dashed #999; padding-top: 0.3em; text-align: center; color: #666;"}
+Temporária
+:::
+::: {style="grid-column: 3 / 8; border-top: 4px solid #8b743d; padding-top: 0.3em; text-align: center; color: #8b743d;"}
+<i class="fa-solid fa-lock"></i> **Permanente** $\approx$ concurso público
+:::
+::::
+
+</div>
+
+&nbsp;
+
+::: {.fragment}
+$\leadsto$ Vagas normalmente *teaching and research*, mas cada vez mais *teaching only*
+:::
+
+# Dicas para quem quer ir para fora
+
+
+## <i class="fa-solid fa-bullseye" style="color: #8b743d; font-size: 0.7em;"></i> Brasileiro/a pesquisando fora
+
+&nbsp;
+
+<div style="font-size: 0.8em">
+
+:::: {style="display: flex; gap: 1em;"}
+::: {style="flex: 1; border: 2px solid #8b743d; border-radius: 10px; padding: 0.5em 0.8em;"}
+<i class="fa-solid fa-circle-plus" style="color: #8b743d;"></i> **Aproveite**
+
+&nbsp;
+
+<i class="fa-solid fa-fw fa-gem" style="color: #8b743d;"></i> Contexto rico e pouco estudado
+
+<i class="fa-solid fa-fw fa-diagram-project" style="color: #8b743d;"></i> Pontes entre universidades
+
+<i class="fa-solid fa-fw fa-earth-americas" style="color: #8b743d;"></i> O "fetiche" pelo *Global South*
+:::
+::: {.fragment style="flex: 1; border: 2px solid #8b743d; border-radius: 10px; padding: 0.5em 0.8em;"}
+<i class="fa-solid fa-triangle-exclamation" style="color: #8b743d;"></i> **Mas**
+
+&nbsp;
+
+<i class="fa-solid fa-fw fa-ban" style="color: #8b743d;"></i> Não seja "o brasilianista"
+
+<i class="fa-solid fa-fw fa-shuffle" style="color: #8b743d;"></i> Pesquise outros temas e contextos
+
+<i class="fa-solid fa-fw fa-shapes" style="color: #8b743d;"></i> Contribuição teórica e metodológica além do caso
+:::
+::::
+
+</div>
+
+&nbsp;
+
+::: {.fragment}
+$\leadsto$ O objetivo é o ***sweet spot***
+:::
+
+
+## <i class="fa-solid fa-magnifying-glass-chart" style="color: #8b743d; font-size: 0.7em;"></i> Minha agenda de pesquisa
+
+[Experiências com a polícia, policiamento abusivo e legitimidade das leis]{style="font-style: italic; color: #666; font-size: 0.8em;"}
+
+&nbsp;
+
+<div style="font-size: 0.75em">
+
+:::: {style="display: flex; gap: 0.8em;"}
+::: {style="flex: 1; border: 2px solid #8b743d; border-radius: 10px; padding: 0.5em 0.7em;"}
+<i class="fa-solid fa-location-dot" style="color: #8b743d;"></i> **São Paulo**
+
+&nbsp;
+
+<i class="fa-solid fa-fw fa-handshake" style="color: #8b743d;"></i> Vínculo ativo com o NEV-USP
+
+<i class="fa-solid fa-fw fa-timeline" style="color: #8b743d;"></i> *São Paulo Legal Socialisation Study* (SPLSS)
+:::
+::: {style="flex: 1; border: 2px solid #8b743d; border-radius: 10px; padding: 0.5em 0.7em;"}
+<i class="fa-solid fa-location-dot" style="color: #8b743d;"></i> **Chicago**
+
+&nbsp;
+
+<i class="fa-solid fa-fw fa-users" style="color: #8b743d;"></i> Equipe do PHDCN
+
+<i class="fa-solid fa-fw fa-database" style="color: #8b743d;"></i> Dados má-conduta policial
+:::
+::: {style="flex: 1; border: 2px solid #8b743d; border-radius: 10px; padding: 0.5em 0.7em;"}
+<i class="fa-solid fa-location-dot" style="color: #8b743d;"></i> **Reino Unido**
+
+&nbsp;
+
+<i class="fa-solid fa-fw fa-children" style="color: #8b743d;"></i> Coortes: MCS, BCS70
+
+<i class="fa-solid fa-fw fa-database" style="color: #8b743d;"></i> Registros de *stop and search*
+:::
+::::
+
+</div>
+
+&nbsp;
+
+[<i class="fa-solid fa-link"></i> sites.harvard.edu/phdcn]{style="font-size: 0.6em; color: #666;"}
+
+## <i class="fa-solid fa-chart-line" style="color: #8b743d; font-size: 0.7em;"></i> Ser criminólogo quantitativo
+
+&nbsp;
+
+<div style="font-size: 0.8em">
+
+:::: {style="display: flex; gap: 0.8em;"}
+::: {style="flex: 1; border: 2px solid #8b743d; border-radius: 10px; padding: 0.5em 0.7em;"}
+<i class="fa-solid fa-diagram-project" style="color: #8b743d;"></i> **Inferência causal**
+
+Dados observacionais
+:::
+::: {style="flex: 1; border: 2px solid #8b743d; border-radius: 10px; padding: 0.5em 0.7em;"}
+<i class="fa-solid fa-timeline" style="color: #8b743d;"></i> **Curso de vida**
+
+Coortes e dados longitudinais
+:::
+::: {style="flex: 1; border: 2px solid #8b743d; border-radius: 10px; padding: 0.5em 0.7em;"}
+<i class="fa-solid fa-map-location-dot" style="color: #8b743d;"></i> **Espaço**
+
+Dados administrativos e georreferenciados
+:::
+::::
+
+</div>
+
+&nbsp;
+
+$\leadsto$ Habilidade quantitativa é **escassa** na criminologia britânica
+
+$\leadsto$ Todo departamento precisa de alguém para ensinar métodos
+
+
+
+## <i class="fa-solid fa-lightbulb" style="color: #8b743d; font-size: 0.7em;"></i> Dicas
+
+&nbsp;
+
+<div style="font-size: 0.75em">
+
+:::: {style="display: grid; grid-template-columns: 1fr 1fr; gap: 0.6em;"}
+::: {style="border: 2px solid #8b743d; border-radius: 10px; padding: 0.4em 0.7em;"}
+<i class="fa-solid fa-fw fa-pen-nib" style="color: #8b743d;"></i> **Publique em inglês**, em periódicos internacionais
+:::
+::: {style="border: 2px solid #8b743d; border-radius: 10px; padding: 0.4em 0.7em;"}
+<i class="fa-solid fa-fw fa-people-group" style="color: #8b743d;"></i> **Construa rede**: ESC, ASC, coautorias
+:::
+::: {style="border: 2px solid #8b743d; border-radius: 10px; padding: 0.4em 0.7em;"}
+<i class="fa-solid fa-fw fa-bullseye" style="color: #8b743d;"></i> **Agenda clara**: o que você estuda, em uma frase
+:::
+::: {style="border: 2px solid #8b743d; border-radius: 10px; padding: 0.4em 0.7em;"}
+<i class="fa-solid fa-fw fa-chalkboard" style="color: #8b743d;"></i> **Mostre ensino**: disciplinas, avaliações, formação
+:::
+::: {style="border: 2px solid #8b743d; border-radius: 10px; padding: 0.4em 0.7em;"}
+<i class="fa-solid fa-fw fa-handshake" style="color: #8b743d;"></i> **Peça ajuda**: leitura de cartas, simulação de entrevista
+:::
+::: {style="border: 2px solid #8b743d; border-radius: 10px; padding: 0.4em 0.7em;"}
+<i class="fa-solid fa-fw fa-arrows-rotate" style="color: #8b743d;"></i> **Persista**: rejeição é a regra, não a exceção
+:::
+::::
+
+</div>
+
+
+
+
+## Obrigado! {.center}
+
+<br><br>
+
+<div style="text-align:left; margin-left:200px; font-size:1.2em; line-height:2;">
+  <i class="fa fa-envelope"></i> 
+  <a href="mailto:thiago.oliveira@manchester.ac.uk">thiago.oliveira@manchester.ac.uk</a> <br>
+
+  <i class="fa fa-home"></i> 
+  <a href="https://www.thiagoroliveira.com">ThiagoROliveira.com</a> <br>
+
+  <i class="fa-brands fa-linkedin"></i> 
+  <a href="https://www.linkedin.com/in/thiago-oliveira-a3892142a/">\@thiago-oliveira</a>
+</div>
