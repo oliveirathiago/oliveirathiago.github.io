@@ -1,0 +1,577 @@
+---
+title: "Course review & assessment"
+subtitle: "CRIM72221: Criminological Research Methods | Week 10"
+author:
+  - name: Thiago R. Oliveira
+    affiliation: University of Manchester
+date: 2026-12-11
+date-format: "D MMMM YYYY"
+format:
+  revealjs:
+    theme: serif
+    footer: |
+      <div class="footer-logos">
+      <img src="data/TAB_black.png" alt="UoM">
+      </div>
+    css: data/styles.css
+    incremental: false
+    slide-number: true
+    include-in-header:
+      - text: |
+          <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    width: 1200
+    height: 800
+execute:
+  fig-format: svg
+mouse-wheel: true
+history: false
+---
+
+## Of course? But maybe...
+
+&nbsp;
+
+* Of course we want the best research design ever, but maybe...
+* Life & research methods: **ideal** vs. **feasible**
+* What are the *ideal* things to include to study this problem?
+* But what are the *compromises*, what is feasible (e.g., ethics, measures)?
+* Plans sound amazing in theory, but in practice...
+
+## Today's session
+
+&nbsp;
+
+1. Review: aims & what we covered
+2. Assessment advice
+3. Questions & answers
+4. Evaluation of the course
+
+# Review of the course
+
+## Goals
+
+&nbsp;
+
+* What do we want at the end of this module?
+* Cynicism? No, but...
+* A comprehensive introduction to research methods in criminology: **quantitative**, **qualitative**, and **comparative/case study** designs
+* More **critical consumers** of information and studies $\leadsto$ more rigorous reading and interpretation of the uses and abuses of qualitative and quantitative information
+    * Evaluate arguments and debates
+    * Assess the criminological research you will use across your programme
+    * Develop your own research proposal or dissertation
+
+## What we covered
+
+<div style="font-size: 0.6em">
+
+::: {style="margin-left: 0.0%; width: 92.0%; background: #5b6470; color: white; border-radius: 6px; padding: 0.12em 0.6em; margin-bottom: 0.18em;"}
+**Week 1** | Introduction, key research terms & the research process
+:::
+::: {style="margin-left: 3.2%; width: 88.8%; background: #5b6470; color: white; border-radius: 6px; padding: 0.12em 0.6em; margin-bottom: 0.18em;"}
+**Week 2** | Conceptualisation & measurement
+:::
+::: {style="margin-left: 6.4%; width: 85.6%; background: #5b6470; color: white; border-radius: 6px; padding: 0.12em 0.6em; margin-bottom: 0.18em;"}
+**Week 3** | Measurement of crime & data sources
+:::
+::: {style="margin-left: 9.600000000000001%; width: 82.4%; background: #2a6fdb; color: white; border-radius: 6px; padding: 0.12em 0.6em; margin-bottom: 0.18em;"}
+**Week 4** | Quantitative I: Observational studies (cross-sectional & longitudinal)
+:::
+::: {style="margin-left: 12.8%; width: 79.2%; background: #2a6fdb; color: white; border-radius: 6px; padding: 0.12em 0.6em; margin-bottom: 0.18em;"}
+**Week 5** | Quantitative II: Causality & experimental/quasi-experimental designs
+:::
+::: {style="margin-left: 16.0%; width: 76.0%; background: #8e5bd0; color: white; border-radius: 6px; padding: 0.12em 0.6em; margin-bottom: 0.18em;"}
+**Week 6** | Comparative & case study methods
+:::
+::: {style="margin-left: 19.200000000000003%; width: 72.8%; background: #e0903a; color: white; border-radius: 6px; padding: 0.12em 0.6em; margin-bottom: 0.18em;"}
+**Week 7** | Systematic & non-systematic reviews
+:::
+::: {style="margin-left: 22.400000000000002%; width: 69.6%; background: #2bb5a0; color: white; border-radius: 6px; padding: 0.12em 0.6em; margin-bottom: 0.18em;"}
+**Week 8** | Qualitative I: Observations & ethics
+:::
+::: {style="margin-left: 25.6%; width: 66.4%; background: #2bb5a0; color: white; border-radius: 6px; padding: 0.12em 0.6em; margin-bottom: 0.18em;"}
+**Week 9** | Qualitative II: Interviews & focus groups
+:::
+::: {style="margin-left: 28.8%; width: 63.2%; background: #9aa0a6; color: white; border-radius: 6px; padding: 0.12em 0.6em; margin-bottom: 0.18em;"}
+**Week 10** | Review & assessment
+:::
+
+</div>
+
+::: {style="font-size: 0.5em; text-align: center; margin-top: 0.3em;"}
+[■]{style="color: #5b6470;"} Foundations &nbsp; [■]{style="color: #2a6fdb;"} Quantitative &nbsp; [■]{style="color: #8e5bd0;"} Comparative &nbsp; [■]{style="color: #e0903a;"} Reviews &nbsp; [■]{style="color: #2bb5a0;"} Qualitative
+:::
+
+## [Week 1]{style="color: #5b6470;"}: The research process
+
+<div style="font-size: 0.85em">
+
+**Basics of criminological research**
+
+* Why research methods matter: misinformation, bullshit, pseudo-science, reasoning errors; evidence vs. intuition, authority, and tradition
+* Evaluating information: overgeneralisation, selective reporting, false causation $\leadsto$ how headlines, algorithms, and social media distort knowledge
+* Research goals
+    * **Descriptive**: What is happening? How often?
+    * **Exploratory**: What is going on here?
+    * **Explanatory**: Why does X affect Y?
+    * **Evaluative**: Do interventions/programmes work?
+* Quantitative vs. qualitative approaches (and a brief mention of comparative)
+
+</div>
+
+## [Week 1]{style="color: #5b6470;"}: The research process
+
+<div style="font-size: 0.85em">
+
+**The research process**
+
+* How to start: topic $\rightarrow$ literature review $\rightarrow$ theory $\rightarrow$ RQs/hypotheses $\rightarrow$ methods
+* Finding a gap in the literature
+* The role of theory: explain, predict, and organise empirical findings $\leadsto$ theoretical assumptions guide *what* we measure and *how* we interpret data
+* Linking theory and data
+    * **Deductive**: test theory with data
+    * **Inductive**: develop ideas from data
+* Good research questions: narrow, clear, theoretically informed, empirically answerable
+
+</div>
+
+## [Week 2]{style="color: #5b6470;"}: Conceptualisation & measurement
+
+<div style="font-size: 0.7em">
+
+* What concepts are, why they matter, and their role in research
+* Elements of a concept: label, attributes/properties, indicators, phenomena of interest (Goertz)
+* What makes a good concept (Gerring)
+    * **Consistency**: avoid conceptual stretching
+    * **Fecundity**: captures something important; allows meaningful grouping
+    * **Differentiation**: distinct from neighbouring concepts
+    * **Causal utility**: useful within causal arguments
+    * **Operationalisability**: can be measured reliably and validly
+* Structure of concepts
+    * **Classical**: necessary & jointly sufficient conditions; binary (yes/no)
+    * **Family resemblance**: traits that cluster; grey areas
+    * Intension (attributes) vs. extension (cases covered)
+
+</div>
+
+## [Week 3]{style="color: #5b6470;"}: Measuring crime
+
+<div style="font-size: 0.85em">
+
+**Measuring crime, official data & other sources**
+
+* Why measuring crime is difficult
+    * Recognition, reporting, and recording $\rightarrow$ the *dark figure*
+    * Attrition at all stages of the criminal justice process
+* Official statistics: police, courts, prisons
+* Validity and reliability problems of official statistics
+* The funnel of crime & Sellin's dictum
+* Advantages and disadvantages of other sources: victimisation surveys, self-report surveys
+
+</div>
+
+## [Week 3]{style="color: #5b6470;"}: Measuring crime
+
+<div style="font-size: 0.85em">
+
+**Alternative data sources & measurement challenges**
+
+* Cybercrime: problems of different data sources
+* Building good surveys: designs, types of questions, validated scales, composite measures
+* Offline vs. online surveys: caution...
+* International comparisons
+    * Why compare; availability of data sources; challenges of comparing
+    * Homicide as the "gold standard"... definitions & counting rules
+* Alternative data sources: new opportunities in big data; limitations & challenges
+
+</div>
+
+## [Week 4]{style="color: #2a6fdb;"}: Observational studies
+
+<div style="font-size: 0.85em">
+
+**Cross-sectional designs**
+
+* In defence of description (Gerring)
+* What cross-sectional designs are and what questions they can answer
+* Prevalences, typologies, generating hypotheses, initial tests of theories
+* Association $\neq$ causation: temporal order + confounders
+* What "controlling for" means
+* Creative solutions to the time-order problem: hypothetical vignettes & retrospective measures
+* Limitations
+
+</div>
+
+## [Week 4]{style="color: #2a6fdb;"}: Observational studies
+
+<div style="font-size: 0.85em">
+
+**Longitudinal designs, significance & the replication crisis**
+
+* What longitudinal studies are
+* Three types: **trend**, **cohort**, **panel**
+* Strengths
+* Limitations: attrition, short-term mechanisms, rare events, weak measurement of theories
+* Sampling bias and sampling error
+* *p*-values: what they are and how to use them cautiously...
+* The replication crisis
+* Questionable research practices (*p*-hacking, selective reporting, HARKing): avoiding and spotting them
+
+</div>
+
+## [Week 5]{style="color: #2a6fdb;"}: Causality & experiments
+
+<div style="font-size: 0.85em">
+
+**Causality & experiments: basics**
+
+* A world full of correlations
+* Causal claims: association, temporal order, non-spuriousness (no confounders)
+* The intuition behind the potential outcomes model: the *counterfactual*
+* Randomised controlled trials
+    * Key elements: random allocation, manipulation of the cause, pre/post tests
+    * Strong internal validity
+    * Two types: field and lab
+* Limitations? Ethical and practical problems
+* Are all the causes we care about manipulable?
+
+</div>
+
+## [Week 5]{style="color: #2a6fdb;"}: Causality & experiments
+
+<div style="font-size: 0.85em">
+
+**Quasi-experiments, validity problems & DAGs**
+
+* No random assignment, but we can still test causal ideas
+* Types: non-equivalent groups (matching); *ex post facto* control groups (hmmm...); before/after designs; regression discontinuity (cut-off rule)
+* Threats to validity: selection bias, history & maturation, regression to the mean, treatment misidentification
+* External validity... and the Global South?
+* A mini introduction to directed acyclic graphs
+    * Not all controls are good $\leadsto$ careful with colliders and mediators
+    * A useful habit: draw your DAG when starting any project...
+
+</div>
+
+## [Week 6]{style="color: #8e5bd0;"}: Comparative methods
+
+<div style="font-size: 0.7em">
+
+**Why compare?** Social realities are context-specific, not universal $\leadsto$ systematise knowledge across cases; identify patterns & causal conditions; explore diversity and cultural/historical significance; advance theory
+
+**How to compare?**
+
+* **Mill's methods**: assume simple causality
+    * *Agreement*: common factor in cases with the same outcome $\rightarrow$ necessary condition
+    * *Difference*: differing factor in cases with different outcomes $\rightarrow$ sufficient condition
+    * *Joint*: combine both for stronger inference
+    * Limitations: ignores complexity; sensitive to case selection
+* **Qualitative comparative analysis (Ragin's method)**
+    * Handles causal complexity: multiple paths to the same outcome
+    * Configurations of (necessary & sufficient) conditions; bridges qualitative depth with systematic comparison
+    * Limitations: requires clear calibration; sensitive to case selection
+
+</div>
+
+## [Week 6]{style="color: #8e5bd0;"}: Comparative methods
+
+<div style="font-size: 0.85em">
+
+**Case studies**
+
+* In-depth analysis of a phenomenon in its real-world context
+* Types: typical, deviant, crucial, most similar/different, pathway
+* Analytical strategies: process tracing, pattern matching, explanation building
+* Limitations: low generalisability, resource-intensive, potential bias
+
+$\leadsto$ Comparative methods uncover structural causes and policy differences
+
+$\leadsto$ Case selection and design critically shape explanatory power
+
+</div>
+
+## [Week 7]{style="color: #e0903a;"}: Systematic reviews
+
+<div style="font-size: 0.7em">
+
+* **Systematic review**
+    * Comprehensive, unbiased synthesis of all relevant research on a specific question
+    * Predefined protocols, inclusion/exclusion criteria, and quality assessment
+    * Transparent, replicable; often includes meta-analysis for quantitative data
+    * Time-intensive (6--24 months); structured search and screening
+* **Literature review**
+    * Narrative, less structured, prone to bias
+    * No systematic search or quality assessment
+    * Summarises existing knowledge but lacks replicability
+* **Why systematic reviews/meta-analysis?**
+    * Best evidence for policy/practice
+    * Increased statistical power and precision
+    * Combines conflicting studies objectively
+
+</div>
+
+## [Week 7]{style="color: #e0903a;"}: Systematic reviews
+
+<div style="font-size: 0.7em">
+
+* **Key steps**
+    * Formulate the research question (PICOS)
+    * Register a protocol (PRISMA, PROSPERO)
+    * Comprehensive search (databases + grey literature)
+    * Screen studies (Rayyan, Covidence)
+    * Critical appraisal (AMSTAR, JBI)
+    * Data extraction & synthesis
+    * Meta-analysis (if data are homogeneous) $\rightarrow$ forest & funnel plots
+    * Report writing (PRISMA guidelines)
+* **Challenges & solutions**
+    * Time-consuming $\rightarrow$ AI tools for search, screening, extraction
+    * Publication bias $\rightarrow$ funnel plots, Egger's test
+    * Quality matters $\rightarrow$ high-quality primary studies are essential
+
+</div>
+
+## [Week 8]{style="color: #2bb5a0;"}: Observations & ethics
+
+<div style="font-size: 0.85em">
+
+* **Ethnography**
+    * Immersive, field-based approach to study cultures and meanings
+    * Key features: naturalistic setting, participant observation, reflexivity
+    * Steps: selection $\rightarrow$ entry $\rightarrow$ cultural immersion $\rightarrow$ data collection $\rightarrow$ analysis $\rightarrow$ generalisation
+    * Strengths: rich, first-hand insights; detailed data; close interaction
+    * Weaknesses: time-consuming, potential bias, ethical complexity
+* **Types of observation**
+    * Participant vs. non-participant: depth vs. safety
+    * Overt vs. covert: ethical transparency vs. natural behaviour
+    * Challenges: influence on behaviour, need for triangulation
+
+</div>
+
+## [Week 8]{style="color: #2bb5a0;"}: Observations & ethics
+
+<div style="font-size: 0.85em">
+
+* **Digital ethnography**
+    * Online spaces blur boundaries: public vs. private, consent, safety
+    * Data are unstable, performative, algorithm-driven
+    * Researcher wellbeing matters: exposure to harm, burnout
+    * Reflexivity is central: identity shapes access and interpretation
+* **Ethical principles**
+    * Protection from harm, informed consent, anonymity, confidentiality
+    * Ethics are *relational and ongoing*, not just procedural
+    * Frameworks for dilemmas: deontology, consequentialism, virtue ethics
+
+$\leadsto$ Ethnography offers deep insights but demands patience, reflexivity, and strong ethical grounding---especially online
+
+</div>
+
+## [Week 9]{style="color: #2bb5a0;"}: Interviews & focus groups
+
+<div style="font-size: 0.85em">
+
+* **Aim**: explore meaning, context, and lived experiences
+* **Why qualitative?** Reality is socially constructed; captures subjective meanings and complex processes; gives voice to marginalised groups
+* **Interviews**
+    * Types: structured (facts), semi-structured (guided but flexible), unstructured (narrative-driven)
+    * Stages: thematising $\rightarrow$ designing $\rightarrow$ interviewing $\rightarrow$ transcribing $\rightarrow$ analysing $\rightarrow$ verifying $\rightarrow$ reporting
+    * Good practice: active listening, rapport, flexibility, clarity, sensitivity
+    * Strengths: depth, flexibility
+    * Limitations: time-consuming, requires a skilled interviewer
+
+</div>
+
+## [Week 9]{style="color: #2bb5a0;"}: Interviews & focus groups
+
+<div style="font-size: 0.85em">
+
+* **Focus groups**: group discussion (6--8 participants), moderated with a guide
+    * Strengths: captures group norms, rich interaction
+    * Limitations: risk of groupthink, confidentiality issues
+* **Sampling**: non-probability (purposive, snowball); aim for saturation
+* **Analysis**: coding (acts, meanings, relationships); thematic (most common), content, discourse
+* **Quality**: trustworthiness (credibility, dependability, confirmability, transferability)
+* **Reflexivity**: making the researcher's influence visible
+
+$\leadsto$ Rapport, ethical rigour, and systematic analysis ensure meaningful qualitative insights
+
+</div>
+
+# Assessment
+
+## Assessment
+
+* You have already done part of the assessment: **multiple-choice quizzes** (7 questions) on Canvas, completed on Wednesdays during the first 9 weeks **(30%)**
+* **In-person, closed-book exam (70%)**
+    * More multiple-choice questions, just like the ones you have been doing
+    * **Exam questions (300--500 words)**: critically reflect on methodological limitations and problems in the research design of examples of empirical studies
+    * There will be **four** exam questions, and you will have to complete **three**
+
+$\leadsto$ Let's practise exam questions!
+
+## Exam practice: Quantitative question
+
+<div style="font-size: 0.64em">
+
+**Instructions**: You are presented with an excerpt from a criminological study that evaluates the effect of a police body-worn camera (BWC) programme on citizen complaints and officer use-of-force incidents. Using your knowledge of experimental/quasi-experimental design, causality, and the types of threats to validity, critically evaluate the study. Identify flaws in design, data collection, and analysis; explain why they are problematic for causal inference; and propose improvements. Word count: 300--500.
+
+> **Research excerpt**: *"The police department implemented body-worn cameras (BWCs) in half of its precincts, selected not by random assignment but based on commander interest. They collected complaint and use-of-force data before and after implementation. During the study period, approximately 10% of officers in the BWC precincts took extended leave or transferred to other units. A comparison of average incidents before and after showed a 20% decrease in complaints and a 15% decrease in use-of-force incidents in BWC precincts. Researchers concluded that BWCs caused reductions in complaints and use-of-force."*
+
+**Task**
+
+1. Identify **at least five major methodological problems** with this study (internal validity, external validity, measurement validity, ethical considerations)
+2. For each problem, explain **why it threatens validity or causal inference**
+3. Propose **specific methodological improvements**
+
+</div>
+
+## Quantitative question: Answers
+
+<div style="font-size: 0.72em">
+
+| Flaw | Why it is a problem | Possible solution |
+|:-----|:--------------------|:------------------|
+| **1) Lack of random assignment (selection bias)** | Precincts chosen based on commander interest and high complaint rates differ systematically from controls. Pre-existing culture, leadership, or community context could drive results, not BWCs | Randomly assign precincts to treatment/control, or use matched comparison groups with similar complaint histories and characteristics (which ones?) |
+| **2) No concurrent control** | No control for broader time trends or events (history threats). Reductions may reflect unrelated factors like new policies, staffing changes, or public scrutiny | Use multiple pre/post measures; implement interrupted time series to separate the intervention from trend effects |
+
+: {tbl-colwidths="[22,40,38]"}
+
+</div>
+
+## Quantitative question: Answers
+
+<div style="font-size: 0.72em">
+
+| Flaw | Why it is a problem | Possible solution |
+|:-----|:--------------------|:------------------|
+| **3) Staff turnover / attrition** | About 10% of officers in BWC precincts took extended leave or transferred, potentially changing team composition and affecting outcomes independently of BWCs | **Intention-to-treat**: include all officers originally assigned to BWC precincts, regardless of leave or transfer. **Sensitivity analysis**: compare results including vs. excluding officers who left |
+
+: {tbl-colwidths="[22,40,38]"}
+
+</div>
+
+## Quantitative question: Answers
+
+<div style="font-size: 0.72em">
+
+| Flaw | Why it is a problem | Possible solution |
+|:-----|:--------------------|:------------------|
+| **4) Measurement validity** | Complaint and use-of-force data may be influenced by changes in reporting or classification, not real behaviour change. BWCs might reduce *reporting* rather than misconduct | Use consistent data definitions; triangulate with independent measures (e.g., surveys, third-party video review). Any other? |
+| **5) Contamination (treatment diffusion)** | Officers in control precincts may alter behaviour after interacting with BWC officers, reducing observable differences | Limit staff crossover between precincts; track and measure spillover effects |
+
+: {tbl-colwidths="[22,40,38]"}
+
+</div>
+
+## Quantitative question: Answers
+
+<div style="font-size: 0.72em">
+
+| Flaw | Why it is a problem | Possible solution |
+|:-----|:--------------------|:------------------|
+| **6) Limited external validity** | Results from one department may not generalise to contexts with different community relations, resources, or crime patterns (which other contexts?) | Replicate in varied geographic and organisational contexts; report contextual factors influencing results (which ones could be?) |
+| **7) Ethical considerations** | BWCs raise privacy concerns for officers and civilians, especially in sensitive encounters. Poor data handling could harm trust | Strict data storage, access, and retention protocols with independent oversight |
+
+: {tbl-colwidths="[22,40,38]"}
+
+</div>
+
+## Exam practice: Qualitative question
+
+<div style="font-size: 0.64em">
+
+**Instructions**: You are given an excerpt from a criminological study investigating online hate speech and radicalisation among young adults in two European cities. Critically evaluate the study's design, sampling, and data collection strategies. Identify methodological issues, explain their consequences, and propose improvements. Word count: 300--500.
+
+> **Research excerpt**: *"We conducted interviews with 20 participants who were active on extremist online forums. Participants were recruited through public social media posts. Most interviews were informal and conducted via instant messaging. We also held two focus groups with 6--8 participants each, discussing their experiences with online radical content. The researchers did not use a structured interview guide, nor did they systematically address ethical or confidentiality concerns. No explicit criteria were used for assessing credibility, dependability, or transferability of the findings. The study generalises findings to broader youth populations across Europe."*
+
+**Task**
+
+1. Identify **at least five major problems** related to qualitative research principles, interviews, and focus groups
+2. Explain **why each problem matters** for credibility, dependability, or ethical standards
+3. Propose **concrete methodological improvements** for each problem
+
+</div>
+
+## Qualitative question: Answers
+
+<div style="font-size: 0.72em">
+
+| Flaw | Why it is a problem | Possible solution |
+|:-----|:--------------------|:------------------|
+| **1) Non-probabilistic, convenience sampling** | Selection bias; participants may not represent the wider population; limits transferability (Blee 2009; Boeri & Lamonica 2015) | Purposive or theoretical sampling; justify why each participant is relevant to the research questions |
+| **2) Informal, unstructured interviews** | Threatens consistency and depth of data; difficult to compare responses; may miss key themes (Maxfield & Babbie 2015) | Develop semi-structured or structured interview guides; pilot-test questions |
+| **3) Lack of attention to ethical concerns** | Risk to participant safety and confidentiality; violates professional ethical standards | Informed consent, anonymisation, secure data storage; ethical approval |
+
+: {tbl-colwidths="[22,40,38]"}
+
+</div>
+
+## Qualitative question: Answers
+
+<div style="font-size: 0.72em">
+
+| Flaw | Why it is a problem | Possible solution |
+|:-----|:--------------------|:------------------|
+| **4) Small, non-representative focus groups** | Findings may not be credible or transferable; group dynamics could bias responses (Crow & Semmens 2006) | Select participants to balance perspectives; limit group sizes; facilitation that addresses dominance or social desirability bias |
+| **5) Generalising findings beyond the sample** | Ignores the limits of qualitative methods; violates the transferability principle (Tracy 2010; Payne & Williams 2005) | Report findings as context-specific insights; avoid broad nomothetic claims |
+| **6) No criteria for credibility, dependability, or transferability** | Cannot evaluate trustworthiness; reduces methodological rigour (Tracy 2010; Ragin & Amoroso 2022) | Triangulate data sources; maintain audit trails; member checking or peer debriefing |
+
+: {tbl-colwidths="[22,40,38]"}
+
+</div>
+
+## Qualitative question: Answers
+
+<div style="font-size: 0.72em">
+
+| Flaw | Why it is a problem | Possible solution |
+|:-----|:--------------------|:------------------|
+| **7) Online/offline researcher positionality ignored** | Insider vs. outsider status may affect access and responses; risks bias (Supa 2024; Mardones 2023) | Reflect on positionality; consider online ethnographic strategies; reflexive field notes |
+| **8) No systematic qualitative data analysis** | Limits interpretive depth; risks overlooking patterns and themes (Davies & Francis 2018) | Thematic analysis, coding frameworks, or narrative analysis; document coding decisions |
+
+: {tbl-colwidths="[22,40,38]"}
+
+</div>
+
+## What makes a good exam answer?
+
+<div style="font-size: 0.85em">
+
+* It is a **mini essay**, so build an argument (no bullet points): clear, well structured, well written
+    * Please be careful with your handwriting: if we cannot read it, we cannot assess it properly
+* Identify **at least five** problems
+* **Explain** the problems well (four problems well explained are better than five mentioned superficially!)
+* Propose **concrete solutions**
+* Discuss challenges and ethical issues (if appropriate)
+* Use relevant **methodological terminology** and frameworks from the course (e.g., validity, reliability, attrition)
+* Bonus: mention relevant references/literature from the course
+
+</div>
+
+# Evaluation
+
+## Course unit surveys are open {.center}
+
+::: {style="text-align: center;"}
+<i class="fa-solid fa-comments" style="font-size: 2em;"></i>
+
+&nbsp;
+
+Your feedback helps shape the direction of the course
+
+&nbsp;
+
+[You will receive emails throughout the survey period]{style="font-size: 0.75em;"}
+
+[Problems accessing the survey? Email <teachingandlearningsurveys@manchester.ac.uk>]{style="font-size: 0.6em;"}
+
+<!-- Add this year's QR code here, e.g. ![](data/survey_qr.png){width="20%"} -->
+:::
+
+## Thank you! {.center}
+
+::: {style="text-align: center;"}
+<i class="fa-solid fa-graduation-cap" style="font-size: 2em;"></i>
+
+&nbsp;
+
+Good luck with the exam!
+:::
