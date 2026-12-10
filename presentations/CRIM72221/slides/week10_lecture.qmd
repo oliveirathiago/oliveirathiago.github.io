@@ -52,8 +52,6 @@ history: false
 
 &nbsp;
 
-* What do we want at the end of this module?
-* Cynicism? No, but...
 * A comprehensive introduction to research methods in criminology: **quantitative**, **qualitative**, and **comparative/case study** designs
 * More **critical consumers** of information and studies $\leadsto$ more rigorous reading and interpretation of the uses and abuses of qualitative and quantitative information
     * Evaluate arguments and debates
@@ -399,7 +397,7 @@ $\leadsto$ Rapport, ethical rigour, and systematic analysis ensure meaningful qu
 
 ## Assessment
 
-* You have already done part of the assessment: **multiple-choice quizzes** (7 questions) on Canvas, completed on Wednesdays during the first 9 weeks **(30%)**
+* You have already done part of the assessment: **multiple-choice quizzes** (7 questions) on Canvas, completed on Fridays during the first 9 weeks **(30%)**
 * **In-person, closed-book exam (70%)**
     * More multiple-choice questions, just like the ones you have been doing
     * **Exam questions (300--500 words)**: critically reflect on methodological limitations and problems in the research design of examples of empirical studies
